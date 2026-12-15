@@ -40,3 +40,14 @@ h2 { font-size: 1.1rem; color: var(--muted); font-weight: 600; margin: 32px 0 12
 .todo { color: var(--muted); font-size: .9rem; margin-top: 20px; }
 .pager { display: flex; justify-content: space-between; margin-top: 32px; gap: 12px; }
 .pager a { padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; background: var(--card); min-height: 44px; display: inline-flex; align-items: center; }
+button.btn { font: inherit; cursor: pointer; width: 100%; }
+.btn[aria-expanded="true"], .btn[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, var(--card)); }
+.btn[aria-expanded="true"] .jp, .btn[aria-pressed="true"] .jp { color: var(--accent); }
+.expand { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); animation: fadein .2s ease; }
+.case-panel { margin-top: 24px; scroll-margin-top: 16px; animation: fadein .2s ease; }
+.case-panel:focus { outline: none; }
+.case-panel h3 { font-size: 1.5rem; margin: 0 0 12px; }
+.case-panel h3 .pl { font-size: 1rem; font-weight: 400; color: var(--muted); margin-left: 6px; }
+.pager button { font: inherit; color: var(--accent); cursor: pointer; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); min-height: 44px; }
+@keyframes fadein { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .expand, .case-panel { animation: none; } }
