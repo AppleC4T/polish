@@ -1,0 +1,42 @@
+*, *::before, *::after { box-sizing: border-box; }
+:root {
+  --bg: #fbf7f2; --fg: #2b2622; --muted: #7a6f66; --accent: #c8102e;
+  --card: #ffffff; --line: #e8dfd5;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1d1a18; --fg: #f1ebe5; --muted: #a89c91; --accent: #ff5a6e; --card: #2a2623; --line: #3d3733; }
+}
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.6; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+a { color: var(--accent); }
+h1 { font-size: clamp(1.8rem, 7vw, 2.6rem); margin: 8px 0 4px; line-height: 1.25; }
+h2 { font-size: 1.1rem; color: var(--muted); font-weight: 600; margin: 32px 0 12px; }
+.lead { color: var(--muted); margin: 0 0 20px; }
+.hero { text-align: center; padding: 32px 0 8px; }
+.hero .cat { font-size: 3.5rem; line-height: 1; }
+.hero h1 { font-size: clamp(1.5rem, 8.5vw, 3.2rem); white-space: nowrap; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 12px; }
+.btn {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 88px; padding: 14px 10px; border-radius: 14px;
+  background: var(--card); border: 1px solid var(--line); color: var(--fg);
+  text-decoration: none; text-align: center;
+  box-shadow: 0 1px 2px rgba(0,0,0,.05);
+  transition: transform .12s, border-color .12s, box-shadow .12s;
+}
+.btn:hover, .btn:focus-visible { border-color: var(--accent); box-shadow: 0 4px 12px rgba(0,0,0,.08); transform: translateY(-1px); }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn .jp { font-size: 1.35rem; font-weight: 700; }
+.btn .sub { font-size: .85rem; color: var(--muted); margin-top: 2px; }
+.crumbs { font-size: .9rem; color: var(--muted); margin-bottom: 8px; overflow-wrap: anywhere; }
+.crumbs a { text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.card p { margin: 0 0 8px; } .card p:last-child { margin: 0; }
+.q { font-size: 1.25rem; font-weight: 700; }
+.qjp { font-size: .95rem; font-weight: 400; color: var(--muted); }
+.todo { color: var(--muted); font-size: .9rem; margin-top: 20px; }
+.pager { display: flex; justify-content: space-between; margin-top: 32px; gap: 12px; }
+.pager a { padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; background: var(--card); min-height: 44px; display: inline-flex; align-items: center; }
