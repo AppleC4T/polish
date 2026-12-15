@@ -75,3 +75,4 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .decl th.g-m { color: var(--m); background: color-mix(in srgb, var(--m) 10%, var(--card)); }
 .decl th.g-f { color: var(--f); background: color-mix(in srgb, var(--f) 10%, var(--card)); }
 .decl th.g-n { color: var(--n); background: color-mix(in srgb, var(--n) 10%, var(--card)); }
+.explain em { font-style: normal; font-weight: 700; color: var(--accent); }
