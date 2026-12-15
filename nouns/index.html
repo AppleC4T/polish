@@ -15,7 +15,6 @@
   <button type="button" class="btn topic-btn" id="cases-toggle" aria-expanded="false" aria-controls="cases"><span class="jp">格</span><span class="sub" lang="pl">Przypadki</span></button>
 </div>
 <div id="cases" class="expand" hidden>
-  <p class="lead">ポーランド語の名詞には7つの格があります。</p>
   <div class="grid">
       <button type="button" class="btn case-btn" data-case="mianownik" aria-pressed="false" aria-controls="case-mianownik"><span class="jp">主格</span><span class="sub" lang="pl">Mianownik</span></button>
       <button type="button" class="btn case-btn" data-case="dopelniacz" aria-pressed="false" aria-controls="case-dopelniacz"><span class="jp">生格</span><span class="sub" lang="pl">Dopełniacz</span></button>
@@ -28,65 +27,30 @@
   <div id="case-area">
     <section class="case-panel" id="case-mianownik" hidden tabindex="-1" aria-labelledby="h-mianownik">
       <h3 id="h-mianownik">主格 <span class="pl" lang="pl">Mianownik</span></h3>
-      <div class="card">
-        <p class="q"><span lang="pl">kto? co?</span><br><span class="qjp">誰が？何が？</span></p>
-        <p>文の主語を表す形。辞書に載っている基本形です。</p>
-      </div>
-      <p class="todo">学習コンテンツは準備中です。</p>
       <nav class="pager"><span></span><button type="button" data-case="dopelniacz">生格 ›</button></nav>
     </section>
     <section class="case-panel" id="case-dopelniacz" hidden tabindex="-1" aria-labelledby="h-dopelniacz">
       <h3 id="h-dopelniacz">生格 <span class="pl" lang="pl">Dopełniacz</span></h3>
-      <div class="card">
-        <p class="q"><span lang="pl">kogo? czego?</span><br><span class="qjp">誰の？何の？（誰が／何がいない）</span></p>
-        <p>所有・否定・数量などを表す形。</p>
-      </div>
-      <p class="todo">学習コンテンツは準備中です。</p>
       <nav class="pager"><button type="button" data-case="mianownik">‹ 主格</button><button type="button" data-case="celownik">与格 ›</button></nav>
     </section>
     <section class="case-panel" id="case-celownik" hidden tabindex="-1" aria-labelledby="h-celownik">
       <h3 id="h-celownik">与格 <span class="pl" lang="pl">Celownik</span></h3>
-      <div class="card">
-        <p class="q"><span lang="pl">komu? czemu?</span><br><span class="qjp">誰に？何に？</span></p>
-        <p>間接目的語（「〜に」）を表す形。</p>
-      </div>
-      <p class="todo">学習コンテンツは準備中です。</p>
       <nav class="pager"><button type="button" data-case="dopelniacz">‹ 生格</button><button type="button" data-case="biernik">対格 ›</button></nav>
     </section>
     <section class="case-panel" id="case-biernik" hidden tabindex="-1" aria-labelledby="h-biernik">
       <h3 id="h-biernik">対格 <span class="pl" lang="pl">Biernik</span></h3>
-      <div class="card">
-        <p class="q"><span lang="pl">kogo? co?</span><br><span class="qjp">誰を？何を？</span></p>
-        <p>直接目的語（「〜を」）を表す形。</p>
-      </div>
-      <p class="todo">学習コンテンツは準備中です。</p>
       <nav class="pager"><button type="button" data-case="celownik">‹ 与格</button><button type="button" data-case="miejscownik">前置格 ›</button></nav>
     </section>
     <section class="case-panel" id="case-miejscownik" hidden tabindex="-1" aria-labelledby="h-miejscownik">
       <h3 id="h-miejscownik">前置格 <span class="pl" lang="pl">Miejscownik</span></h3>
-      <div class="card">
-        <p class="q"><span lang="pl">o kim? o czym?</span><br><span class="qjp">誰について？何について？</span></p>
-        <p>常に前置詞（w, na, o など）と一緒に使う形。</p>
-      </div>
-      <p class="todo">学習コンテンツは準備中です。</p>
       <nav class="pager"><button type="button" data-case="biernik">‹ 対格</button><button type="button" data-case="narzednik">造格 ›</button></nav>
     </section>
     <section class="case-panel" id="case-narzednik" hidden tabindex="-1" aria-labelledby="h-narzednik">
       <h3 id="h-narzednik">造格 <span class="pl" lang="pl">Narzędnik</span></h3>
-      <div class="card">
-        <p class="q"><span lang="pl">z kim? z czym?</span><br><span class="qjp">誰と？何で？</span></p>
-        <p>手段・同伴・職業などを表す形。</p>
-      </div>
-      <p class="todo">学習コンテンツは準備中です。</p>
       <nav class="pager"><button type="button" data-case="miejscownik">‹ 前置格</button><button type="button" data-case="wolacz">呼格 ›</button></nav>
     </section>
     <section class="case-panel" id="case-wolacz" hidden tabindex="-1" aria-labelledby="h-wolacz">
       <h3 id="h-wolacz">呼格 <span class="pl" lang="pl">Wołacz</span></h3>
-      <div class="card">
-        <p class="q"><span lang="pl">o!</span><br><span class="qjp">〜よ！（呼びかけ）</span></p>
-        <p>人や動物に呼びかけるときの形。</p>
-      </div>
-      <p class="todo">学習コンテンツは準備中です。</p>
       <nav class="pager"><button type="button" data-case="narzednik">‹ 造格</button><span></span></nav>
     </section>
   </div>
