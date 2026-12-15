@@ -17,37 +17,30 @@ h2 { font-size: 1.1rem; color: var(--muted); font-weight: 600; margin: 32px 0 12
 .hero { text-align: center; padding: 32px 0 8px; }
 .hero .cat { font-size: 3.5rem; line-height: 1; }
 .hero h1 { font-size: clamp(1.5rem, 8.5vw, 3.2rem); white-space: nowrap; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 12px; }
-.btn {
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  min-height: 88px; padding: 14px 10px; border-radius: 14px;
-  background: var(--card); border: 1px solid var(--line); color: var(--fg);
-  text-decoration: none; text-align: center;
-  box-shadow: 0 1px 2px rgba(0,0,0,.05);
-  transition: transform .12s, border-color .12s, box-shadow .12s;
-}
-.btn:hover, .btn:focus-visible { border-color: var(--accent); box-shadow: 0 4px 12px rgba(0,0,0,.08); transform: translateY(-1px); }
-.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.btn .jp { font-size: 1.35rem; font-weight: 700; }
-.btn .sub { font-size: .85rem; color: var(--muted); margin-top: 2px; }
 .crumbs { font-size: .9rem; color: var(--muted); margin-bottom: 8px; overflow-wrap: anywhere; }
 .crumbs a { text-decoration: none; }
 .crumbs a:hover { text-decoration: underline; }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
-.card p { margin: 0 0 8px; } .card p:last-child { margin: 0; }
-.q { font-size: 1.25rem; font-weight: 700; }
-.qjp { font-size: .95rem; font-weight: 400; color: var(--muted); }
-.todo { color: var(--muted); font-size: .9rem; margin-top: 20px; }
-.pager { display: flex; justify-content: space-between; margin-top: 32px; gap: 12px; }
-.pager a { padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; background: var(--card); min-height: 44px; display: inline-flex; align-items: center; }
-button.btn { font: inherit; cursor: pointer; width: 100%; }
-.btn[aria-expanded="true"], .btn[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, var(--card)); }
-.btn[aria-expanded="true"] .jp, .btn[aria-pressed="true"] .jp { color: var(--accent); }
-.expand { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); animation: fadein .2s ease; }
-.case-panel { margin-top: 24px; scroll-margin-top: 16px; animation: fadein .2s ease; }
-.case-panel:focus { outline: none; }
-.case-panel h3 { font-size: 1.5rem; margin: 0 0 12px; }
-.case-panel h3 .pl { font-size: 1rem; font-weight: 400; color: var(--muted); margin-left: 6px; }
-.pager button { font: inherit; color: var(--accent); cursor: pointer; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); min-height: 44px; }
-@keyframes fadein { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .expand, .case-panel { animation: none; } }
+
+.list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.btn {
+  display: flex; align-items: baseline; gap: 12px; width: 100%; min-height: 56px;
+  padding: 12px 44px 12px 16px; position: relative;
+  font: inherit; color: var(--fg); text-align: left; text-decoration: none; cursor: pointer;
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  transition: border-color .12s, background .12s;
+}
+.btn::after {
+  content: "›"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
+  font-size: 1.4rem; line-height: 1; color: var(--muted); transition: transform .15s;
+}
+.btn[aria-expanded]::after { transform: translateY(-50%) rotate(90deg); }
+.btn[aria-expanded="true"]::after { transform: translateY(-50%) rotate(-90deg); color: var(--accent); }
+.btn:hover { border-color: var(--accent); }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn[aria-expanded="true"] { border-color: var(--accent); }
+.btn[aria-expanded="true"] .jp { color: var(--accent); }
+.btn .jp { font-size: 1.2rem; font-weight: 700; }
+.btn .sub { font-size: .85rem; color: var(--muted); }
+
+.sublist { margin: 8px 0 0 16px; padding-left: 12px; border-left: 2px solid var(--line); }
+.case-panel { margin: 6px 0 4px; padding: 16px; min-height: 64px; background: var(--card); border: 1px dashed var(--line); border-radius: 12px; }

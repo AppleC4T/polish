@@ -14,87 +14,73 @@
 <nav class="crumbs" aria-label="パンくずリスト"><a href="../">ホーム</a> <span aria-hidden="true">›</span> <span aria-current="page">名詞</span></nav>
 <h1>名詞</h1>
 <p class="lead" lang="pl">Rzeczownik</p>
-<div class="grid">
-  <button type="button" class="btn topic-btn" id="cases-toggle" aria-expanded="false" aria-controls="cases"><span class="jp">格</span><span class="sub" lang="pl">Przypadki</span></button>
-</div>
-<div id="cases" class="expand" hidden>
-  <div class="grid">
-      <button type="button" class="btn case-btn" data-case="mianownik" aria-pressed="false" aria-controls="case-mianownik"><span class="jp">主格</span><span class="sub" lang="pl">Mianownik</span></button>
-      <button type="button" class="btn case-btn" data-case="dopelniacz" aria-pressed="false" aria-controls="case-dopelniacz"><span class="jp">生格</span><span class="sub" lang="pl">Dopełniacz</span></button>
-      <button type="button" class="btn case-btn" data-case="celownik" aria-pressed="false" aria-controls="case-celownik"><span class="jp">与格</span><span class="sub" lang="pl">Celownik</span></button>
-      <button type="button" class="btn case-btn" data-case="biernik" aria-pressed="false" aria-controls="case-biernik"><span class="jp">対格</span><span class="sub" lang="pl">Biernik</span></button>
-      <button type="button" class="btn case-btn" data-case="miejscownik" aria-pressed="false" aria-controls="case-miejscownik"><span class="jp">前置格</span><span class="sub" lang="pl">Miejscownik</span></button>
-      <button type="button" class="btn case-btn" data-case="narzednik" aria-pressed="false" aria-controls="case-narzednik"><span class="jp">造格</span><span class="sub" lang="pl">Narzędnik</span></button>
-      <button type="button" class="btn case-btn" data-case="wolacz" aria-pressed="false" aria-controls="case-wolacz"><span class="jp">呼格</span><span class="sub" lang="pl">Wołacz</span></button>
-  </div>
-  <div id="case-area">
-    <section class="case-panel" id="case-mianownik" hidden tabindex="-1" aria-labelledby="h-mianownik">
-      <h3 id="h-mianownik">主格 <span class="pl" lang="pl">Mianownik</span></h3>
-      <nav class="pager"><span></span><button type="button" data-case="dopelniacz">生格 ›</button></nav>
-    </section>
-    <section class="case-panel" id="case-dopelniacz" hidden tabindex="-1" aria-labelledby="h-dopelniacz">
-      <h3 id="h-dopelniacz">生格 <span class="pl" lang="pl">Dopełniacz</span></h3>
-      <nav class="pager"><button type="button" data-case="mianownik">‹ 主格</button><button type="button" data-case="celownik">与格 ›</button></nav>
-    </section>
-    <section class="case-panel" id="case-celownik" hidden tabindex="-1" aria-labelledby="h-celownik">
-      <h3 id="h-celownik">与格 <span class="pl" lang="pl">Celownik</span></h3>
-      <nav class="pager"><button type="button" data-case="dopelniacz">‹ 生格</button><button type="button" data-case="biernik">対格 ›</button></nav>
-    </section>
-    <section class="case-panel" id="case-biernik" hidden tabindex="-1" aria-labelledby="h-biernik">
-      <h3 id="h-biernik">対格 <span class="pl" lang="pl">Biernik</span></h3>
-      <nav class="pager"><button type="button" data-case="celownik">‹ 与格</button><button type="button" data-case="miejscownik">前置格 ›</button></nav>
-    </section>
-    <section class="case-panel" id="case-miejscownik" hidden tabindex="-1" aria-labelledby="h-miejscownik">
-      <h3 id="h-miejscownik">前置格 <span class="pl" lang="pl">Miejscownik</span></h3>
-      <nav class="pager"><button type="button" data-case="biernik">‹ 対格</button><button type="button" data-case="narzednik">造格 ›</button></nav>
-    </section>
-    <section class="case-panel" id="case-narzednik" hidden tabindex="-1" aria-labelledby="h-narzednik">
-      <h3 id="h-narzednik">造格 <span class="pl" lang="pl">Narzędnik</span></h3>
-      <nav class="pager"><button type="button" data-case="miejscownik">‹ 前置格</button><button type="button" data-case="wolacz">呼格 ›</button></nav>
-    </section>
-    <section class="case-panel" id="case-wolacz" hidden tabindex="-1" aria-labelledby="h-wolacz">
-      <h3 id="h-wolacz">呼格 <span class="pl" lang="pl">Wołacz</span></h3>
-      <nav class="pager"><button type="button" data-case="narzednik">‹ 造格</button><span></span></nav>
-    </section>
-  </div>
-</div>
+<ul class="list">
+  <li class="item">
+    <button type="button" class="btn topic-btn" id="cases-toggle" aria-expanded="false" aria-controls="cases"><span class="jp">格</span><span class="sub" lang="pl">Przypadki</span></button>
+    <div id="cases" class="sublist" hidden>
+  <ul class="list">
+    <li class="item">
+      <button type="button" class="btn case-btn" id="btn-mianownik" data-case="mianownik" aria-expanded="false" aria-controls="case-mianownik"><span class="jp">主格</span><span class="sub" lang="pl">Mianownik</span></button>
+      <div class="case-panel" id="case-mianownik" role="region" aria-labelledby="btn-mianownik" hidden></div>
+    </li>
+    <li class="item">
+      <button type="button" class="btn case-btn" id="btn-dopelniacz" data-case="dopelniacz" aria-expanded="false" aria-controls="case-dopelniacz"><span class="jp">生格</span><span class="sub" lang="pl">Dopełniacz</span></button>
+      <div class="case-panel" id="case-dopelniacz" role="region" aria-labelledby="btn-dopelniacz" hidden></div>
+    </li>
+    <li class="item">
+      <button type="button" class="btn case-btn" id="btn-celownik" data-case="celownik" aria-expanded="false" aria-controls="case-celownik"><span class="jp">与格</span><span class="sub" lang="pl">Celownik</span></button>
+      <div class="case-panel" id="case-celownik" role="region" aria-labelledby="btn-celownik" hidden></div>
+    </li>
+    <li class="item">
+      <button type="button" class="btn case-btn" id="btn-biernik" data-case="biernik" aria-expanded="false" aria-controls="case-biernik"><span class="jp">対格</span><span class="sub" lang="pl">Biernik</span></button>
+      <div class="case-panel" id="case-biernik" role="region" aria-labelledby="btn-biernik" hidden></div>
+    </li>
+    <li class="item">
+      <button type="button" class="btn case-btn" id="btn-miejscownik" data-case="miejscownik" aria-expanded="false" aria-controls="case-miejscownik"><span class="jp">前置格</span><span class="sub" lang="pl">Miejscownik</span></button>
+      <div class="case-panel" id="case-miejscownik" role="region" aria-labelledby="btn-miejscownik" hidden></div>
+    </li>
+    <li class="item">
+      <button type="button" class="btn case-btn" id="btn-narzednik" data-case="narzednik" aria-expanded="false" aria-controls="case-narzednik"><span class="jp">造格</span><span class="sub" lang="pl">Narzędnik</span></button>
+      <div class="case-panel" id="case-narzednik" role="region" aria-labelledby="btn-narzednik" hidden></div>
+    </li>
+    <li class="item">
+      <button type="button" class="btn case-btn" id="btn-wolacz" data-case="wolacz" aria-expanded="false" aria-controls="case-wolacz"><span class="jp">呼格</span><span class="sub" lang="pl">Wołacz</span></button>
+      <div class="case-panel" id="case-wolacz" role="region" aria-labelledby="btn-wolacz" hidden></div>
+    </li>
+  </ul>
+    </div>
+  </li>
+</ul>
 </main>
 <script>
-(function () {
-  var toggle = document.getElementById('cases-toggle');
-  var box = document.getElementById('cases');
-  var current = null;
-  function setHash(h) { try { history.replaceState(null, '', h); } catch (e) {} }
-  function setOpen(open) {
+{
+  const toggle = document.getElementById('cases-toggle');
+  const box = document.getElementById('cases');
+  const setHash = h => { try { history.replaceState(null, '', h); } catch (e) {} };
+  const setOpen = open => {
     box.hidden = !open;
     toggle.setAttribute('aria-expanded', open);
-    if (!open) { showCase(null); }
-  }
-  function showCase(id, scroll) {
-    current = id;
-    document.querySelectorAll('.case-panel').forEach(function (p) { p.hidden = p.id !== 'case-' + id; });
-    document.querySelectorAll('.case-btn').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.case === id); });
-    setHash(id ? '#' + id : (box.hidden ? location.pathname : '#cases'));
-    if (id && scroll) {
-      var p = document.getElementById('case-' + id);
-      p.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      p.focus({ preventScroll: true });
-    }
-  }
-  toggle.addEventListener('click', function () {
+  };
+  const setCase = (id, open) => {
+    const b = document.getElementById('btn-' + id);
+    b.setAttribute('aria-expanded', open);
+    document.getElementById('case-' + id).hidden = !open;
+  };
+  toggle.addEventListener('click', () => {
     setOpen(box.hidden);
     setHash(box.hidden ? location.pathname : '#cases');
   });
-  box.addEventListener('click', function (e) {
-    var b = e.target.closest('[data-case]');
+  box.addEventListener('click', e => {
+    const b = e.target.closest('.case-btn');
     if (!b) return;
-    var id = b.dataset.case;
-    showCase(b.classList.contains('case-btn') && current === id ? null : id, true);
+    const open = b.getAttribute('aria-expanded') !== 'true';
+    setCase(b.dataset.case, open);
+    setHash(open ? '#' + b.dataset.case : '#cases');
   });
-  var h = location.hash.slice(1);
+  const h = location.hash.slice(1);
   if (h === 'cases') setOpen(true);
-  else if (h && document.getElementById('case-' + h)) { setOpen(true); showCase(h, false); }
-})();
+  else if (h && document.getElementById('case-' + h)) { setOpen(true); setCase(h, true); }
+}
 </script>
 </body>
 </html>
