@@ -22,9 +22,8 @@
   <p class="explain ph">説明</p>
   <ul class="case-list">
     <li class="case-row">
-      <button type="button" class="btn case-btn" id="btn-mianownik" data-case="mianownik" aria-expanded="false" aria-controls="extra-mianownik"><span class="jp">主格</span><span class="sub" lang="pl">Mianownik</span></button>
+      <div class="btn static"><span class="jp">主格</span><span class="sub" lang="pl">Mianownik</span></div>
       <p class="explain ph">説明</p>
-      <div class="extra" id="extra-mianownik" role="region" aria-labelledby="btn-mianownik" hidden></div>
     </li>
     <li class="case-row">
       <button type="button" class="btn case-btn" id="btn-dopelniacz" data-case="dopelniacz" aria-expanded="false" aria-controls="extra-dopelniacz"><span class="jp">生格</span><span class="sub" lang="pl">Dopełniacz</span></button>
@@ -32,10 +31,10 @@
       <div class="extra" id="extra-dopelniacz" role="region" aria-labelledby="btn-dopelniacz" hidden>
 <table class="decl">
 <tr><th></th><th>主格</th><th>生格</th></tr>
-<tr><th>男性（活動体）</th><td rowspan="2">-子音</td><td>+a</td></tr>
-<tr><th>男性（不活動体）</th><td>+a/-u</td></tr>
-<tr><th>女性</th><td>-a</td><td>-y/-i</td></tr>
-<tr><th>中性</th><td>-o</td><td>-a</td></tr>
+<tr><th class="g-m">男性（活動体）</th><td rowspan="2">-子音</td><td>+a</td></tr>
+<tr><th class="g-m">男性（不活動体）</th><td>+a/-u</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-y/-i</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-a</td></tr>
 </table>
       </div>
     </li>
@@ -45,9 +44,9 @@
       <div class="extra" id="extra-celownik" role="region" aria-labelledby="btn-celownik" hidden>
 <table class="decl">
 <tr><th></th><th>主格</th><th>与格</th></tr>
-<tr><th>男性</th><td>-子音</td><td>+owi (-u)</td></tr>
-<tr><th>女性</th><td>-a</td><td>-’e (-y/i)</td></tr>
-<tr><th>中性</th><td>-o</td><td>-u</td></tr>
+<tr><th class="g-m">男性</th><td>-子音</td><td>+owi (-u)</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-’e (-y/i)</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-u</td></tr>
 </table>
       </div>
     </li>
@@ -57,10 +56,10 @@
       <div class="extra" id="extra-biernik" role="region" aria-labelledby="btn-biernik" hidden>
 <table class="decl">
 <tr><th></th><th>主格</th><th>対格</th></tr>
-<tr><th>男性（活動体）</th><td rowspan="2">-子音</td><td>+a</td></tr>
-<tr><th>男性（不活動体）</th><td>-</td></tr>
-<tr><th>女性</th><td>-a</td><td>-ę</td></tr>
-<tr><th>中性</th><td>-o</td><td>-</td></tr>
+<tr><th class="g-m">男性（活動体）</th><td rowspan="2">-子音</td><td>+a</td></tr>
+<tr><th class="g-m">男性（不活動体）</th><td>-</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-ę</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-</td></tr>
 </table>
       </div>
     </li>
@@ -70,12 +69,14 @@
       <div class="extra" id="extra-miejscownik" role="region" aria-labelledby="btn-miejscownik" hidden>
 <table class="decl">
 <tr><th></th><th>主格</th><th>前置格</th></tr>
-<tr><th>男性</th><td>-子音</td><td>+e(硬子音-)<br>+u(k-,g-,h-,ch-;軟子音-)</td></tr>
-<tr><th>女性</th><td>-a</td><td>-e(硬子音-)<br>-i(軟子音-)</td></tr>
-<tr><th>中性</th><td>-o</td><td>-e(硬子音-)<br>-u(k-,g-,h-,ch-;軟子音-)</td></tr>
+<tr><th class="g-m">男性</th><td>-子音</td><td>+e(硬子音-)<br>+u(k-,g-,h-,ch-;軟子音-)</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-e(硬子音-)<br>-i(軟子音-)</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-e(硬子音-)<br>-u(k-,g-,h-,ch-;軟子音-)</td></tr>
 </table>
+<button type="button" class="sub-btn" id="btn-consonants" aria-expanded="false" aria-controls="consonants">子音変化</button>
+<div id="consonants" class="sub-panel" role="region" aria-labelledby="btn-consonants" hidden>
 <table class="decl">
-<tr><th>男性</th><th>女性</th><th>中性</th><th>前置格</th></tr>
+<tr><th class="g-m">男性</th><th class="g-f">女性</th><th class="g-n">中性</th><th>前置格</th></tr>
 <tr><td>-p</td><td>-pa</td><td>-po</td><td>-pie</td></tr>
 <tr><td>-b</td><td>-ba</td><td>-bo</td><td>-bie</td></tr>
 <tr><td>-f</td><td>-fa</td><td>-fo</td><td>-fie</td></tr>
@@ -91,6 +92,7 @@
 <tr><td>-st</td><td>-sta</td><td>-sto</td><td>-ście</td></tr>
 <tr><td>-zd</td><td>-zda</td><td>-zdo</td><td>-ździe</td></tr>
 </table>
+</div>
       </div>
     </li>
     <li class="case-row">
@@ -99,9 +101,9 @@
       <div class="extra" id="extra-narzednik" role="region" aria-labelledby="btn-narzednik" hidden>
 <table class="decl">
 <tr><th></th><th>主格</th><th>造格</th></tr>
-<tr><th>男性</th><td>-子音</td><td>+em</td></tr>
-<tr><th>女性</th><td>-a</td><td>-ą</td></tr>
-<tr><th>中性</th><td>-o</td><td>-em</td></tr>
+<tr><th class="g-m">男性</th><td>-子音</td><td>+em</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-ą</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-em</td></tr>
 </table>
       </div>
     </li>
@@ -111,9 +113,9 @@
       <div class="extra" id="extra-wolacz" role="region" aria-labelledby="btn-wolacz" hidden>
 <table class="decl">
 <tr><th></th><th>主格</th><th>呼格</th></tr>
-<tr><th>男性</th><td>-子音</td><td>+’e (硬子音)<br>+u (k-,g-,h-,ch-;軟子音-)</td></tr>
-<tr><th>女性</th><td>-a</td><td>-o</td></tr>
-<tr><th>中性</th><td>-o</td><td>-o</td></tr>
+<tr><th class="g-m">男性</th><td>-子音</td><td>+’e (硬子音)<br>+u (k-,g-,h-,ch-;軟子音-)</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-o</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-o</td></tr>
 </table>
       </div>
     </li>
@@ -144,6 +146,13 @@
     const open = b.getAttribute('aria-expanded') !== 'true';
     setCase(b.dataset.case, open);
     setHash(open ? '#' + b.dataset.case : '#cases');
+  });
+  const sb = document.getElementById('btn-consonants');
+  sb.addEventListener('click', e => {
+    e.stopPropagation();
+    const open = sb.getAttribute('aria-expanded') !== 'true';
+    sb.setAttribute('aria-expanded', open);
+    document.getElementById('consonants').hidden = !open;
   });
   const h = location.hash.slice(1);
   if (h === 'cases') setOpen(true);
