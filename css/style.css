@@ -1,6 +1,6 @@
 *, *::before, *::after { box-sizing: border-box; }
 :root {
-  --bg: #fbf7f2; --fg: #2b2622; --muted: #7a6f66; --accent: #b8620f;
+  --bg: #fbf7f2; --fg: #2b2622; --muted: #7a6f66; --accent: #a8560a;
   --card: #ffffff; --line: #e8dfd5;
   font-family: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
 }
