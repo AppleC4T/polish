@@ -230,9 +230,12 @@
       const n = pick(nouns);
       const [key, label] = pick(CASES);
       const ok = n.f[IDX[key]];
-      const others = [...new Set(n.f.flat())].filter(x => !ok.includes(x));
-      if (others.length < 2) continue;
-      return { n, key, label, answer: ok[0], choices: shuffle([ok[0], ...shuffle(others).slice(0, 2)]) };
+      const others = shuffle([...new Set(n.f.flat())].filter(x => !ok.includes(x)));
+      const errs = shuffle((n.e && n.e[IDX[key]] || []).slice());
+      if (others.length + errs.length < 2) continue;
+      const nErr = Math.min(errs.length, 2 - Math.min(others.length, errs.length >= 2 && Math.random() < .35 ? 0 : 1));
+      const wrong = [...errs.slice(0, nErr), ...others].slice(0, 2);
+      return { n, key, label, answer: ok[0], choices: shuffle([ok[0], ...wrong]) };
     }
   };
   const render = () => {
