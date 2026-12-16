@@ -97,3 +97,4 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 #btn-summary .jp { font-size: 1.05rem; white-space: nowrap; }
 .summary th { white-space: normal; } .summary tr > th:first-child { min-width: 5.5em; } .summary td { min-width: 7em; }
 .summary.examples { min-width: 460px; } .examples td { min-width: 0; }
+.examples b { color: var(--fg); font-weight: 700; }
