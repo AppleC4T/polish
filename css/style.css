@@ -73,9 +73,10 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 /* grammatical gender colours */
 :root { --m: #1f5fbf; --f: #c8102e; --n: #1e8a4c; }
 @media (prefers-color-scheme: dark) { :root { --m: #6ea8ff; --f: #ff6b7d; --n: #5fd08f; } }
-.decl tr th.g-m { color: var(--m); background: color-mix(in srgb, var(--m) 10%, var(--card)); }
-.decl tr th.g-f { color: var(--f); background: color-mix(in srgb, var(--f) 10%, var(--card)); }
-.decl tr th.g-n { color: var(--n); background: color-mix(in srgb, var(--n) 10%, var(--card)); }
+.decl tr th[class|="g"] { background: none; }
+.decl .g-m, .decl tr:has(> th.g-m) > td { color: var(--m); }
+.decl .g-f, .decl tr:has(> th.g-f) > td { color: var(--f); }
+.decl .g-n, .decl tr:has(> th.g-n) > td { color: var(--n); }
 
 .example { border-collapse: collapse; margin: 14px 0 20px; width: 100%; }
 .example caption { text-align: left; font-weight: 700; color: var(--muted); padding-bottom: 4px; }
