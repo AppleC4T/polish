@@ -2,7 +2,7 @@
 :root {
   --bg: #fbf7f2; --fg: #2b2622; --muted: #7a6f66; --accent: #a8560a;
   --card: #ffffff; --line: #e8dfd5;
-  font-family: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  font-family: "Noto Sans", "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #1d1a18; --fg: #f1ebe5; --muted: #a89c91; --accent: #f0a050; --card: #2a2623; --line: #3d3733; }
@@ -231,3 +231,51 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .vtag.g-m { color: var(--m); } .vtag.g-f { color: var(--f); } .vtag.g-n { color: var(--n); }
 .sec-toggle .jp { word-break: keep-all; font-size: clamp(1.1rem, 5.2vw, 1.35rem); }
 .grid:has(> .sec-toggle) { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+/* 名詞文 */
+.ns-grid { margin-top: 20px; }
+.cases .explain + .explain { margin-top: 8px; }
+.pattern { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin: 14px 0; padding: 10px 14px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; }
+.pattern [lang="pl"] { font-size: 1.15rem; font-weight: 700; }
+.pattern b { color: var(--accent); }
+.pattern sub { font-size: .7em; font-weight: 400; color: var(--muted); margin-left: 1px; }
+.pattern .pm { color: var(--muted); }
+.exs { list-style: none; margin: 14px 0 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.ex { padding: 10px 14px; }
+.ex + .ex { border-top: 1px solid var(--line); }
+.ilg { display: flex; flex-wrap: wrap; gap: 6px 10px; }
+.ilg .w { display: flex; flex-direction: column; line-height: 1.3; }
+.ilg .w > [lang="pl"] { font-size: 1.08rem; }
+.ilg .w b { color: var(--accent); }
+.ilg .g { font-size: .72rem; color: var(--muted); white-space: nowrap; }
+.ilg .g i { font-style: normal; margin-left: 2px; padding: 0 3px; border-radius: 4px; background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--fg); }
+.ex .tr { margin: 6px 0 0; color: var(--muted); font-size: .92rem; }
+.conj { width: auto; margin: 14px 0; }
+.conj caption { text-align: left; font-weight: 700; color: var(--muted); padding-bottom: 4px; }
+.conj td { font-weight: 700; color: var(--accent); }
+.conj td.pr { font-weight: 400; color: var(--muted); }
+.decl.conj tr:first-child th { background: color-mix(in srgb, var(--accent) 8%, var(--card)); text-align: center; }
+.decl.conj tr:first-child th:empty { background: none; }
+.decl.conj td { white-space: nowrap; }
+.ns .explain strong { color: var(--accent); }
+.pattern { align-items: center; }
+.pattern .ilg .w > [lang="pl"] { font-size: 1.15rem; font-weight: 700; }
+
+/* 名詞文 練習 */
+.ns-ex-grid { margin-top: 0; }
+.ns-jp { font-size: 1.4rem; font-weight: 700; margin: 0 0 14px; }
+.ns-cols { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.ns-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ns-col:has(> :nth-child(3)) { grid-template-columns: repeat(3, 1fr); }
+@media (min-width: 560px) {
+  .ns-cols { grid-template-columns: 1fr minmax(0, .8fr) 1fr; align-items: center; }
+  .ns-col, .ns-col:has(> :nth-child(3)) { grid-template-columns: 1fr; }
+}
+.ns-choice { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 6px; line-height: 1.3; }
+.ns-pl { font-size: 1.1rem; overflow-wrap: anywhere; }
+.ns-choice .g, .ns-to .g { font-size: .72rem; color: var(--muted); white-space: nowrap; font-weight: 400; }
+.ns-choice .g i, .ns-to .g i { font-style: normal; margin-left: 2px; padding: 0 3px; border-radius: 4px; background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--fg); }
+.ns-choice.correct::after, .ns-choice.wrong::after { position: absolute; top: 4px; right: 8px; }
+.ns-choice { position: relative; }
+.ns-to { grid-column: 1 / -1; display: flex; flex-direction: column; align-items: center; line-height: 1.3; }
+.ns-to .ns-pl { font-weight: 700; color: var(--accent); }
+.ns-choice[aria-pressed="true"]:not(:disabled) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--card)); font-weight: 700; }
