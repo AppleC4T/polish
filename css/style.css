@@ -1,11 +1,11 @@
 *, *::before, *::after { box-sizing: border-box; }
 :root {
-  --bg: #fbf7f2; --fg: #2b2622; --muted: #7a6f66; --accent: #c8102e;
+  --bg: #fbf7f2; --fg: #2b2622; --muted: #7a6f66; --accent: #b8620f;
   --card: #ffffff; --line: #e8dfd5;
   font-family: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #1d1a18; --fg: #f1ebe5; --muted: #a89c91; --accent: #ff5a6e; --card: #2a2623; --line: #3d3733; }
+  :root { --bg: #1d1a18; --fg: #f1ebe5; --muted: #a89c91; --accent: #f0a050; --card: #2a2623; --line: #3d3733; }
 }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.6; }
