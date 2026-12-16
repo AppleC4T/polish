@@ -130,21 +130,22 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
   color: #fff; background: var(--accent); border: 0; border-radius: 10px; cursor: pointer;
 }
 @media (prefers-color-scheme: dark) { .quiz-next { color: #1d1a18; } }
-.activity {
-  align-self: stretch; display: flex; flex-direction: column;
-  background: var(--bg); border: 1px solid var(--line); border-radius: 12px;
-  box-shadow: 0 1px 2px rgba(0,0,0,.05); transition: border-color .12s, box-shadow .12s;
-}
+.extra.plain { padding: 0; background: none; border: 0; border-radius: 0; overflow: visible; }
+.activity { align-self: stretch; display: flex; flex-direction: column; }
 .activity + .activity { margin-top: 10px; }
-.activity:hover { border-color: var(--accent); }
-.activity:has(> .sub-btn[aria-expanded="true"]) { border-color: var(--accent); }
 .activity > .sub-btn {
   margin: 0; width: 100%; min-height: 56px; padding: 10px 16px; gap: 10px;
-  font-size: 1.15rem; background: none; border: 0; border-radius: 12px;
+  font-size: 1.15rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(0,0,0,.05); transition: border-color .12s, box-shadow .12s;
 }
+.activity > .sub-btn:hover { border-color: var(--accent); box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+.activity > .sub-btn[aria-expanded="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, var(--card)); }
 .activity > .sub-btn::before { font-size: 1.3rem; line-height: 1; }
-.activity > .sub-panel { margin: 0; padding: 0 14px 14px; }
-.activity > .exercise:empty { display: none; }
+.activity > .sub-panel {
+  margin-top: 8px; padding: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  overflow-x: auto; animation: fadein .2s ease;
+}
+.activity > .exercise:empty { min-height: 56px; border-style: dashed; }
 .quiz-next[hidden] { display: none; }
 .quiz-q .quiz-hint-btn { margin: 0 0 0 auto; min-height: 36px; padding: 4px 12px; align-self: center; }
 .quiz-hint { margin: 0 0 12px; overflow-x: auto; }
