@@ -93,11 +93,16 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .gloss > span > span:last-child { font-size: .75rem; color: var(--muted); }
 .summary { min-width: 520px; font-size: .9rem; }
 .summary td, .summary th { vertical-align: top; }
-#btn-summary { padding-inline: 6px; }
-#btn-summary .jp { font-size: 1.05rem; white-space: nowrap; }
+#btn-summary, #btn-practice { padding-inline: 6px; }
+#btn-summary .jp, #btn-practice .jp { font-size: 1.05rem; white-space: nowrap; }
 .summary th { white-space: normal; } .summary tr > th:first-child { min-width: 5.5em; } .summary td { min-width: 7em; }
 .summary.examples { min-width: 460px; } .examples td { min-width: 0; }
 .examples td b { color: var(--fg); font-weight: 700; }
 .examples th b { color: inherit; }
 .examples .gl { color: var(--fg); }
 .examples tr:first-child th:first-child { background: none; }
+.case-row + .case-row { margin-top: 12px; }
+.activities { display: flex; flex-direction: column; align-items: flex-start; }
+.activities .sub-btn:first-child { margin-top: 0; }
+.activities .sub-panel { align-self: stretch; }
+.exercise:empty { min-height: 56px; border: 1px dashed var(--line); border-radius: 10px; }

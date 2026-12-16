@@ -157,6 +157,19 @@
 </table>
     </div>
   </div>
+  <div class="case-row">
+    <button type="button" class="btn case-btn" id="btn-practice" data-case="practice" aria-expanded="false" aria-controls="extra-practice"><span class="jp">練習</span></button>
+    <div class="extra" id="extra-practice" role="region" aria-labelledby="btn-practice" hidden>
+      <div class="activities">
+      <button type="button" class="sub-btn" id="btn-ex-select" aria-expanded="false" aria-controls="ex-select">形の選択</button>
+      <div id="ex-select" class="sub-panel exercise" role="region" aria-labelledby="btn-ex-select" hidden></div>
+      <button type="button" class="sub-btn" id="btn-ex-fill" aria-expanded="false" aria-controls="ex-fill">形の埋め込み</button>
+      <div id="ex-fill" class="sub-panel exercise" role="region" aria-labelledby="btn-ex-fill" hidden></div>
+      <button type="button" class="sub-btn" id="btn-ex-mixed" aria-expanded="false" aria-controls="ex-mixed">活用総合練習</button>
+      <div id="ex-mixed" class="sub-panel exercise" role="region" aria-labelledby="btn-ex-mixed" hidden></div>
+      </div>
+    </div>
+  </div>
 </section>
 </main>
 <script>
@@ -184,13 +197,12 @@
     setCase(b.dataset.case, open);
     setHash(open ? '#' + b.dataset.case : '#cases');
   });
-  const sb = document.getElementById('btn-consonants');
-  sb.addEventListener('click', e => {
+  document.querySelectorAll('.sub-btn').forEach(sb => sb.addEventListener('click', e => {
     e.stopPropagation();
     const open = sb.getAttribute('aria-expanded') !== 'true';
     sb.setAttribute('aria-expanded', open);
-    document.getElementById('consonants').hidden = !open;
-  });
+    document.getElementById(sb.getAttribute('aria-controls')).hidden = !open;
+  }));
   const h = location.hash.slice(1);
   if (h === 'cases') setOpen(true);
   else if (h && document.getElementById('extra-' + h)) { setOpen(true); setCase(h, true); }
