@@ -257,3 +257,5 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .decl.conj tr:first-child th:empty { background: none; }
 .decl.conj td { white-space: nowrap; }
 .ns .explain strong { color: var(--accent); }
+.pattern { align-items: center; }
+.pattern .ilg .w > [lang="pl"] { font-size: 1.15rem; font-weight: 700; }
