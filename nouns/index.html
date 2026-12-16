@@ -219,6 +219,7 @@
 {
   const panel = document.getElementById('ex-select');
   const CASES = [['gen', '生格'], ['dat', '与格'], ['acc', '対格'], ['inst', '造格'], ['loc', '前置格'], ['voc', '呼格']];
+  const SECTION = { gen: 'dopelniacz', dat: 'celownik', acc: 'biernik', inst: 'narzednik', loc: 'miejscownik', voc: 'wolacz' };
   const IDX = { nom: 0, gen: 1, dat: 2, acc: 3, inst: 4, loc: 5, voc: 6 };
   const pick = a => a[Math.floor(Math.random() * a.length)];
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -231,7 +232,7 @@
       const ok = n.f[IDX[key]];
       const others = [...new Set(n.f.flat())].filter(x => !ok.includes(x));
       if (others.length < 2) continue;
-      return { n, label, answer: ok[0], choices: shuffle([ok[0], ...shuffle(others).slice(0, 2)]) };
+      return { n, key, label, answer: ok[0], choices: shuffle([ok[0], ...shuffle(others).slice(0, 2)]) };
     }
   };
   const render = () => {
@@ -241,6 +242,17 @@
     const head = el('p', 'quiz-q');
     const w = el('span', 'quiz-word', q.n.pl); w.lang = 'pl';
     head.append(w, el('span', 'quiz-case', q.label));
+    const hintBtn = el('button', 'sub-btn quiz-hint-btn', '活用表'); hintBtn.type = 'button';
+    hintBtn.setAttribute('aria-expanded', 'false'); hintBtn.setAttribute('aria-controls', 'quiz-hint');
+    const hint = el('div', 'quiz-hint'); hint.id = 'quiz-hint'; hint.hidden = true;
+    const table = document.querySelector('#extra-' + SECTION[q.key] + ' .decl');
+    if (table) hint.append(table.cloneNode(true));
+    hintBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = hint.hidden;
+      hint.hidden = !open; hintBtn.setAttribute('aria-expanded', open);
+    });
+    head.append(hintBtn);
     const list = el('div', 'quiz-choices');
     const next = el('button', 'quiz-next', '次へ'); next.type = 'button'; next.hidden = true;
     next.addEventListener('click', e => { e.stopPropagation(); render(); panel.querySelector('.quiz-choices button').focus(); });
@@ -257,7 +269,7 @@
       });
       list.append(b);
     });
-    box.append(head, list, next);
+    box.append(head, hint, list, next);
     panel.append(box);
   };
   const start = () => {

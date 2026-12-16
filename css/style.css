@@ -135,3 +135,5 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .activity .sub-panel { align-self: stretch; }
 .activity + .activity { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 14px; }
 .quiz-next[hidden] { display: none; }
+.quiz-q .quiz-hint-btn { margin: 0 0 0 auto; min-height: 36px; padding: 4px 12px; align-self: center; }
+.quiz-hint { margin: 0 0 12px; overflow-x: auto; }
