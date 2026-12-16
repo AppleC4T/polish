@@ -5,8 +5,6 @@
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
-  const CASE = ['主', '生', '与', '対', '造', '前'];
-  const OBLIQUE = [1, 2, 3, 4, 5];
   const GEN = { m: '男', f: '女', n: '中' };
 
   // Japanese labels for the nouns used (from new-express-vocab meanings)
@@ -32,10 +30,10 @@
   };
 
   const PRON = {
-    ja: { ja: '私', person: 0, wrong: [['mnie', 1], ['mną', 4]] },
-    ty: { ja: '君', person: 1, wrong: [['ciebie', 1], ['tobie', 2], ['tobą', 4]] },
-    on: { ja: '彼', person: 2, g: 'm', wrong: [['jego', 1], ['jemu', 2], ['nim', 4]] },
-    ona: { ja: '彼女', person: 2, g: 'f', wrong: [['jej', 1], ['nią', 4]] }
+    ja: { ja: '私', person: 0, inst: 'mną' },
+    ty: { ja: '君', person: 1, inst: 'tobą' },
+    on: { ja: '彼', person: 2, g: 'm', inst: 'nim' },
+    ona: { ja: '彼女', person: 2, g: 'f', inst: 'nią' }
   };
   const BYC = [['jestem', '1単'], ['jesteś', '2単'], ['jest', '3単'], ['jesteśmy', '1複'], ['jesteście', '2複'], ['są', '3複']];
 
@@ -122,13 +120,11 @@
   const subject = (w, allowPron) => {
     if (allowPron && PRON[w]) {
       const p = PRON[w];
-      const [wf, wc] = pick(p.wrong);
-      return { ja: p.ja, person: p.person, g: p.g, opts: [{ pl: w, ja: p.ja, tag: '主', ok: true }, { pl: wf, ja: p.ja, tag: CASE[wc] }] };
+      return { ja: p.ja, person: p.person, g: p.g, opts: [{ pl: w, ja: p.ja, tag: '主', ok: true }, { pl: p.inst, ja: p.ja, tag: '造' }] };
     }
     const n = nouns[w];
     const nom = form(w, 0);
-    const c = pick(OBLIQUE.filter(i => form(w, i) !== nom));
-    return { ja: JA[w], person: 2, g: n.g, opts: [{ pl: nom, ja: JA[w], tag: '主', ok: true }, { pl: form(w, c), ja: JA[w], tag: CASE[c] }] };
+    return { ja: JA[w], person: 2, g: n.g, opts: [{ pl: nom, ja: JA[w], tag: '主', ok: true }, { pl: form(w, 4), ja: JA[w], tag: '造' }] };
   };
 
   const subjectsOf = (gr, useTo) => {
@@ -152,14 +148,9 @@
       const a = pick(gr.a.filter(x => !(ADJ_SKIP[sw] || []).includes(x[0])));
       const g = S.g || pick(['m', 'f']);
       const f = adjForms(a[0], g);
-      const wrongs = [{ pl: f.inst, ja: a[1], tag: GEN[g] + '造' }];
-      if (S.g && g !== 'n') {
-        const og = g === 'm' ? 'f' : 'm';
-        wrongs.push({ pl: adjForms(a[0], og).nom, ja: a[1], tag: GEN[og] + '主' });
-      }
       return {
         jp: `${S.ja}は${a[2]}。`,
-        cols: [shuffle(S.opts), verbCol(S.person), shuffle([{ pl: f.nom, ja: a[1], tag: GEN[g] + '主', ok: true }, pick(wrongs)])]
+        cols: [shuffle(S.opts), verbCol(S.person), shuffle([{ pl: f.nom, ja: a[1], tag: GEN[g] + '主', ok: true }, { pl: f.inst, ja: a[1], tag: GEN[g] + '造' }])]
       };
     }
     const useTo = kind === 'to';
@@ -193,7 +184,15 @@
     const row = el('div', 'ns-cols');
     const next = el('button', 'quiz-next', '次へ'); next.type = 'button'; next.hidden = true;
     next.addEventListener('click', () => { render(); panel.querySelector('.ns-choice').focus(); });
-    let left = q.cols.filter(Boolean).length;
+    const picked = new Map(), cols = [];
+    const reveal = () => {
+      cols.forEach(([c, col]) => [...c.children].forEach((x, i) => {
+        x.disabled = true;
+        if (col[i].ok) x.classList.add('correct');
+        else if (picked.get(c) === col[i]) x.classList.add('wrong');
+      }));
+      next.hidden = false; next.focus();
+    };
     q.cols.forEach(col => {
       const c = el('div', 'ns-col');
       if (!col) {
@@ -202,15 +201,14 @@
         t.append(w, el('span', 'g', '連辞'));
         c.append(t);
       } else {
+        cols.push([c, col]);
         col.forEach(o => {
           const b = choice(o);
           b.addEventListener('click', () => {
-            [...c.children].forEach((x, i) => {
-              x.disabled = true;
-              if (col[i].ok) x.classList.add('correct');
-            });
-            if (!o.ok) b.classList.add('wrong');
-            if (--left === 0) { next.hidden = false; next.focus(); }
+            if (b.disabled) return;
+            [...c.children].forEach(x => x.setAttribute('aria-pressed', x === b));
+            picked.set(c, o);
+            if (picked.size === cols.length) reveal();
           });
           c.append(b);
         });
