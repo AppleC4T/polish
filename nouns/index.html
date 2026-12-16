@@ -279,7 +279,7 @@
   };
   const start = () => {
     if (nouns) return;
-    loading = loading || fetch('../data/noun-forms.json').then(r => r.json()).then(d => { nouns = d; render(); });
+    loading = loading || fetch('../data/noun-forms.json').then(r => r.json()).then(d => { nouns = d.filter(n => n.g !== 'pl'); render(); });
   };
   document.getElementById('btn-ex-select').addEventListener('click', start);
   if (!panel.hidden) start();
