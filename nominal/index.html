@@ -63,6 +63,15 @@
 <li class="ex"><div class="ilg"><span class="w"><span lang="pl">Skończył</span><span class="g">終えた<i>3単男</i></span></span><span class="w"><span lang="pl">studia</span><span class="g">大学<i>複対</i></span></span><span class="w"><span lang="pl">i</span><span class="g">そして</span></span><span class="w"><span lang="pl"><b>został</b></span><span class="g">なった<i>3単男</i></span></span><span class="w"><span lang="pl">lekarzem.</span><span class="g">医者<i>造</i></span></span></div><p class="tr">彼は大学を終えると医者になった。</p></li>
 <li class="ex"><div class="ilg"><span class="w"><span lang="pl">Dobrze</span><span class="g">良い<i>副</i></span></span><span class="w"><span lang="pl"><b>jest</b></span><span class="g">である<i>3単</i></span></span><span class="w"><span lang="pl">być</span><span class="g">である<i>不定形</i></span></span><span class="w"><span lang="pl">młodym.</span><span class="g">若い<i>造</i></span></span></div><p class="tr">若いということは素晴らしいことだ。</p></li></ul>
 </section>
+<hr class="sep">
+<div class="grid ns-grid ns-ex-grid">
+  <button type="button" class="btn sec-toggle" aria-expanded="false" aria-controls="ex"><span class="jp">練習</span></button>
+</div>
+
+<section id="ex" class="cases" aria-labelledby="ex-h" hidden>
+  <h2 id="ex-h">練習</h2>
+  <div id="ns-quiz" class="exercise"></div>
+</section>
 </main>
 <script>
 {
@@ -80,8 +89,9 @@
     setHash(was ? location.pathname : '#' + id);
   }));
   const h = location.hash.slice(1);
-  if (h === 'to' || h === 'byc') open(h);
+  if (h === 'to' || h === 'byc' || h === 'ex') open(h);
 }
 </script>
+<script src="practice.js"></script>
 </body>
 </html>
