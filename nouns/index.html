@@ -293,7 +293,8 @@
     Object.assign(input, { type: 'text', lang: 'pl', autocomplete: 'off', autocapitalize: 'off', spellcheck: false });
     input.setAttribute('autocorrect', 'off'); input.setAttribute('aria-label', q.n.pl + ' ' + q.label);
     const check = el('button', 'quiz-check', '確認'); check.type = 'submit';
-    form.append(input, check);
+    const field = el('div', 'quiz-field'); field.append(input);
+    form.append(field, check);
     const keys = el('div', 'quiz-keys');
     DIACRITICS.forEach(ch => {
       const k = el('button', 'quiz-key', ch); k.type = 'button'; k.lang = 'pl';
@@ -306,7 +307,6 @@
       });
       keys.append(k);
     });
-    const result = el('div', 'quiz-result'); result.hidden = true;
     const next = nextButton(() => { renderFill(panel); panel.querySelector('.quiz-input').focus(); });
     form.addEventListener('submit', e => {
       e.preventDefault();
@@ -316,12 +316,15 @@
       input.disabled = check.disabled = true;
       keys.querySelectorAll('button').forEach(k => k.disabled = true);
       input.classList.add(right ? 'correct' : 'wrong');
-      result.replaceChildren();
-      if (!right) { const a = el('span', 'quiz-answer', q.answer); a.lang = 'pl'; result.append(a); result.hidden = false; }
+      if (!right) {
+        const shown = el('div', 'quiz-shown'); shown.lang = 'pl';
+        shown.append(el('s', 'quiz-typed', v), el('span', 'quiz-answer', q.answer));
+        field.classList.add('wrong'); field.append(shown);
+      }
       next.hidden = false; next.focus();
     });
     form.addEventListener('click', e => e.stopPropagation());
-    const foot = el('div', 'quiz-foot'); foot.append(result, next);
+    const foot = el('div', 'quiz-foot'); foot.append(next);
     box.append(...header(q, panel.id), form, keys, foot);
     panel.replaceChildren(box);
   };

@@ -175,11 +175,17 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 }
 .quiz-key:not(:disabled):hover { border-color: var(--accent); }
 .quiz-key:disabled { opacity: .5; cursor: default; }
-.quiz-result { margin: 12px 0 0; }
-.quiz-answer { display: inline-block; padding: 6px 14px; font-size: 1.15rem; font-weight: 700; border: 2px solid #1e8a4c; border-radius: 12px; background: color-mix(in srgb, #1e8a4c 12%, var(--card)); }
-.quiz-answer::after { content: " ✓"; color: #1e8a4c; }
 /* keep 次へ space reserved so the box doesn't change size */
 .quiz-foot { display: flex; align-items: center; gap: 10px; margin-top: 14px; min-height: 48px; }
 .quiz-foot .quiz-next { margin: 0 0 0 auto; }
-.quiz-foot .quiz-next[hidden], .quiz-foot .quiz-result[hidden] { display: block; visibility: hidden; }
-.quiz-foot .quiz-result { margin: 0; min-width: 0; }
+.quiz-foot .quiz-next[hidden] { display: block; visibility: hidden; }
+.quiz-field { flex: 1; min-width: 0; display: flex; }
+.quiz-field.wrong .quiz-input { display: none; }
+.quiz-shown {
+  flex: 1; min-width: 0; min-height: 52px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; padding: 8px 14px;
+  font-size: 1.15rem; border: 2px solid #c8102e; border-radius: 12px; background: color-mix(in srgb, #c8102e 12%, var(--card));
+}
+.quiz-typed { color: #c8102e; overflow-wrap: anywhere; }
+.quiz-answer { font-weight: 700; color: #1e8a4c; }
+.quiz-answer::after { content: " ✓"; }
+@media (prefers-color-scheme: dark) { .quiz-typed { color: var(--f); } .quiz-answer { color: var(--n); } }
