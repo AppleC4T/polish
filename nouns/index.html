@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>名詞｜ねこのポーランド語</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -12,8 +15,401 @@
 <h1>名詞</h1>
 <p class="lead" lang="pl">Rzeczownik</p>
 <div class="grid">
-    <a class="btn" href="cases/"><span class="jp">格</span><span class="sub" lang="pl">Przypadki</span></a>
+  <button type="button" class="btn" id="cases-toggle" aria-expanded="false" aria-controls="cases"><span class="jp">格</span><span class="sub" lang="pl">Przypadki</span></button>
 </div>
+<section id="cases" class="cases" aria-labelledby="cases-h" hidden>
+  <h2 id="cases-h">格</h2>
+  <p class="explain"><strong>格</strong>とはその語は文中で何の役割を果たすかを示すカテゴリー。（cf. 日本語のガ、ヲなどの格助詞）ポーランド語には7つの格を区別する。名詞は格変化を受け、文でとる格に合わせて語尾が変わる。</p>
+  <table class="example">
+    <caption>例：student〈学生〉の単数活用</caption>
+    <tr><th>主格</th><td><span lang="pl">Śpiewa <b>student</b>.</span><span class="ja">学生が歌う。</span></td></tr>
+    <tr><th>生格</th><td><span lang="pl">To jest pokój <b>studenta</b>.</span><span class="ja">これは学生の部屋です。</span></td></tr>
+    <tr><th>与格</th><td><span lang="pl">Dziękuję <b>studentowi</b>.</span><span class="ja">私は学生に感謝している。</span></td></tr>
+    <tr><th>対格</th><td><span lang="pl">Zaprosiłem <b>studenta</b>.</span><span class="ja">私は学生を招待した。</span></td></tr>
+    <tr><th>造格</th><td><span lang="pl">Jestem <b>studentem</b>.</span><span class="ja">私は学生です。</span></td></tr>
+    <tr><th>前置格</th><td><span lang="pl">Opowiadam o <b>studencie</b>.</span><span class="ja">私は学生について語る。</span></td></tr>
+    <tr><th>呼格</th><td><span lang="pl"><b>Studencie!</b></span><span class="ja">学生よ！</span></td></tr>
+  </table>
+  <hr class="sep">
+  <ul class="case-list">
+    <li class="case-row">
+      <div class="btn static"><span class="jp">主格</span><span class="sub" lang="pl">Mianownik</span></div>
+      <p class="explain">主語を表す。（日本語のガに対応）名詞の原形としても使われる。</p>
+    </li>
+    <li class="case-row">
+      <button type="button" class="btn case-btn" id="btn-dopelniacz" data-case="dopelniacz" aria-expanded="false" aria-controls="extra-dopelniacz"><span class="jp">生格</span><span class="sub" lang="pl">Dopełniacz</span></button>
+      <p class="explain">属格とも呼ばれる。属性・所有を表す。（日本語のノに対応）</p>
+      <div class="extra" id="extra-dopelniacz" role="region" aria-labelledby="btn-dopelniacz" hidden>
+<table class="decl">
+<tr><th></th><th>主格</th><th>生格</th></tr>
+<tr><th class="g-m">男性（活動体）</th><td rowspan="2">-子音</td><td>+a</td></tr>
+<tr><th class="g-m">男性（不活動体）</th><td>+a/-u</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-y/-i</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-a</td></tr>
+</table>
+      </div>
+    </li>
+    <li class="case-row">
+      <button type="button" class="btn case-btn" id="btn-celownik" data-case="celownik" aria-expanded="false" aria-controls="extra-celownik"><span class="jp">与格</span><span class="sub" lang="pl">Celownik</span></button>
+      <p class="explain">主に間接目的語（動作・影響の受け手）を表す。（日本語の相手のニに対応）<span class="gloss"><span><span>猫に</span><span>間接目的語</span></span><span><span>エサを</span><span>直接目的語</span></span><span><span>あげる。</span><span>述語</span></span></span></p>
+      <div class="extra" id="extra-celownik" role="region" aria-labelledby="btn-celownik" hidden>
+<table class="decl">
+<tr><th></th><th>主格</th><th>与格</th></tr>
+<tr><th class="g-m">男性</th><td>-子音</td><td>+owi (-u)</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-’e (-y/i)</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-u</td></tr>
+</table>
+      </div>
+    </li>
+    <li class="case-row">
+      <button type="button" class="btn case-btn" id="btn-biernik" data-case="biernik" aria-expanded="false" aria-controls="extra-biernik"><span class="jp">対格</span><span class="sub" lang="pl">Biernik</span></button>
+      <p class="explain">動作の対象を表す。目的語が2つある場合、直接目的語に当たる。（日本語のヲに対応）</p>
+      <div class="extra" id="extra-biernik" role="region" aria-labelledby="btn-biernik" hidden>
+<table class="decl">
+<tr><th></th><th>主格</th><th>対格</th></tr>
+<tr><th class="g-m">男性（活動体）</th><td rowspan="2">-子音</td><td>+a</td></tr>
+<tr><th class="g-m">男性（不活動体）</th><td>-</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-ę</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-</td></tr>
+</table>
+      </div>
+    </li>
+    <li class="case-row">
+      <button type="button" class="btn case-btn" id="btn-miejscownik" data-case="miejscownik" aria-expanded="false" aria-controls="extra-miejscownik"><span class="jp">前置格</span><span class="sub" lang="pl">Miejscownik</span></button>
+      <p class="explain">場所、言語行為（話す、言う、討論する、訊ねる、願うなど）の話題を表す。前置詞の大半を伴う。（日本語の場所のニ・デに対応）</p>
+      <div class="extra" id="extra-miejscownik" role="region" aria-labelledby="btn-miejscownik" hidden>
+<table class="decl">
+<tr><th></th><th>主格</th><th>前置格</th></tr>
+<tr><th class="g-m">男性</th><td>-子音</td><td>+e(硬子音-)<br>+u(k-,g-,h-,ch-;軟子音-)</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-e(硬子音-)<br>-i(軟子音-)</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-e(硬子音-)<br>-u(k-,g-,h-,ch-;軟子音-)</td></tr>
+</table>
+<button type="button" class="sub-btn" id="btn-consonants" aria-expanded="false" aria-controls="consonants">子音変化</button>
+<div id="consonants" class="sub-panel" role="region" aria-labelledby="btn-consonants" hidden>
+<table class="decl">
+<tr><th class="g-m">男性</th><th class="g-f">女性</th><th class="g-n">中性</th><th>前置格</th></tr>
+<tr><td class="g-m">-p</td><td class="g-f">-pa</td><td class="g-n">-po</td><td>-pie</td></tr>
+<tr><td class="g-m">-b</td><td class="g-f">-ba</td><td class="g-n">-bo</td><td>-bie</td></tr>
+<tr><td class="g-m">-f</td><td class="g-f">-fa</td><td class="g-n">-fo</td><td>-fie</td></tr>
+<tr><td class="g-m">-w</td><td class="g-f">-wa</td><td class="g-n">-wo</td><td>-wie</td></tr>
+<tr><td class="g-m">-m</td><td class="g-f">-ma</td><td class="g-n">-mo</td><td>-mie</td></tr>
+<tr><td class="g-m">-t</td><td class="g-f">-ta</td><td class="g-n">-to</td><td>-cie</td></tr>
+<tr><td class="g-m">-d</td><td class="g-f">-da</td><td class="g-n">-do</td><td>-dzie</td></tr>
+<tr><td class="g-m">-s</td><td class="g-f">-sa</td><td class="g-n">-so</td><td>-sie</td></tr>
+<tr><td class="g-m">-z</td><td class="g-f">-za</td><td class="g-n">-zo</td><td>-zie</td></tr>
+<tr><td class="g-m">-n</td><td class="g-f">-na</td><td class="g-n">-no</td><td>-nie</td></tr>
+<tr><td class="g-m">-ł</td><td class="g-f">-ła</td><td class="g-n">-ło</td><td>-le</td></tr>
+<tr><td class="g-m">-r</td><td class="g-f">-ra</td><td class="g-n">-ro</td><td>-rze</td></tr>
+<tr><td class="g-m">-st</td><td class="g-f">-sta</td><td class="g-n">-sto</td><td>-ście</td></tr>
+<tr><td class="g-m">-zd</td><td class="g-f">-zda</td><td class="g-n">-zdo</td><td>-ździe</td></tr>
+</table>
+</div>
+      </div>
+    </li>
+    <li class="case-row">
+      <button type="button" class="btn case-btn" id="btn-narzednik" data-case="narzednik" aria-expanded="false" aria-controls="extra-narzednik"><span class="jp">造格</span><span class="sub" lang="pl">Narzędnik</span></button>
+      <p class="explain">手段・道具・相手を表す。（日本語の手段のデに対応）</p>
+      <div class="extra" id="extra-narzednik" role="region" aria-labelledby="btn-narzednik" hidden>
+<table class="decl">
+<tr><th></th><th>主格</th><th>造格</th></tr>
+<tr><th class="g-m">男性</th><td>-子音</td><td>+em</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-ą</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-em</td></tr>
+</table>
+      </div>
+    </li>
+    <li class="case-row">
+      <button type="button" class="btn case-btn" id="btn-wolacz" data-case="wolacz" aria-expanded="false" aria-controls="extra-wolacz"><span class="jp">呼格</span><span class="sub" lang="pl">Wołacz</span></button>
+      <p class="explain">呼びかけを表す。（日本語の詠嘆のヨに対応）</p>
+      <div class="extra" id="extra-wolacz" role="region" aria-labelledby="btn-wolacz" hidden>
+<table class="decl">
+<tr><th></th><th>主格</th><th>呼格</th></tr>
+<tr><th class="g-m">男性</th><td>-子音</td><td>+’e (硬子音)<br>+u (k-,g-,h-,ch-;軟子音-)</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-o</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-o</td></tr>
+</table>
+      </div>
+    </li>
+  </ul>
+  <hr class="sep">
+  <div class="case-row">
+    <button type="button" class="btn case-btn" id="btn-summary" data-case="summary" aria-expanded="false" aria-controls="extra-summary"><span class="jp">格のまとめ</span></button>
+    <div class="extra" id="extra-summary" role="region" aria-labelledby="btn-summary" hidden>
+<table class="decl summary">
+<tr><th rowspan="2"></th><th colspan="3" class="g-m">男性</th><th rowspan="2" class="g-f">女性</th><th rowspan="2" class="g-n">中性</th></tr>
+<tr><th class="g-m">人称</th><th class="g-m">非人称有生</th><th class="g-m">無生</th></tr>
+<tr><th>主格 [が]</th><td class="g-m" colspan="3">-子音</td><td class="g-f">-a</td><td class="g-n">-o -e</td></tr>
+<tr><th>属格 [の]</th><td class="g-m" colspan="2">-a [+無生男性名詞の一部]</td><td class="g-m">-u</td><td class="g-f">-y [硬子音-]<br>-i [軟子音-, k-, g- ]</td><td class="g-n">-a</td></tr>
+<tr><th>与格 [に(相手)]</th><td class="g-m" colspan="3">-owi<br>-u [数例のみ]</td><td class="g-f">-’e [硬子音-]<br>-i -y</td><td class="g-n">-u</td></tr>
+<tr><th>対格 [を]</th><td class="g-m" colspan="2">-a [+無生男性名詞の一部]</td><td class="g-m">-∅</td><td class="g-f">-ę<br>[例外pani→panią]</td><td class="g-n">-∅</td></tr>
+<tr><th>造格 [で、と]</th><td class="g-m" colspan="3">-em<br>-iem [k-, g-]</td><td class="g-f">-ą</td><td class="g-n">-em<br>-iem [k-, g-]</td></tr>
+<tr><th>前置格 [に(場所)]</th><td class="g-m" colspan="3">-e [硬子音-]<br>-u [軟子音-, k-, g-, ch-]</td><td class="g-f">-e [硬子音-]<br>-i -y [軟子音]</td><td class="g-n">-e [硬子音-]<br>-u [軟子音-, k-, g-, ch-]</td></tr>
+<tr><th>呼格 [よ]</th><td class="g-m" colspan="3">-e [硬子音-]<br>-u [軟子音-, k-, g-, ch-]</td><td class="g-f">-o<br>-u [人物名の軟子音-]</td><td class="g-n">-∅</td></tr>
+</table>
+<table class="decl summary examples">
+<tr><th>主</th><th class="g-m"><span lang="pl">kot</span><br><span class="gl">猫</span></th><th class="g-m"><span lang="pl">lis</span><br><span class="gl">キツネ</span></th><th class="g-m"><span lang="pl">kamień</span><br><span class="gl">石</span></th><th class="g-f"><span lang="pl">łyżk<b>a</b></span><br><span class="gl">スプーン</span></th><th class="g-n"><span lang="pl">nieb<b>o</b></span><br><span class="gl">空</span></th></tr>
+<tr><th>属</th><td class="g-m" lang="pl">kot<b>a</b></td><td class="g-m" lang="pl">lis<b>a</b></td><td class="g-m" lang="pl">kamieni<b>a</b></td><td class="g-f" lang="pl">łyżk<b>i</b></td><td class="g-n" lang="pl">nieb<b>a</b></td></tr>
+<tr><th>与</th><td class="g-m" lang="pl">kot<b>u</b></td><td class="g-m" lang="pl">lis<b>owi</b></td><td class="g-m" lang="pl">kamieni<b>owi</b></td><td class="g-f" lang="pl">łyżc<b>e</b></td><td class="g-n" lang="pl">nieb<b>u</b></td></tr>
+<tr><th>対</th><td class="g-m" lang="pl">kot<b>a</b></td><td class="g-m" lang="pl">lis<b>a</b></td><td class="g-m" lang="pl">kamień</td><td class="g-f" lang="pl">łyżk<b>ę</b></td><td class="g-n" lang="pl">nieb<b>o</b></td></tr>
+<tr><th>造</th><td class="g-m" lang="pl">kot<b>em</b></td><td class="g-m" lang="pl">lis<b>em</b></td><td class="g-m" lang="pl">kamieni<b>em</b></td><td class="g-f" lang="pl">łyżk<b>ą</b></td><td class="g-n" lang="pl">nieb<b>em</b></td></tr>
+<tr><th>前置</th><td class="g-m" lang="pl">koci<b>e</b></td><td class="g-m" lang="pl">lisi<b>e</b></td><td class="g-m" lang="pl">kamieni<b>u</b></td><td class="g-f" lang="pl">łyżc<b>e</b></td><td class="g-n" lang="pl">niebi<b>e</b></td></tr>
+<tr><th>呼</th><td class="g-m" lang="pl">koci<b>e</b></td><td class="g-m" lang="pl">lisi<b>e</b></td><td class="g-m" lang="pl">kamieni<b>u</b></td><td class="g-f" lang="pl">łyżk<b>o</b></td><td class="g-n" lang="pl">nieb<b>o</b></td></tr>
+</table>
+    </div>
+  </div>
+  <hr class="sep">
+  <div class="case-row">
+    <button type="button" class="btn case-btn" id="btn-practice" data-case="practice" aria-expanded="false" aria-controls="extra-practice"><span class="jp">練習</span></button>
+    <div class="extra plain" id="extra-practice" role="region" aria-labelledby="btn-practice" hidden>
+      <div class="activities">
+      <div class="activity">
+        <button type="button" class="sub-btn" id="btn-ex-select" aria-expanded="false" aria-controls="ex-select">形の選択</button>
+        <div id="ex-select" class="sub-panel exercise" role="region" aria-labelledby="btn-ex-select" hidden></div>
+      </div>
+      <div class="activity">
+        <button type="button" class="sub-btn" id="btn-ex-fill" aria-expanded="false" aria-controls="ex-fill">形の埋め込み</button>
+        <div id="ex-fill" class="sub-panel exercise" role="region" aria-labelledby="btn-ex-fill" hidden></div>
+      </div>
+      <div class="activity">
+        <button type="button" class="sub-btn" id="btn-ex-mixed" aria-expanded="false" aria-controls="ex-mixed">活用総合練習</button>
+        <div id="ex-mixed" class="sub-panel exercise" role="region" aria-labelledby="btn-ex-mixed" hidden></div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
+<script>
+{
+  const toggle = document.getElementById('cases-toggle');
+  const box = document.getElementById('cases');
+  const setHash = h => { try { history.replaceState(null, '', h); } catch (e) {} };
+  const setOpen = open => {
+    box.hidden = !open;
+    toggle.setAttribute('aria-expanded', open);
+  };
+  const setCase = (id, open) => {
+    const b = document.getElementById('btn-' + id);
+    b.setAttribute('aria-expanded', open);
+    document.getElementById('extra-' + id).hidden = !open;
+  };
+  toggle.addEventListener('click', () => {
+    setOpen(box.hidden);
+    setHash(box.hidden ? location.pathname : '#cases');
+  });
+  box.addEventListener('click', e => {
+    const b = e.target.closest('.case-btn');
+    if (!b) return;
+    const open = b.getAttribute('aria-expanded') !== 'true';
+    setCase(b.dataset.case, open);
+    setHash(open ? '#' + b.dataset.case : '#cases');
+  });
+  document.querySelectorAll('.sub-btn').forEach(sb => sb.addEventListener('click', e => {
+    e.stopPropagation();
+    const open = sb.getAttribute('aria-expanded') !== 'true';
+    sb.setAttribute('aria-expanded', open);
+    document.getElementById(sb.getAttribute('aria-controls')).hidden = !open;
+  }));
+  const h = location.hash.slice(1);
+  if (h === 'cases') setOpen(true);
+  else if (h && document.getElementById('extra-' + h)) { setOpen(true); setCase(h, true); }
+}
+</script>
+<script>
+{
+  const CASES = [['gen', '生格'], ['dat', '与格'], ['acc', '対格'], ['inst', '造格'], ['loc', '前置格'], ['voc', '呼格']];
+  const SECTION = { gen: 'dopelniacz', dat: 'celownik', acc: 'biernik', inst: 'narzednik', loc: 'miejscownik', voc: 'wolacz' };
+  const IDX = { nom: 0, gen: 1, dat: 2, acc: 3, inst: 4, loc: 5, voc: 6 };
+  const DIACRITICS = ['ą', 'ć', 'ę', 'ł', 'ń', 'ó', 'ś', 'ź', 'ż'];
+  const pick = a => a[Math.floor(Math.random() * a.length)];
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  let nouns = null, loading = null;
+  const load = () => loading = loading || fetch('../data/noun-forms.json').then(r => r.json()).then(d => { nouns = d.filter(n => n.g !== 'pl'); });
+  const makeQuestion = () => {
+    for (let tries = 0; tries < 200; tries++) {
+      const n = pick(nouns);
+      const [key, label] = pick(CASES);
+      const ok = n.f[IDX[key]];
+      const others = shuffle([...new Set(n.f.flat())].filter(x => !ok.includes(x)));
+      const errs = shuffle((n.e && n.e[IDX[key]] || []).slice());
+      if (others.length + errs.length < 2) continue;
+      const nErr = Math.min(errs.length, 2 - Math.min(others.length, errs.length >= 2 && Math.random() < .35 ? 0 : 1));
+      const wrong = [...errs.slice(0, nErr), ...others].slice(0, 2);
+      return { n, key, label, ok, answer: ok[0], choices: shuffle([ok[0], ...wrong]) };
+    }
+  };
+  const header = (q, id) => {
+    const head = el('div', 'quiz-q');
+    const w = el('span', 'quiz-word g-' + q.n.g, q.n.pl); w.lang = 'pl';
+    const wbox = el('span', 'quiz-wordbox'); wbox.append(w);
+    if (q.n.ja) wbox.append(el('span', 'quiz-ja', q.n.ja));
+    head.append(wbox, el('span', 'quiz-case', q.label));
+    const hintBtn = el('button', 'sub-btn quiz-hint-btn', '活用表'); hintBtn.type = 'button';
+    hintBtn.setAttribute('aria-expanded', 'false'); hintBtn.setAttribute('aria-controls', id + '-hint');
+    const hint = el('div', 'quiz-hint'); hint.id = id + '-hint'; hint.hidden = true;
+    const table = document.querySelector('#extra-' + SECTION[q.key] + ' .decl');
+    if (table) hint.append(table.cloneNode(true));
+    hintBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = hint.hidden;
+      hint.hidden = !open; hintBtn.setAttribute('aria-expanded', open);
+    });
+    head.append(hintBtn);
+    return [head, hint];
+  };
+  const nextButton = onClick => {
+    const next = el('button', 'quiz-next', '次へ'); next.type = 'button'; next.hidden = true;
+    next.addEventListener('click', e => { e.stopPropagation(); onClick(); });
+    return next;
+  };
+  const renderSelect = panel => {
+    const q = makeQuestion();
+    const box = el('div', 'quiz');
+    const list = el('div', 'quiz-choices');
+    const next = nextButton(() => { renderSelect(panel); panel.querySelector('.quiz-choices button').focus(); });
+    q.choices.forEach(c => {
+      const b = el('button', 'quiz-choice', c); b.type = 'button'; b.lang = 'pl';
+      b.addEventListener('click', e => {
+        e.stopPropagation();
+        list.querySelectorAll('button').forEach(x => {
+          x.disabled = true;
+          if (x.textContent === q.answer) x.classList.add('correct');
+        });
+        if (c !== q.answer) b.classList.add('wrong');
+        next.hidden = false; next.focus();
+      });
+      list.append(b);
+    });
+    const foot = el('div', 'quiz-foot'); foot.append(next);
+    box.append(...header(q, panel.id), list, foot);
+    panel.replaceChildren(box);
+  };
+  const renderFill = panel => {
+    const q = makeQuestion();
+    const box = el('div', 'quiz');
+    const form = el('form', 'quiz-fill');
+    const input = el('input', 'quiz-input');
+    Object.assign(input, { type: 'text', lang: 'pl', autocomplete: 'off', autocapitalize: 'off', spellcheck: false });
+    input.setAttribute('autocorrect', 'off'); input.setAttribute('aria-label', q.n.pl + ' ' + q.label);
+    const check = el('button', 'quiz-check', '確認'); check.type = 'submit';
+    const field = el('div', 'quiz-field'); field.append(input);
+    form.append(field, check);
+    const keys = el('div', 'quiz-keys');
+    DIACRITICS.forEach(ch => {
+      const k = el('button', 'quiz-key', ch); k.type = 'button'; k.lang = 'pl';
+      k.addEventListener('mousedown', e => e.preventDefault());
+      k.addEventListener('click', e => {
+        e.stopPropagation();
+        if (input.disabled) return;
+        const s = input.selectionStart ?? input.value.length, t = input.selectionEnd ?? s;
+        input.setRangeText(ch, s, t, 'end'); input.focus();
+      });
+      keys.append(k);
+    });
+    const next = nextButton(() => { renderFill(panel); panel.querySelector('.quiz-input').focus(); });
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const v = input.value.trim();
+      if (!v || input.disabled) return;
+      const right = q.ok.some(x => x.toLowerCase() === v.toLowerCase());
+      input.disabled = check.disabled = true;
+      keys.querySelectorAll('button').forEach(k => k.disabled = true);
+      input.classList.add(right ? 'correct' : 'wrong');
+      if (!right) {
+        const shown = el('div', 'quiz-shown'); shown.lang = 'pl';
+        shown.append(el('s', 'quiz-typed', v), el('span', 'quiz-answer', q.answer));
+        field.classList.add('wrong'); field.append(shown);
+      }
+      next.hidden = false; next.focus();
+    });
+    form.addEventListener('click', e => e.stopPropagation());
+    const foot = el('div', 'quiz-foot'); foot.append(next);
+    box.append(...header(q, panel.id), form, keys, foot);
+    panel.replaceChildren(box);
+  };
+  const ALL_CASES = [['nom', '主格'], ...CASES];
+  const renderMixed = panel => {
+    const n = pick(nouns);
+    const given = new Set(['nom', ...shuffle(CASES.map(c => c[0])).slice(0, Math.floor(Math.random() * 3))]);
+    const box = el('div', 'quiz');
+    const head = el('div', 'quiz-q');
+    const w = el('span', 'quiz-word g-' + n.g, n.pl); w.lang = 'pl';
+    const wbox = el('span', 'quiz-wordbox'); wbox.append(w);
+    if (n.ja) wbox.append(el('span', 'quiz-ja', n.ja));
+    head.append(wbox);
+    const form = el('form', 'quiz-table-form');
+    const table = el('table', 'quiz-table');
+    const inputs = [];
+    let last = null;
+    ALL_CASES.forEach(([key, label]) => {
+      const tr = el('tr'); const th = el('th', null, label); const td = el('td');
+      const ok = n.f[IDX[key]];
+      if (given.has(key)) { const g = el('span', 'quiz-given', ok[0]); g.lang = 'pl'; td.append(g); }
+      else {
+        const input = el('input', 'quiz-input');
+        Object.assign(input, { type: 'text', lang: 'pl', autocomplete: 'off', autocapitalize: 'off', spellcheck: false });
+        input.setAttribute('autocorrect', 'off'); input.setAttribute('aria-label', label);
+        const field = el('div', 'quiz-field'); field.append(input); td.append(field);
+        input.addEventListener('focus', () => last = input);
+        input.addEventListener('keydown', e => {
+          if (e.key !== 'Enter' || e.isComposing) return;
+          const i = inputs.findIndex(x => x.input === input);
+          if (i < inputs.length - 1) { e.preventDefault(); inputs[i + 1].input.focus(); }
+        });
+        inputs.push({ input, field, ok });
+      }
+      tr.append(th, td); table.append(tr);
+    });
+    const check = el('button', 'quiz-check', '確認'); check.type = 'submit';
+    check.setAttribute('form', 'ex-mixed-form'); form.id = 'ex-mixed-form';
+    form.append(table);
+    const keys = el('div', 'quiz-keys');
+    DIACRITICS.forEach(ch => {
+      const k = el('button', 'quiz-key', ch); k.type = 'button'; k.lang = 'pl';
+      k.addEventListener('mousedown', e => e.preventDefault());
+      k.addEventListener('click', e => {
+        e.stopPropagation();
+        const input = last || inputs[0].input;
+        if (input.disabled) return;
+        const s = input.selectionStart ?? input.value.length, t = input.selectionEnd ?? s;
+        input.setRangeText(ch, s, t, 'end'); input.focus();
+      });
+      keys.append(k);
+    });
+    const next = nextButton(() => { renderMixed(panel); panel.querySelector('.quiz-input').focus(); });
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (check.disabled) return;
+      check.disabled = true;
+      keys.querySelectorAll('button').forEach(k => k.disabled = true);
+      inputs.forEach(({ input, field, ok }) => {
+        const v = input.value.trim();
+        const right = v && ok.some(x => x.toLowerCase() === v.toLowerCase());
+        input.disabled = true;
+        input.classList.add(right ? 'correct' : 'wrong');
+        if (!right) {
+          const shown = el('div', 'quiz-shown'); shown.lang = 'pl';
+          if (v) shown.append(el('s', 'quiz-typed', v));
+          shown.append(el('span', 'quiz-answer', ok[0]));
+          field.classList.add('wrong'); field.append(shown);
+        }
+      });
+      next.hidden = false; next.focus();
+    });
+    form.addEventListener('click', e => e.stopPropagation());
+    const foot = el('div', 'quiz-foot'); foot.append(check, next);
+    box.append(head, form, keys, foot);
+    panel.replaceChildren(box);
+  };
+  [['ex-select', renderSelect], ['ex-fill', renderFill], ['ex-mixed', renderMixed]].forEach(([id, render]) => {
+    const panel = document.getElementById(id);
+    let started = false;
+    const start = () => { if (started) return; started = true; load().then(() => render(panel)); };
+    document.getElementById('btn-' + id).addEventListener('click', start);
+    if (!panel.hidden) start();
+  });
+}
+</script>
 </body>
 </html>
