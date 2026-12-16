@@ -100,3 +100,4 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .examples td b { color: var(--fg); font-weight: 700; }
 .examples th b { color: inherit; }
 .examples .gl { color: var(--fg); }
+.examples tr:first-child th:first-child { background: none; }
