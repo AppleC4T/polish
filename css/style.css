@@ -75,7 +75,7 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .decl th.g-m { color: var(--m); background: color-mix(in srgb, var(--m) 10%, var(--card)); }
 .decl th.g-f { color: var(--f); background: color-mix(in srgb, var(--f) 10%, var(--card)); }
 .decl th.g-n { color: var(--n); background: color-mix(in srgb, var(--n) 10%, var(--card)); }
-.explain em { font-style: normal; font-weight: 700; color: var(--accent); }
+
 .example { border-collapse: collapse; margin: 14px 0 20px; width: 100%; }
 .example caption { text-align: left; font-weight: 700; color: var(--muted); padding-bottom: 4px; }
 .example th, .example td { padding: 6px 8px; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
@@ -83,3 +83,14 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .example td span { display: block; }
 .example td .ja { color: var(--muted); font-size: .9rem; }
 @media (min-width: 600px) { .example td span { display: inline-block; min-width: 50%; } }
+.explain strong { font-weight: 700; }
+.sep { border: 0; border-top: 1px solid var(--line); margin: 20px 0; }
+.gloss { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; }
+.gloss > span { display: flex; flex-direction: column; }
+.gloss > span > span:first-child { font-weight: 700; }
+.gloss > span > span:last-child { font-size: .75rem; color: var(--muted); }
+.summary { min-width: 520px; font-size: .9rem; }
+.summary td, .summary th { vertical-align: top; }
+#btn-summary { padding-inline: 6px; }
+#btn-summary .jp { font-size: 1.05rem; white-space: nowrap; }
+.summary th { white-space: normal; } .summary tr > th:first-child { min-width: 5.5em; } .summary td { min-width: 7em; }
