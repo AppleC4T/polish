@@ -217,14 +217,15 @@
 </script>
 <script>
 {
-  const panel = document.getElementById('ex-select');
   const CASES = [['gen', '生格'], ['dat', '与格'], ['acc', '対格'], ['inst', '造格'], ['loc', '前置格'], ['voc', '呼格']];
   const SECTION = { gen: 'dopelniacz', dat: 'celownik', acc: 'biernik', inst: 'narzednik', loc: 'miejscownik', voc: 'wolacz' };
   const IDX = { nom: 0, gen: 1, dat: 2, acc: 3, inst: 4, loc: 5, voc: 6 };
+  const DIACRITICS = ['ą', 'ć', 'ę', 'ł', 'ń', 'ó', 'ś', 'ź', 'ż'];
   const pick = a => a[Math.floor(Math.random() * a.length)];
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  let nouns = null, loading = null;
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  let nouns = null, loading = null;
+  const load = () => loading = loading || fetch('../data/noun-forms.json').then(r => r.json()).then(d => { nouns = d.filter(n => n.g !== 'pl'); });
   const makeQuestion = () => {
     for (let tries = 0; tries < 200; tries++) {
       const n = pick(nouns);
@@ -235,21 +236,18 @@
       if (others.length + errs.length < 2) continue;
       const nErr = Math.min(errs.length, 2 - Math.min(others.length, errs.length >= 2 && Math.random() < .35 ? 0 : 1));
       const wrong = [...errs.slice(0, nErr), ...others].slice(0, 2);
-      return { n, key, label, answer: ok[0], choices: shuffle([ok[0], ...wrong]) };
+      return { n, key, label, ok, answer: ok[0], choices: shuffle([ok[0], ...wrong]) };
     }
   };
-  const render = () => {
-    const q = makeQuestion();
-    panel.replaceChildren();
-    const box = el('div', 'quiz');
-    const head = el('p', 'quiz-q');
+  const header = (q, id) => {
+    const head = el('div', 'quiz-q');
     const w = el('span', 'quiz-word g-' + q.n.g, q.n.pl); w.lang = 'pl';
     const wbox = el('span', 'quiz-wordbox'); wbox.append(w);
     if (q.n.ja) wbox.append(el('span', 'quiz-ja', q.n.ja));
     head.append(wbox, el('span', 'quiz-case', q.label));
     const hintBtn = el('button', 'sub-btn quiz-hint-btn', '活用表'); hintBtn.type = 'button';
-    hintBtn.setAttribute('aria-expanded', 'false'); hintBtn.setAttribute('aria-controls', 'quiz-hint');
-    const hint = el('div', 'quiz-hint'); hint.id = 'quiz-hint'; hint.hidden = true;
+    hintBtn.setAttribute('aria-expanded', 'false'); hintBtn.setAttribute('aria-controls', id + '-hint');
+    const hint = el('div', 'quiz-hint'); hint.id = id + '-hint'; hint.hidden = true;
     const table = document.querySelector('#extra-' + SECTION[q.key] + ' .decl');
     if (table) hint.append(table.cloneNode(true));
     hintBtn.addEventListener('click', e => {
@@ -258,9 +256,18 @@
       hint.hidden = !open; hintBtn.setAttribute('aria-expanded', open);
     });
     head.append(hintBtn);
-    const list = el('div', 'quiz-choices');
+    return [head, hint];
+  };
+  const nextButton = onClick => {
     const next = el('button', 'quiz-next', '次へ'); next.type = 'button'; next.hidden = true;
-    next.addEventListener('click', e => { e.stopPropagation(); render(); panel.querySelector('.quiz-choices button').focus(); });
+    next.addEventListener('click', e => { e.stopPropagation(); onClick(); });
+    return next;
+  };
+  const renderSelect = panel => {
+    const q = makeQuestion();
+    const box = el('div', 'quiz');
+    const list = el('div', 'quiz-choices');
+    const next = nextButton(() => { renderSelect(panel); panel.querySelector('.quiz-choices button').focus(); });
     q.choices.forEach(c => {
       const b = el('button', 'quiz-choice', c); b.type = 'button'; b.lang = 'pl';
       b.addEventListener('click', e => {
@@ -274,15 +281,55 @@
       });
       list.append(b);
     });
-    box.append(head, hint, list, next);
-    panel.append(box);
+    box.append(...header(q, panel.id), list, next);
+    panel.replaceChildren(box);
   };
-  const start = () => {
-    if (nouns) return;
-    loading = loading || fetch('../data/noun-forms.json').then(r => r.json()).then(d => { nouns = d.filter(n => n.g !== 'pl'); render(); });
+  const renderFill = panel => {
+    const q = makeQuestion();
+    const box = el('div', 'quiz');
+    const form = el('form', 'quiz-fill');
+    const input = el('input', 'quiz-input');
+    Object.assign(input, { type: 'text', lang: 'pl', autocomplete: 'off', autocapitalize: 'off', spellcheck: false });
+    input.setAttribute('autocorrect', 'off'); input.setAttribute('aria-label', q.n.pl + ' ' + q.label);
+    const check = el('button', 'quiz-check', '確認'); check.type = 'submit';
+    form.append(input, check);
+    const keys = el('div', 'quiz-keys');
+    DIACRITICS.forEach(ch => {
+      const k = el('button', 'quiz-key', ch); k.type = 'button'; k.lang = 'pl';
+      k.addEventListener('mousedown', e => e.preventDefault());
+      k.addEventListener('click', e => {
+        e.stopPropagation();
+        if (input.disabled) return;
+        const s = input.selectionStart ?? input.value.length, t = input.selectionEnd ?? s;
+        input.setRangeText(ch, s, t, 'end'); input.focus();
+      });
+      keys.append(k);
+    });
+    const result = el('p', 'quiz-result'); result.hidden = true;
+    const next = nextButton(() => { renderFill(panel); panel.querySelector('.quiz-input').focus(); });
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const v = input.value.trim();
+      if (!v || input.disabled) return;
+      const right = q.ok.some(x => x.toLowerCase() === v.toLowerCase());
+      input.disabled = check.disabled = true;
+      keys.querySelectorAll('button').forEach(k => k.disabled = true);
+      input.classList.add(right ? 'correct' : 'wrong');
+      result.replaceChildren();
+      if (!right) { const a = el('span', 'quiz-answer', q.answer); a.lang = 'pl'; result.append(a); result.hidden = false; }
+      next.hidden = false; next.focus();
+    });
+    form.addEventListener('click', e => e.stopPropagation());
+    box.append(...header(q, panel.id), form, keys, result, next);
+    panel.replaceChildren(box);
   };
-  document.getElementById('btn-ex-select').addEventListener('click', start);
-  if (!panel.hidden) start();
+  [['ex-select', renderSelect], ['ex-fill', renderFill]].forEach(([id, render]) => {
+    const panel = document.getElementById(id);
+    let started = false;
+    const start = () => { if (started) return; started = true; load().then(() => render(panel)); };
+    document.getElementById('btn-' + id).addEventListener('click', start);
+    if (!panel.hidden) start();
+  });
 }
 </script>
 </body>
