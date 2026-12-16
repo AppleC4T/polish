@@ -240,7 +240,7 @@
     panel.replaceChildren();
     const box = el('div', 'quiz');
     const head = el('p', 'quiz-q');
-    const w = el('span', 'quiz-word', q.n.pl); w.lang = 'pl';
+    const w = el('span', 'quiz-word g-' + q.n.g, q.n.pl); w.lang = 'pl';
     head.append(w, el('span', 'quiz-case', q.label));
     const hintBtn = el('button', 'sub-btn quiz-hint-btn', '活用表'); hintBtn.type = 'button';
     hintBtn.setAttribute('aria-expanded', 'false'); hintBtn.setAttribute('aria-controls', 'quiz-hint');
