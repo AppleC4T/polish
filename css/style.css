@@ -54,6 +54,7 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .decl + .decl { margin-top: 12px; }
 .decl th, .decl td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: middle; }
 .decl tr:first-child th { background: color-mix(in srgb, var(--accent) 8%, var(--card)); }
+.decl tr:first-child th:empty { background: none; }
 .decl th { font-weight: 700; white-space: nowrap; }
 @media (max-width: 360px) { .case-row { grid-template-columns: 104px minmax(0, 1fr); } }
 .decl td:nth-child(2) { white-space: nowrap; }
