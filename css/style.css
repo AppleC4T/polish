@@ -189,3 +189,13 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .quiz-answer { font-weight: 700; color: #1e8a4c; }
 .quiz-answer::after { content: " ✓"; }
 @media (prefers-color-scheme: dark) { .quiz-typed { color: var(--f); } .quiz-answer { color: var(--n); } }
+/* 活用総合練習 */
+.quiz-table { border-collapse: collapse; width: 100%; }
+.quiz-table th, .quiz-table td { border-top: 1px solid var(--line); padding: 6px 4px; text-align: left; vertical-align: middle; }
+.quiz-table tr:first-child th, .quiz-table tr:first-child td { border-top: 0; }
+.quiz-table th { width: 4.5em; white-space: nowrap; font-weight: 700; }
+.quiz-table .quiz-input, .quiz-table .quiz-shown { min-height: 44px; padding: 6px 12px; font-size: 1.05rem; }
+.quiz-given { display: block; padding: 8px 14px; font-size: 1.05rem; font-weight: 700; }
+.quiz-table { table-layout: fixed; }
+.quiz-table .quiz-input { width: 100%; }
+.quiz-foot .quiz-check { min-height: 44px; }
