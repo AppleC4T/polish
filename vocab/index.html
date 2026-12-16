@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>語彙｜ねこのポーランド語</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<main class="wrap">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="../">ホーム</a> <span aria-hidden="true">›</span> <span aria-current="page">語彙</span></nav>
+<h1>語彙</h1>
+<p class="lead" lang="pl">Słownictwo</p>
+<div class="grid">
+  <button type="button" class="btn sec-toggle" aria-expanded="false" aria-controls="list"><span class="jp">語彙リスト</span><span class="sub" lang="pl">Lista słówek</span></button>
+  <button type="button" class="btn sec-toggle" aria-expanded="false" aria-controls="memo"><span class="jp">暗記</span><span class="sub" lang="pl">Zapamiętywanie</span></button>
+</div>
+
+<section id="list" class="cases" aria-labelledby="list-h" hidden>
+  <h2 id="list-h">語彙リスト</h2>
+  <div class="vfilters">
+    <input type="search" id="v-q" class="vsearch" placeholder="検索" aria-label="検索" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <div class="vselects">
+      <label><span>品詞</span><select id="v-pos"><option value="">すべて</option></select></label>
+      <label><span>テーマ</span><select id="v-theme"><option value="">すべて</option></select></label>
+    </div>
+  </div>
+  <p class="vcount" id="v-count" aria-live="polite"></p>
+  <ul class="vlist" id="v-list"></ul>
+</section>
+
+<section id="memo" class="cases" aria-labelledby="memo-h" hidden>
+  <h2 id="memo-h">暗記</h2>
+</section>
+</main>
+<script>
+{
+  const setHash = h => { try { history.replaceState(null, '', h); } catch (e) {} };
+  const toggles = [...document.querySelectorAll('.sec-toggle')];
+  const open = id => toggles.forEach(t => {
+    const on = t.getAttribute('aria-controls') === id;
+    t.setAttribute('aria-expanded', on);
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  toggles.forEach(t => t.addEventListener('click', () => {
+    const id = t.getAttribute('aria-controls');
+    const was = t.getAttribute('aria-expanded') === 'true';
+    open(was ? null : id);
+    setHash(was ? location.pathname : '#' + id);
+    if (!was && id === 'list') load();
+  }));
+
+  const POS = ['noun', 'verb', 'adj', 'adv', 'pron', 'num', 'prep', 'conj', 'particle', 'interj'];
+  const THEMES = ['人・家族', '人名', '職業', '国・地名・言語', '食べ物・飲み物', '時間・暦', '町・建物・場所', '交通・旅行', '学校・勉強', '仕事・お金', '文化・趣味', '自然・天気', '体・健康', '家・日用品', '気持ち・性格', 'コミュニケーション', '日常生活', '基本語'];
+  const G = { m: '男', f: '女', n: '中', pl: '複' };
+  const A = { impf: '不完', pf: '完' };
+  const q = document.getElementById('v-q'), selPos = document.getElementById('v-pos'), selTheme = document.getElementById('v-theme');
+  const list = document.getElementById('v-list'), count = document.getElementById('v-count');
+  const fold = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l');
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const tag = s => esc(s).replace(/【(.+?)】/g, '<span class="vtag">$1</span>');
+  let words = null, loading = null, legend = {};
+
+  const row = w => {
+    const tags = [];
+    if (w.gender) tags.push(`<span class="vtag g-${w.gender}">${G[w.gender]}</span>`);
+    if (w.aspect) tags.push(`<span class="vtag">${A[w.aspect]}</span>`);
+    const conj = w.conj ? `<sup>${w.conj}</sup>` : '';
+    const infl = w.infl ? `<span class="vinfl">, ${esc(w.infl)}</span>` : '';
+    const reading = w.reading ? `<span class="vinfl">［${esc(w.reading)}］</span>` : '';
+    const forms = w.forms ? ` <span class="vinfl">(${esc(w.forms)})</span>` : '';
+    return `<li class="vrow"><div class="vhead"><span class="vword${w.gender ? ' g-' + w.gender : ''}" lang="pl">${esc(w.pl)}${conj}</span>${infl}${reading}</div>` +
+      `<div class="vja">${tags.join('')}${tag(w.ja)}${forms}</div></li>`;
+  };
+  const render = () => {
+    if (!words) return;
+    const t = fold(q.value.trim()), p = selPos.value, th = selTheme.value;
+    const hits = words.filter(w => (!p || w.pos === p) && (!th || w.theme === th) &&
+      (!t || w._pl.includes(t) || w.ja.includes(q.value.trim())));
+    count.textContent = `${hits.length}語`;
+    list.innerHTML = hits.map(row).join('');
+  };
+  const load = () => loading = loading || fetch('../data/new-express-vocab.json').then(r => r.json()).then(d => {
+    legend = d.legend.pos;
+    selPos.insertAdjacentHTML('beforeend', POS.map(p => `<option value="${p}">${legend[p]}</option>`).join(''));
+    selTheme.insertAdjacentHTML('beforeend', THEMES.map(t => `<option value="${t}">${t}</option>`).join(''));
+    words = d.words.map(w => Object.assign({ _pl: fold(w.pl) }, w));
+    render();
+  });
+  q.addEventListener('input', render);
+  selPos.addEventListener('change', render);
+  selTheme.addEventListener('change', render);
+
+  const h = location.hash.slice(1);
+  if (h === 'list' || h === 'memo') { open(h); if (h === 'list') load(); }
+}
+</script>
+</body>
+</html>
