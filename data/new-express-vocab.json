@@ -1,0 +1,4109 @@
+{
+ "id": "new-express-vocab",
+ "title": "ニューエクスプレス 単語リスト",
+ "legend": {
+  "gender": {
+   "m": "男",
+   "f": "女",
+   "n": "中",
+   "pl": "複"
+  },
+  "aspect": {
+   "impf": "不完",
+   "pf": "完"
+  },
+  "conj": "現在人称変化のタイプ (1・2・3)",
+  "infl": "見出し語に続く形（単数生格形・その他の不規則形）",
+  "forms": "現在語幹が不規則な動詞の形",
+  "reading": "カタカナ読み"
+ },
+ "words": [
+  {
+   "pl": "a",
+   "ja": "…で一方；ところで"
+  },
+  {
+   "pl": "adres",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "住所"
+  },
+  {
+   "pl": "Afganistan",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "アフガニスタン"
+  },
+  {
+   "pl": "aha",
+   "ja": "（合点して）ああ、ははあ"
+  },
+  {
+   "pl": "akademia",
+   "gender": "f",
+   "ja": "単科・専門大学"
+  },
+  {
+   "pl": "albo",
+   "ja": "…か…、または"
+  },
+  {
+   "pl": "alkohol",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "アルコール（飲料）"
+  },
+  {
+   "pl": "Amerykanin",
+   "gender": "m",
+   "ja": "アメリカ人（男性）"
+  },
+  {
+   "pl": "Amerykanka",
+   "gender": "f",
+   "ja": "アメリカ人（女性）"
+  },
+  {
+   "pl": "ale",
+   "ja": "しかし、けれども"
+  },
+  {
+   "pl": "Andrzej",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "Andrzejek",
+   "gender": "m",
+   "ja": "（Andrzej の愛称）"
+  },
+  {
+   "pl": "angielski",
+   "ja": "英語・英国の；【男】英語"
+  },
+  {
+   "pl": "Anglia",
+   "gender": "f",
+   "ja": "イギリス"
+  },
+  {
+   "pl": "ani",
+   "ja": "…も（ない・しない）"
+  },
+  {
+   "pl": "Ania",
+   "gender": "f",
+   "ja": "（Anna の愛称）"
+  },
+  {
+   "pl": "Anna",
+   "gender": "f",
+   "ja": "（女子名）"
+  },
+  {
+   "pl": "Argentyna",
+   "gender": "f",
+   "ja": "アルゼンチン"
+  },
+  {
+   "pl": "artykuł",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "論文、記事"
+  },
+  {
+   "pl": "astronom",
+   "gender": "m",
+   "ja": "天文学者"
+  },
+  {
+   "pl": "autobus",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "バス"
+  },
+  {
+   "pl": "autor",
+   "gender": "m",
+   "ja": "著者"
+  },
+  {
+   "pl": "babcia",
+   "gender": "f",
+   "ja": "祖母、お婆さん"
+  },
+  {
+   "pl": "Barbara",
+   "gender": "f",
+   "ja": "（女子名）"
+  },
+  {
+   "pl": "bardzo",
+   "ja": "とても、たいへん"
+  },
+  {
+   "pl": "Basia",
+   "gender": "f",
+   "ja": "（Barbara の愛称）"
+  },
+  {
+   "pl": "bawić się",
+   "conj": 2,
+   "ja": "遊ぶ、楽しむ"
+  },
+  {
+   "pl": "bez",
+   "ja": "（＋生）…なしの・で"
+  },
+  {
+   "pl": "biblioteka",
+   "gender": "f",
+   "ja": "図書館"
+  },
+  {
+   "pl": "biec",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "《定動詞》走る",
+   "forms": "biegnę, biegniesz"
+  },
+  {
+   "pl": "biegać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "《不定動詞》走る"
+  },
+  {
+   "pl": "bilet",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "切符、チケット"
+  },
+  {
+   "pl": "biuro",
+   "gender": "n",
+   "ja": "オフィス"
+  },
+  {
+   "pl": "biznesmen",
+   "gender": "m",
+   "ja": "ビジネスマン、企業家"
+  },
+  {
+   "pl": "biżuteria",
+   "gender": "f",
+   "ja": "宝石入り装身具"
+  },
+  {
+   "pl": "blisko",
+   "ja": "近くに・で"
+  },
+  {
+   "pl": "bo",
+   "ja": "なぜなら、…なので"
+  },
+  {
+   "pl": "bombka",
+   "gender": "f",
+   "ja": "飾り球"
+  },
+  {
+   "pl": "bóg",
+   "infl": "bogu",
+   "gender": "m",
+   "ja": "神"
+  },
+  {
+   "pl": "brać",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "取る",
+   "forms": "biorę, bierzesz"
+  },
+  {
+   "pl": "brama",
+   "gender": "f",
+   "ja": "門、出入り口"
+  },
+  {
+   "pl": "brat",
+   "infl": "与 -u",
+   "gender": "m",
+   "ja": "兄、弟"
+  },
+  {
+   "pl": "buk",
+   "gender": "m",
+   "ja": "ブナ"
+  },
+  {
+   "pl": "bułka",
+   "gender": "f",
+   "ja": "フランスパン、ロールパン"
+  },
+  {
+   "pl": "but",
+   "gender": "m",
+   "ja": "靴"
+  },
+  {
+   "pl": "butik",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "ブティック"
+  },
+  {
+   "pl": "być",
+   "aspect": "impf",
+   "ja": "…である；いる、ある"
+  },
+  {
+   "pl": "cały",
+   "ja": "全体の、完全な、まる…"
+  },
+  {
+   "pl": "cena",
+   "gender": "f",
+   "ja": "価格、値段"
+  },
+  {
+   "pl": "chcieć",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "（生／対／不定形）望む",
+   "forms": "chcę, chcesz"
+  },
+  {
+   "pl": "Chiny",
+   "gender": "pl",
+   "ja": "中国"
+  },
+  {
+   "pl": "chleb",
+   "gender": "m",
+   "ja": "（ライ麦・大型）パン"
+  },
+  {
+   "pl": "chłodno",
+   "ja": "涼しく、ひんやりした"
+  },
+  {
+   "pl": "chodzić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "《不定動詞》歩く",
+   "forms": "-dzę, -dzisz"
+  },
+  {
+   "pl": "choinkowy",
+   "ja": "クリスマスツリーの"
+  },
+  {
+   "pl": "Chopin",
+   "ja": "ショパン（姓）",
+   "reading": "ショペン"
+  },
+  {
+   "pl": "choroba",
+   "gender": "f",
+   "ja": "病気"
+  },
+  {
+   "pl": "chory",
+   "ja": "病気の"
+  },
+  {
+   "pl": "chyba",
+   "ja": "たぶん・きっと…と思う"
+  },
+  {
+   "pl": "ciastko",
+   "gender": "n",
+   "ja": "ケーキ"
+  },
+  {
+   "pl": "cicho",
+   "ja": "静かに"
+  },
+  {
+   "pl": "ciepło",
+   "ja": "暖かく"
+  },
+  {
+   "pl": "ciepły",
+   "ja": "暖かい"
+  },
+  {
+   "pl": "cieszyć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "喜ばせる"
+  },
+  {
+   "pl": "cieszyć się",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "喜ぶ"
+  },
+  {
+   "pl": "co",
+   "ja": "何"
+  },
+  {
+   "pl": "codziennie",
+   "ja": "毎日"
+  },
+  {
+   "pl": "coś",
+   "ja": "何か"
+  },
+  {
+   "pl": "coraz",
+   "ja": "（＋比較級）ますます…"
+  },
+  {
+   "pl": "córka",
+   "gender": "f",
+   "ja": "娘"
+  },
+  {
+   "pl": "cóż!",
+   "ja": "止むを得ない、仕方がない"
+  },
+  {
+   "pl": "cudownie",
+   "ja": "奇跡的に、素晴らしく"
+  },
+  {
+   "pl": "czas",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "時間；時期、時代"
+  },
+  {
+   "pl": "czasem",
+   "ja": "ときどき"
+  },
+  {
+   "pl": "Czech",
+   "gender": "m",
+   "ja": "チェコ人（男性）"
+  },
+  {
+   "pl": "czekać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（na＋対）…を待つ"
+  },
+  {
+   "pl": "Czeszka",
+   "gender": "f",
+   "ja": "チェコ人（女性）"
+  },
+  {
+   "pl": "często",
+   "ja": "しばしば、たびたび"
+  },
+  {
+   "pl": "człowiek",
+   "gender": "m",
+   "ja": "人、人間"
+  },
+  {
+   "pl": "czuć się",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "（体や心がある）状態にある",
+   "forms": "czuję się, czujesz się"
+  },
+  {
+   "pl": "czy",
+   "ja": "…か？；あるいは"
+  },
+  {
+   "pl": "czytać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "読む"
+  },
+  {
+   "pl": "czytanie",
+   "gender": "n",
+   "ja": "読むこと、読書"
+  },
+  {
+   "pl": "ćma",
+   "gender": "f",
+   "ja": "蛾；闇"
+  },
+  {
+   "pl": "Daniela",
+   "gender": "f",
+   "ja": "（女子名）"
+  },
+  {
+   "pl": "dawniej",
+   "ja": "昔は、以前は"
+  },
+  {
+   "pl": "dentysta",
+   "gender": "m",
+   "ja": "（男性）歯科医"
+  },
+  {
+   "pl": "dentystka",
+   "gender": "f",
+   "ja": "（女性）歯科医"
+  },
+  {
+   "pl": "deszcz",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "雨"
+  },
+  {
+   "pl": "diament",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "ダイヤモンド"
+  },
+  {
+   "pl": "dla",
+   "ja": "（＋生）…のための・に"
+  },
+  {
+   "pl": "dlaczego",
+   "ja": "なぜ"
+  },
+  {
+   "pl": "dlatego",
+   "ja": "それゆえ、そのため"
+  },
+  {
+   "pl": "do",
+   "ja": "（＋生）…に・まで、…用の"
+  },
+  {
+   "pl": "dobry",
+   "ja": "良い、おいしい"
+  },
+  {
+   "pl": "dobrze",
+   "ja": "良く、上手に、うまく；よろしい、結構だ"
+  },
+  {
+   "pl": "dom",
+   "infl": "生前呼 -u",
+   "gender": "m",
+   "ja": "家；家事"
+  },
+  {
+   "pl": "domek",
+   "infl": "-mku",
+   "gender": "m",
+   "ja": "（小さな）家"
+  },
+  {
+   "pl": "dom towarowy",
+   "ja": "百貨店"
+  },
+  {
+   "pl": "dość",
+   "ja": "かなり、十分に"
+  },
+  {
+   "pl": "drobny",
+   "ja": "小さな、細かな"
+  },
+  {
+   "pl": "drogi",
+   "ja": "高価な；親愛なる"
+  },
+  {
+   "pl": "dużo",
+   "ja": "大いに；（＋生）たくさんの…"
+  },
+  {
+   "pl": "duży",
+   "ja": "大きい"
+  },
+  {
+   "pl": "dziadek",
+   "infl": "-dka",
+   "gender": "m",
+   "ja": "祖父、お爺さん"
+  },
+  {
+   "pl": "dziecko",
+   "infl": "複主生 dzieci, 造 dziećmi",
+   "gender": "n",
+   "ja": "子供"
+  },
+  {
+   "pl": "dzień",
+   "infl": "dnia",
+   "gender": "m",
+   "ja": "日、昼"
+  },
+  {
+   "pl": "dziewczyna",
+   "gender": "f",
+   "ja": "若い女性、少女"
+  },
+  {
+   "pl": "dziękować",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "感謝する",
+   "forms": "-kuję, -kujesz"
+  },
+  {
+   "pl": "dzisiaj",
+   "ja": "今日"
+  },
+  {
+   "pl": "dzisiejszy",
+   "ja": "今日の"
+  },
+  {
+   "pl": "dziś",
+   "ja": "＝dzisiaj"
+  },
+  {
+   "pl": "dzwonek",
+   "infl": "-nka",
+   "gender": "m",
+   "ja": "鈴、ベル"
+  },
+  {
+   "pl": "dzwonić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "（do＋生）…に電話する"
+  },
+  {
+   "pl": "dźwięk",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "音、響き"
+  },
+  {
+   "pl": "dźwięczny",
+   "ja": "有声の"
+  },
+  {
+   "pl": "dżem",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "ジャム"
+  },
+  {
+   "pl": "dżudo",
+   "gender": "n",
+   "ja": "《不変化》柔道"
+  },
+  {
+   "pl": "ekologiczny",
+   "ja": "環境保護の"
+  },
+  {
+   "pl": "ekspres",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "特急列車"
+  },
+  {
+   "pl": "e-mail",
+   "gender": "m",
+   "ja": "Eメール",
+   "reading": "イメイル"
+  },
+  {
+   "pl": "Europa",
+   "gender": "f",
+   "ja": "ヨーロッパ"
+  },
+  {
+   "pl": "europejski",
+   "ja": "ヨーロッパの"
+  },
+  {
+   "pl": "fakt",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "事実"
+  },
+  {
+   "pl": "fala",
+   "gender": "f",
+   "ja": "波；（髪の）ウェーブ"
+  },
+  {
+   "pl": "filharmonia",
+   "gender": "f",
+   "ja": "フィルハーモニー、音楽協会"
+  },
+  {
+   "pl": "film",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "映画、フィルム"
+  },
+  {
+   "pl": "firma",
+   "gender": "f",
+   "ja": "企業、会社"
+  },
+  {
+   "pl": "Francja",
+   "gender": "f",
+   "ja": "フランス"
+  },
+  {
+   "pl": "fortepianowy",
+   "ja": "（グランド）ピアノの"
+  },
+  {
+   "pl": "gadatliwy",
+   "ja": "おしゃべりな"
+  },
+  {
+   "pl": "galeria",
+   "gender": "f",
+   "ja": "画廊、歩廊"
+  },
+  {
+   "pl": "galeria handlowa",
+   "ja": "ショッピングセンター"
+  },
+  {
+   "pl": "garaż",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "ガレージ、車庫"
+  },
+  {
+   "pl": "gazeta",
+   "gender": "f",
+   "ja": "新聞"
+  },
+  {
+   "pl": "Gdańsk",
+   "gender": "m",
+   "ja": "グダンスク"
+  },
+  {
+   "pl": "gdy",
+   "ja": "…する・した時"
+  },
+  {
+   "pl": "gdyby",
+   "ja": "仮にもし…する・したならば"
+  },
+  {
+   "pl": "gdzie",
+   "ja": "どこに・で；…する（場所）"
+  },
+  {
+   "pl": "gdzieś",
+   "ja": "どこかに・で"
+  },
+  {
+   "pl": "giełda",
+   "gender": "f",
+   "ja": "取引所"
+  },
+  {
+   "pl": "giętki",
+   "ja": "弾力のある"
+  },
+  {
+   "pl": "gitara",
+   "gender": "f",
+   "ja": "ギター"
+  },
+  {
+   "pl": "głodny",
+   "ja": "空腹の"
+  },
+  {
+   "pl": "godzina",
+   "gender": "f",
+   "ja": "1時間、…時"
+  },
+  {
+   "pl": "gorąco",
+   "ja": "暑く、熱く"
+  },
+  {
+   "pl": "gorący",
+   "ja": "暑い、熱い"
+  },
+  {
+   "pl": "gotować",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "料理する；煮る、沸かす",
+   "forms": "-tuję, -tujesz"
+  },
+  {
+   "pl": "gotówka",
+   "gender": "f",
+   "ja": "現金"
+  },
+  {
+   "pl": "góra",
+   "gender": "f",
+   "ja": "山"
+  },
+  {
+   "pl": "grać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（w＋対）…のゲームをする、（na＋前）（楽器を）演奏する"
+  },
+  {
+   "pl": "grafika",
+   "gender": "f",
+   "ja": "グラフィックアート"
+  },
+  {
+   "pl": "handlowy",
+   "ja": "商業・貿易の"
+  },
+  {
+   "pl": "herbata",
+   "gender": "f",
+   "ja": "茶"
+  },
+  {
+   "pl": "hiacynt",
+   "infl": "-a / -u",
+   "gender": "m",
+   "ja": "ヒヤシンス"
+  },
+  {
+   "pl": "historia",
+   "gender": "f",
+   "ja": "歴史"
+  },
+  {
+   "pl": "hiszpański",
+   "ja": "スペイン（語）の；【男】スペイン語"
+  },
+  {
+   "pl": "hotel",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "ホテル"
+  },
+  {
+   "pl": "i",
+   "ja": "そして、…と…"
+  },
+  {
+   "pl": "ile",
+   "ja": "いくら、いくつ"
+  },
+  {
+   "pl": "imię",
+   "infl": "imienia",
+   "gender": "n",
+   "ja": "（姓に対して）名"
+  },
+  {
+   "pl": "interesować się",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "（＋造）…に興味・関心がある",
+   "forms": "-suję się, -sujesz się"
+  },
+  {
+   "pl": "Internet",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "インターネット"
+  },
+  {
+   "pl": "inżynier",
+   "gender": "m",
+   "ja": "技師、エンジニア"
+  },
+  {
+   "pl": "iść",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "《定動詞》歩いて行く・来る",
+   "forms": "idę, idziesz"
+  },
+  {
+   "pl": "ja",
+   "ja": "私、僕"
+  },
+  {
+   "pl": "jabłko",
+   "gender": "n",
+   "ja": "リンゴ",
+   "reading": "ヤプゥコ／ヤプコ"
+  },
+  {
+   "pl": "jajko",
+   "gender": "n",
+   "ja": "鶏卵"
+  },
+  {
+   "pl": "jak",
+   "ja": "どのように；なんと；…のように、…する・した時"
+  },
+  {
+   "pl": "jakoś",
+   "ja": "なんとか、どうにか"
+  },
+  {
+   "pl": "jaki",
+   "ja": "どんな；なんて"
+  },
+  {
+   "pl": "jakiś",
+   "ja": "どれかの、何かの"
+  },
+  {
+   "pl": "Jan",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "Japonka",
+   "gender": "f",
+   "ja": "日本人（女性）"
+  },
+  {
+   "pl": "Japonia",
+   "gender": "f",
+   "ja": "日本"
+  },
+  {
+   "pl": "Japończyk",
+   "gender": "m",
+   "ja": "日本人（男性）"
+  },
+  {
+   "pl": "japoński",
+   "ja": "日本（語）の；【男】日本語"
+  },
+  {
+   "pl": "Jaś",
+   "gender": "m",
+   "ja": "（Jan の愛称）"
+  },
+  {
+   "pl": "jechać",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "《定動詞》乗って行く・来る",
+   "forms": "jadę, jedziesz"
+  },
+  {
+   "pl": "jednak",
+   "ja": "しかしながら、とはいえ"
+  },
+  {
+   "pl": "jedynaczka",
+   "gender": "f",
+   "ja": "ひとり娘"
+  },
+  {
+   "pl": "jedynak",
+   "gender": "m",
+   "ja": "ひとり息子"
+  },
+  {
+   "pl": "jeszcze",
+   "ja": "まだ"
+  },
+  {
+   "pl": "jeść",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "食べる",
+   "forms": "jem, jesz, jedzą"
+  },
+  {
+   "pl": "jeśli",
+   "ja": "もし…ならば"
+  },
+  {
+   "pl": "jezioro",
+   "gender": "n",
+   "ja": "湖"
+  },
+  {
+   "pl": "jeździć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "《不定動詞》乗っていく・来る",
+   "forms": "jeżdżę, jeździsz"
+  },
+  {
+   "pl": "język",
+   "gender": "m",
+   "ja": "言語；舌"
+  },
+  {
+   "pl": "Jokohama",
+   "gender": "f",
+   "ja": "横浜"
+  },
+  {
+   "pl": "jutro",
+   "gender": "n",
+   "ja": "明日；明日に"
+  },
+  {
+   "pl": "już",
+   "ja": "すでに、もう"
+  },
+  {
+   "pl": "Kanada",
+   "gender": "f",
+   "ja": "カナダ"
+  },
+  {
+   "pl": "Kasia",
+   "gender": "f",
+   "ja": "（Katarzyna の愛称）"
+  },
+  {
+   "pl": "Katarzyna",
+   "gender": "f",
+   "ja": "（女子名）"
+  },
+  {
+   "pl": "kawa",
+   "gender": "f",
+   "ja": "コーヒー"
+  },
+  {
+   "pl": "każdy",
+   "ja": "各々の（人）"
+  },
+  {
+   "pl": "kilka",
+   "ja": "いくつかの、数…の"
+  },
+  {
+   "pl": "kilkanaście",
+   "ja": "十いくつかの、十数…の"
+  },
+  {
+   "pl": "kiedy",
+   "ja": "いつ；…する・した時"
+  },
+  {
+   "pl": "kiedyś",
+   "ja": "いつか（以前に、将来）"
+  },
+  {
+   "pl": "kierunek",
+   "infl": "-nku",
+   "gender": "m",
+   "ja": "方向；指導"
+  },
+  {
+   "pl": "kino",
+   "gender": "n",
+   "ja": "映画館"
+  },
+  {
+   "pl": "Kioto",
+   "gender": "n",
+   "ja": "《不変化》京都"
+  },
+  {
+   "pl": "klasyczny",
+   "ja": "古典的な、クラシックの"
+  },
+  {
+   "pl": "kobieta",
+   "gender": "f",
+   "ja": "女、女性、婦人"
+  },
+  {
+   "pl": "kochać",
+   "conj": 1,
+   "ja": "愛する、大好きだ"
+  },
+  {
+   "pl": "kochanie",
+   "gender": "n",
+   "ja": "愛する人；（呼びかけて）あなた"
+  },
+  {
+   "pl": "komórkowy",
+   "ja": "細胞の"
+  },
+  {
+   "pl": "koń",
+   "gender": "m",
+   "ja": "馬"
+  },
+  {
+   "pl": "kolacja",
+   "gender": "f",
+   "ja": "夕食"
+  },
+  {
+   "pl": "kolega",
+   "gender": "m",
+   "ja": "（男の）仲間、友人"
+  },
+  {
+   "pl": "koleżanka",
+   "gender": "f",
+   "ja": "（女の）仲間、友人"
+  },
+  {
+   "pl": "komiks",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "漫画（雑誌・本）"
+  },
+  {
+   "pl": "komputer",
+   "gender": "m",
+   "ja": "コンピューター"
+  },
+  {
+   "pl": "komputerowy",
+   "ja": "コンピューターの"
+  },
+  {
+   "pl": "koncert",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "コンサート；協奏曲"
+  },
+  {
+   "pl": "konferencja",
+   "gender": "f",
+   "ja": "会議、学会"
+  },
+  {
+   "pl": "konkurencja",
+   "gender": "f",
+   "ja": "競争、競合"
+  },
+  {
+   "pl": "konkurs",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "コンクール"
+  },
+  {
+   "pl": "kontakt",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "接触、付き合い"
+  },
+  {
+   "pl": "konto",
+   "gender": "n",
+   "ja": "口座"
+  },
+  {
+   "pl": "kończyć się",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "終わる"
+  },
+  {
+   "pl": "kosztować",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "（値段が）…である",
+   "forms": "単3 -tuje"
+  },
+  {
+   "pl": "kot",
+   "gender": "m",
+   "ja": "猫"
+  },
+  {
+   "pl": "Kowalski / Kowalska",
+   "ja": "（姓）"
+  },
+  {
+   "pl": "kraj",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "国"
+  },
+  {
+   "pl": "Kraków",
+   "infl": "-kowa",
+   "gender": "m",
+   "ja": "クラクフ"
+  },
+  {
+   "pl": "Krzysiek",
+   "gender": "m",
+   "ja": "（Krzysztof の愛称）"
+  },
+  {
+   "pl": "Krzysztof",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "książka",
+   "gender": "f",
+   "ja": "本、書籍"
+  },
+  {
+   "pl": "księgarnia",
+   "gender": "f",
+   "ja": "本屋、書店"
+  },
+  {
+   "pl": "kto",
+   "ja": "誰；…ところの（人）"
+  },
+  {
+   "pl": "ktoś",
+   "ja": "誰か（ある人）"
+  },
+  {
+   "pl": "który",
+   "ja": "何番目の；…するところの"
+  },
+  {
+   "pl": "kultura",
+   "gender": "f",
+   "ja": "文化、教養"
+  },
+  {
+   "pl": "kulturalny",
+   "ja": "文化の、文化的な"
+  },
+  {
+   "pl": "kupić",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "買う、購入する"
+  },
+  {
+   "pl": "kupować",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "買う、購入する",
+   "forms": "-puję, -pujesz"
+  },
+  {
+   "pl": "kwiat",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "花"
+  },
+  {
+   "pl": "latać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "《不定動詞》飛ぶ"
+  },
+  {
+   "pl": "latem",
+   "ja": "夏に"
+  },
+  {
+   "pl": "lato",
+   "infl": "前 lecie",
+   "gender": "n",
+   "ja": "夏"
+  },
+  {
+   "pl": "lecieć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "《不定動詞》飛んで行く・来る",
+   "forms": "lecę, lecisz"
+  },
+  {
+   "pl": "lecz",
+   "ja": "しかし、ところが"
+  },
+  {
+   "pl": "lekarka",
+   "gender": "f",
+   "ja": "女医"
+  },
+  {
+   "pl": "lekarz",
+   "gender": "m",
+   "ja": "医者、医師"
+  },
+  {
+   "pl": "lekcja",
+   "gender": "f",
+   "ja": "課、授業"
+  },
+  {
+   "pl": "lekki",
+   "ja": "軽い"
+  },
+  {
+   "pl": "liczba",
+   "gender": "f",
+   "ja": "数"
+  },
+  {
+   "pl": "list",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "書簡、手紙"
+  },
+  {
+   "pl": "lista",
+   "gender": "f",
+   "ja": "リスト"
+  },
+  {
+   "pl": "listopad",
+   "gender": "m",
+   "ja": "11月"
+  },
+  {
+   "pl": "literatura",
+   "gender": "f",
+   "ja": "文学"
+  },
+  {
+   "pl": "lody",
+   "gender": "pl",
+   "ja": "アイスクリーム"
+  },
+  {
+   "pl": "lubić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "（対／不定形）好む、…が好きだ"
+  },
+  {
+   "pl": "Lublin",
+   "gender": "m",
+   "ja": "ルブリン"
+  },
+  {
+   "pl": "ludzie",
+   "infl": "ludzi, 造 ludźmi",
+   "gender": "pl",
+   "ja": "人々"
+  },
+  {
+   "pl": "lunch",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "ランチ",
+   "reading": "ランチュ"
+  },
+  {
+   "pl": "ładny",
+   "ja": "美しい、きれいな"
+  },
+  {
+   "pl": "łódź",
+   "infl": "łodzi",
+   "gender": "f",
+   "ja": "ボート"
+  },
+  {
+   "pl": "Łódź",
+   "infl": "Łodzi",
+   "gender": "f",
+   "ja": "ウッチ"
+  },
+  {
+   "pl": "łóżko",
+   "gender": "n",
+   "ja": "ベッド"
+  },
+  {
+   "pl": "Maciej",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "makowiec",
+   "infl": "-wca",
+   "gender": "m",
+   "ja": "ケシの実入りケーキ"
+  },
+  {
+   "pl": "Malinowski / Malinowska",
+   "ja": "（姓）"
+  },
+  {
+   "pl": "Małgorzata",
+   "gender": "f",
+   "ja": "（女子名）"
+  },
+  {
+   "pl": "Małgosia",
+   "gender": "f",
+   "ja": "（Małgorzata の愛称）"
+  },
+  {
+   "pl": "mało",
+   "ja": "（＋生）少しの…；あまり…ない"
+  },
+  {
+   "pl": "mały",
+   "ja": "小さい"
+  },
+  {
+   "pl": "mama",
+   "gender": "f",
+   "ja": "ママ"
+  },
+  {
+   "pl": "Marek",
+   "infl": "-rka",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "Maria",
+   "gender": "f",
+   "ja": "（女子名）"
+  },
+  {
+   "pl": "Marysia",
+   "gender": "f",
+   "ja": "（Maria の愛称）"
+  },
+  {
+   "pl": "matka",
+   "gender": "f",
+   "ja": "母、母親"
+  },
+  {
+   "pl": "mąka",
+   "gender": "f",
+   "ja": "小麦粉、穀粉"
+  },
+  {
+   "pl": "mąż",
+   "infl": "męża",
+   "gender": "m",
+   "ja": "夫"
+  },
+  {
+   "pl": "metro",
+   "gender": "n",
+   "ja": "地下鉄"
+  },
+  {
+   "pl": "mężczyzna",
+   "gender": "m",
+   "ja": "男、男性"
+  },
+  {
+   "pl": "miasto",
+   "gender": "n",
+   "ja": "市、町"
+  },
+  {
+   "pl": "Michał",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "mieć",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "持っている；（＋不定形）…する予定・はずだ",
+   "forms": "mam, masz"
+  },
+  {
+   "pl": "mieć się",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "気分が…である",
+   "forms": "mam się, masz się"
+  },
+  {
+   "pl": "miejsce",
+   "gender": "n",
+   "ja": "場所；席"
+  },
+  {
+   "pl": "miesiąc",
+   "gender": "m",
+   "ja": "（暦の）月"
+  },
+  {
+   "pl": "mieszkać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "住む、暮らす、滞在する"
+  },
+  {
+   "pl": "mieszkanie",
+   "gender": "n",
+   "ja": "住むこと；住まい"
+  },
+  {
+   "pl": "Mikołaj",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "mile",
+   "ja": "やさしく、快く"
+  },
+  {
+   "pl": "minąć",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "過ぎ去る、通り過ぎる",
+   "forms": "minę, miniesz"
+  },
+  {
+   "pl": "minuta",
+   "gender": "f",
+   "ja": "分"
+  },
+  {
+   "pl": "miło",
+   "ja": "うれしく、快く"
+  },
+  {
+   "pl": "miły",
+   "ja": "感じの好い、かわいい"
+  },
+  {
+   "pl": "Miś",
+   "gender": "m",
+   "ja": "（Michał の愛称）"
+  },
+  {
+   "pl": "mleko",
+   "gender": "n",
+   "ja": "ミルク、牛乳"
+  },
+  {
+   "pl": "młody",
+   "ja": "若い"
+  },
+  {
+   "pl": "mnóstwo",
+   "ja": "（＋生）多数・たくさんの…"
+  },
+  {
+   "pl": "móc",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "（＋不定形）…できる・してよい",
+   "forms": "mogę, możesz; 過去 mógł, mogła"
+  },
+  {
+   "pl": "modelka",
+   "gender": "f",
+   "ja": "（女性）モデル"
+  },
+  {
+   "pl": "modny",
+   "ja": "流行の、はやりの"
+  },
+  {
+   "pl": "monarchia",
+   "gender": "f",
+   "ja": "君主国"
+  },
+  {
+   "pl": "morze",
+   "gender": "n",
+   "ja": "海"
+  },
+  {
+   "pl": "może",
+   "ja": "もしかしたら；（提案して）よろしければ…"
+  },
+  {
+   "pl": "może być",
+   "ja": "…はありうる・で差し支えない"
+  },
+  {
+   "pl": "można",
+   "ja": "（＋不定形）…できる・してよい"
+  },
+  {
+   "pl": "mój",
+   "ja": "私の、僕の"
+  },
+  {
+   "pl": "mówić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "言う、話す"
+  },
+  {
+   "pl": "musieć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "（＋不定形）…しなければならない・に違いない",
+   "forms": "muszę, musisz"
+  },
+  {
+   "pl": "muzeum",
+   "gender": "n",
+   "ja": "美術・博物館"
+  },
+  {
+   "pl": "muzyczny",
+   "ja": "音楽の"
+  },
+  {
+   "pl": "muzyka",
+   "gender": "f",
+   "ja": "音楽"
+  },
+  {
+   "pl": "my",
+   "ja": "私たち、僕たち"
+  },
+  {
+   "pl": "myć",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "洗う",
+   "forms": "myję, myjesz"
+  },
+  {
+   "pl": "myśleć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "思う、考える"
+  },
+  {
+   "pl": "na",
+   "ja": "（＋対）…（の上）へ、…用に・の、…の予定で；（＋前）…（の上）に・で"
+  },
+  {
+   "pl": "nad",
+   "ja": "（＋対）…の上方・ほとりへ；（＋造）…の上方・ほとりに・で"
+  },
+  {
+   "pl": "nadzieja",
+   "gender": "f",
+   "ja": "望み、期待"
+  },
+  {
+   "pl": "nagle",
+   "ja": "突然、急に"
+  },
+  {
+   "pl": "najczęściej",
+   "ja": "最も頻繁に、たいてい"
+  },
+  {
+   "pl": "najpierw",
+   "ja": "まず初めに"
+  },
+  {
+   "pl": "na lewo",
+   "ja": "左に・へ"
+  },
+  {
+   "pl": "na pewno",
+   "ja": "きっと、まず間違いなく"
+  },
+  {
+   "pl": "napisać",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "書く",
+   "forms": "-piszę, -piszesz"
+  },
+  {
+   "pl": "naprawdę",
+   "ja": "本当に、確かに"
+  },
+  {
+   "pl": "naprawiać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "修理・修繕する、直す"
+  },
+  {
+   "pl": "na prawo",
+   "ja": "右に・へ"
+  },
+  {
+   "pl": "naprzeciwko",
+   "ja": "向こう・反対側に"
+  },
+  {
+   "pl": "następnie",
+   "ja": "次に"
+  },
+  {
+   "pl": "nasz",
+   "ja": "私たちの、僕たちの"
+  },
+  {
+   "pl": "natomiast",
+   "ja": "一方、それに反して"
+  },
+  {
+   "pl": "nauczyciel",
+   "gender": "m",
+   "ja": "（男性）教師"
+  },
+  {
+   "pl": "nauczycielka",
+   "gender": "f",
+   "ja": "（女性）教師"
+  },
+  {
+   "pl": "nauka",
+   "gender": "f",
+   "ja": "学習、学問、科学"
+  },
+  {
+   "pl": "nawet",
+   "ja": "…さえも、…ですら"
+  },
+  {
+   "pl": "nazwa",
+   "gender": "f",
+   "ja": "名、名称"
+  },
+  {
+   "pl": "nazwisko",
+   "gender": "n",
+   "ja": "姓、名字"
+  },
+  {
+   "pl": "nazywać się",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "名は…である"
+  },
+  {
+   "pl": "Niagara",
+   "gender": "f",
+   "ja": "ナイアガラ",
+   "reading": "ニヤガラ"
+  },
+  {
+   "pl": "nie",
+   "ja": "いいえ；…でない"
+  },
+  {
+   "pl": "niech",
+   "ja": "…させなさい"
+  },
+  {
+   "pl": "niedaleko",
+   "ja": "近くに、すぐに"
+  },
+  {
+   "pl": "niedawno",
+   "ja": "先ごろ、この間"
+  },
+  {
+   "pl": "niedobrze",
+   "ja": "悪く、良くなく"
+  },
+  {
+   "pl": "niedziela",
+   "gender": "f",
+   "ja": "日曜日"
+  },
+  {
+   "pl": "Niemiec",
+   "infl": "-mca",
+   "gender": "m",
+   "ja": "ドイツ人（男性）"
+  },
+  {
+   "pl": "niemiecki",
+   "ja": "ドイツ（語）の；【男】ドイツ語"
+  },
+  {
+   "pl": "Niemka",
+   "gender": "f",
+   "ja": "ドイツ人（女性）"
+  },
+  {
+   "pl": "niepotrzebny",
+   "ja": "不必要な、無駄な"
+  },
+  {
+   "pl": "niestety",
+   "ja": "残念ながら、あいにく"
+  },
+  {
+   "pl": "niesympatyczny",
+   "ja": "感じの悪い"
+  },
+  {
+   "pl": "niewinny",
+   "ja": "無実の；無垢な"
+  },
+  {
+   "pl": "nigdy",
+   "ja": "決して（…ない）"
+  },
+  {
+   "pl": "nigdzie",
+   "ja": "どこにも・どこでも・どこへも（…ない）"
+  },
+  {
+   "pl": "niski",
+   "ja": "低い"
+  },
+  {
+   "pl": "niszczyć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "壊す、害する"
+  },
+  {
+   "pl": "niż",
+   "ja": "…より（も）"
+  },
+  {
+   "pl": "Nowacki / Nowacka",
+   "ja": "（姓）"
+  },
+  {
+   "pl": "Nowak",
+   "ja": "（姓）"
+  },
+  {
+   "pl": "nowy",
+   "ja": "新しい"
+  },
+  {
+   "pl": "nudzić się",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "退屈する",
+   "forms": "nudzę się, nudzisz się"
+  },
+  {
+   "pl": "numer",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "番号"
+  },
+  {
+   "pl": "o",
+   "ja": "（＋前）…について；…時に"
+  },
+  {
+   "pl": "o!",
+   "ja": "おお、まあ"
+  },
+  {
+   "pl": "obcy",
+   "ja": "よその、外国の"
+  },
+  {
+   "pl": "obejrzeć",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "見る、眺める"
+  },
+  {
+   "pl": "obiad",
+   "infl": "-u, 前 obiedzie",
+   "gender": "m",
+   "ja": "昼食、ディナー"
+  },
+  {
+   "pl": "oczywiście",
+   "ja": "もちろん"
+  },
+  {
+   "pl": "od",
+   "ja": "（＋生）…から"
+  },
+  {
+   "pl": "ode",
+   "ja": "＝od"
+  },
+  {
+   "pl": "odkryć",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "発見する",
+   "forms": "-kryję, -kryjesz"
+  },
+  {
+   "pl": "odnosić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "（成功・勝利を）収める",
+   "forms": "-noszę, -nosisz"
+  },
+  {
+   "pl": "odpocząć",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "休憩・休息・休養する",
+   "forms": "-cznę, -czniesz"
+  },
+  {
+   "pl": "odpoczywać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "休憩・休息・休養する"
+  },
+  {
+   "pl": "odpowiedni",
+   "ja": "適切な、然るべき"
+  },
+  {
+   "pl": "odwiedzać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "訪れる"
+  },
+  {
+   "pl": "oglądać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "見る、眺める"
+  },
+  {
+   "pl": "ojciec",
+   "infl": "ojca, 与前 ojcu, 呼 ojcze",
+   "gender": "m",
+   "ja": "父、父親"
+  },
+  {
+   "pl": "okazja",
+   "gender": "f",
+   "ja": "機会、好機"
+  },
+  {
+   "pl": "okno",
+   "gender": "n",
+   "ja": "窓"
+  },
+  {
+   "pl": "oko",
+   "infl": "複 oczy, oczu",
+   "gender": "n",
+   "ja": "目"
+  },
+  {
+   "pl": "ołówek",
+   "infl": "-wka",
+   "gender": "m",
+   "ja": "鉛筆"
+  },
+  {
+   "pl": "on",
+   "ja": "彼、（男性名詞を受けて）それ"
+  },
+  {
+   "pl": "ona",
+   "ja": "彼女、（女性名詞を受けて）それ"
+  },
+  {
+   "pl": "oni",
+   "ja": "彼ら"
+  },
+  {
+   "pl": "one",
+   "ja": "彼女たち、それら"
+  },
+  {
+   "pl": "ono",
+   "ja": "（中性名詞を受けて）それ"
+  },
+  {
+   "pl": "opieka",
+   "gender": "f",
+   "ja": "（nad＋造）…の世話・看護"
+  },
+  {
+   "pl": "opowiadać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "話す、語る"
+  },
+  {
+   "pl": "osiedle",
+   "gender": "n",
+   "ja": "団地、集落"
+  },
+  {
+   "pl": "ostatnio",
+   "ja": "最近、近頃"
+  },
+  {
+   "pl": "Oświęcim",
+   "infl": "-ia",
+   "gender": "m",
+   "ja": "オシフィエンチム（独名アウシュヴィッツ）"
+  },
+  {
+   "pl": "oto",
+   "ja": "ほらここに、はいこれが"
+  },
+  {
+   "pl": "otworzyć",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "開く、開ける",
+   "forms": "非人称過去 otwarto"
+  },
+  {
+   "pl": "padać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（雨・雪が）降る；倒れる"
+  },
+  {
+   "pl": "palący",
+   "ja": "喫煙用の；喫煙者"
+  },
+  {
+   "pl": "palić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "タバコを吸う"
+  },
+  {
+   "pl": "pałac",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "宮殿、邸宅"
+  },
+  {
+   "pl": "pamiętać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "覚えている；（o＋前）…のことを忘れない"
+  },
+  {
+   "pl": "pan",
+   "gender": "m",
+   "ja": "男性、主人；…さん；あなた《→語形変化表》"
+  },
+  {
+   "pl": "pani",
+   "gender": "f",
+   "ja": "女性、女主人；…さん；あなた《→語形変化表》"
+  },
+  {
+   "pl": "panna",
+   "gender": "f",
+   "ja": "未婚女性"
+  },
+  {
+   "pl": "pański",
+   "ja": "（男性に対して）あなたの"
+  },
+  {
+   "pl": "państwo",
+   "ja": "夫婦；（男女を指して）あなたがた、みなさん"
+  },
+  {
+   "pl": "papieros",
+   "gender": "m",
+   "ja": "タバコ"
+  },
+  {
+   "pl": "park",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "公園"
+  },
+  {
+   "pl": "partia",
+   "gender": "f",
+   "ja": "政党"
+  },
+  {
+   "pl": "Paul",
+   "gender": "m",
+   "ja": "（男子名）",
+   "reading": "ポル"
+  },
+  {
+   "pl": "Paweł",
+   "infl": "-wła",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "pewien",
+   "ja": "ある…"
+  },
+  {
+   "pl": "pewnie",
+   "ja": "たぶん、きっと"
+  },
+  {
+   "pl": "pianista",
+   "gender": "m",
+   "ja": "ピアニスト"
+  },
+  {
+   "pl": "picie",
+   "gender": "n",
+   "ja": "《名分詞》＜ pić"
+  },
+  {
+   "pl": "pić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "飲む"
+  },
+  {
+   "pl": "piątek",
+   "infl": "-tku",
+   "gender": "m",
+   "ja": "金曜日"
+  },
+  {
+   "pl": "pieniądz",
+   "infl": "複生 pieniędzy, 造 pieniędzmi",
+   "gender": "m",
+   "ja": "お金、貨幣"
+  },
+  {
+   "pl": "pierwszy",
+   "ja": "最初の、1番目の"
+  },
+  {
+   "pl": "pieszo",
+   "ja": "徒歩で"
+  },
+  {
+   "pl": "piękny",
+   "ja": "美しい、素晴らしい"
+  },
+  {
+   "pl": "Piotr",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "Piotruś",
+   "gender": "m",
+   "ja": "（Piotr の愛称）"
+  },
+  {
+   "pl": "pisać",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "書く",
+   "forms": "piszę, piszesz"
+  },
+  {
+   "pl": "pisanie",
+   "gender": "n",
+   "ja": "《名分詞》＜ pisać"
+  },
+  {
+   "pl": "piwo",
+   "gender": "n",
+   "ja": "ビール"
+  },
+  {
+   "pl": "plan",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "計画、予定"
+  },
+  {
+   "pl": "płacić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "支払う",
+   "forms": "płacę, płacisz"
+  },
+  {
+   "pl": "po",
+   "ja": "（＋前）…の後で、（運動の場を指して）…を；（＋対）…を求めて"
+  },
+  {
+   "pl": "po angielsku",
+   "ja": "英語で、英国式に"
+  },
+  {
+   "pl": "pobyt",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "滞在"
+  },
+  {
+   "pl": "pociąg",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "列車、電車"
+  },
+  {
+   "pl": "poczekać",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "（しばらく）待つ"
+  },
+  {
+   "pl": "pod",
+   "ja": "（＋造）…の下に・で"
+  },
+  {
+   "pl": "podać",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "出す、差し出す",
+   "forms": "複3 -dadzą"
+  },
+  {
+   "pl": "podczas",
+   "ja": "（＋生）…の間に"
+  },
+  {
+   "pl": "podobać się",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（与）…は（主）…が気に入っている"
+  },
+  {
+   "pl": "podobno",
+   "ja": "…という話・うわさだ"
+  },
+  {
+   "pl": "podręcznik",
+   "gender": "m",
+   "ja": "教科書、参考書"
+  },
+  {
+   "pl": "poeta",
+   "gender": "m",
+   "ja": "詩人"
+  },
+  {
+   "pl": "pogoda",
+   "gender": "f",
+   "ja": "天気、天候"
+  },
+  {
+   "pl": "pogodnie",
+   "ja": "晴天だ"
+  },
+  {
+   "pl": "po hiszpańsku",
+   "ja": "スペイン語で・風に"
+  },
+  {
+   "pl": "pojechać",
+   "conj": 3,
+   "ja": "（乗り物で）出かける",
+   "forms": "-jadę, -jedziesz"
+  },
+  {
+   "pl": "pojutrze",
+   "ja": "あさって、明後日"
+  },
+  {
+   "pl": "pokazać",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "見せる、指し示す",
+   "forms": "-każę, -każesz"
+  },
+  {
+   "pl": "pokój",
+   "infl": "pokoju",
+   "gender": "m",
+   "ja": "部屋"
+  },
+  {
+   "pl": "Polak",
+   "gender": "m",
+   "ja": "ポーランド人（男性）"
+  },
+  {
+   "pl": "poliglota",
+   "gender": "m",
+   "ja": "ポリグロット、多言語話者"
+  },
+  {
+   "pl": "polityka",
+   "gender": "f",
+   "ja": "政治；政策"
+  },
+  {
+   "pl": "Polka",
+   "gender": "f",
+   "ja": "ポーランド人（女性）"
+  },
+  {
+   "pl": "polon",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "ポロニウム"
+  },
+  {
+   "pl": "Polska",
+   "gender": "f",
+   "ja": "ポーランド"
+  },
+  {
+   "pl": "polski",
+   "ja": "ポーランド（語）の；【男】ポーランド語"
+  },
+  {
+   "pl": "południe",
+   "gender": "n",
+   "ja": "正午；南"
+  },
+  {
+   "pl": "pomagać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（＋与）…を助ける・手伝う"
+  },
+  {
+   "pl": "pomnik",
+   "gender": "m",
+   "ja": "記念碑・像"
+  },
+  {
+   "pl": "pomoc",
+   "gender": "f",
+   "ja": "助け、援助"
+  },
+  {
+   "pl": "pomóc",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "（＋与）…を助ける・手伝う",
+   "forms": "-mogę, -możesz"
+  },
+  {
+   "pl": "poniedziałek",
+   "infl": "-łku",
+   "gender": "m",
+   "ja": "月曜日"
+  },
+  {
+   "pl": "po polsku",
+   "ja": "ポーランド語で・風に"
+  },
+  {
+   "pl": "popołudnie",
+   "gender": "n",
+   "ja": "午後、昼過ぎ"
+  },
+  {
+   "pl": "poradzić",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "（うまく）対処する；助言する",
+   "forms": "-dzę, -dzisz"
+  },
+  {
+   "pl": "pora",
+   "gender": "f",
+   "ja": "時、時期"
+  },
+  {
+   "pl": "po rosyjsku",
+   "ja": "ロシア語で・風に"
+  },
+  {
+   "pl": "porozumiewać się",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "理解し合う"
+  },
+  {
+   "pl": "posiłek",
+   "infl": "-łku",
+   "gender": "m",
+   "ja": "食事"
+  },
+  {
+   "pl": "posługiwać się",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "（＋造）…を使う・用いる"
+  },
+  {
+   "pl": "potem",
+   "ja": "その後、それから"
+  },
+  {
+   "pl": "poważny",
+   "ja": "重大な、由々しい"
+  },
+  {
+   "pl": "powiedzieć",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "言う",
+   "forms": "-wiem, -wiesz, -wiedzą"
+  },
+  {
+   "pl": "powieść",
+   "gender": "f",
+   "ja": "（長編）小説"
+  },
+  {
+   "pl": "powinien",
+   "ja": "（＋不定形）…すべき・するはずだ"
+  },
+  {
+   "pl": "powodzenie",
+   "gender": "n",
+   "ja": "成功、好首尾"
+  },
+  {
+   "pl": "powrót",
+   "infl": "-rotu",
+   "gender": "m",
+   "ja": "帰り、戻り"
+  },
+  {
+   "pl": "poza",
+   "ja": "（＋造）…の外・他に"
+  },
+  {
+   "pl": "pozdrowić",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "（＋対）…にあいさつする"
+  },
+  {
+   "pl": "pozdrowienia",
+   "gender": "pl",
+   "ja": "よろしく（との伝言）"
+  },
+  {
+   "pl": "poznać",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "知る、…と知り合う"
+  },
+  {
+   "pl": "poznać się",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "互いに知り合いになる"
+  },
+  {
+   "pl": "Poznań",
+   "gender": "m",
+   "ja": "ポズナン"
+  },
+  {
+   "pl": "poznawać",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "知る、…と知り合う",
+   "forms": "-naję, -najesz"
+  },
+  {
+   "pl": "pójść",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "（歩いて）出かける、行く",
+   "forms": "-jdę, -jdziesz"
+  },
+  {
+   "pl": "północ",
+   "gender": "f",
+   "ja": "夜12時、真夜中；北"
+  },
+  {
+   "pl": "półtora",
+   "ja": "（＋【男】【中】の生）1つ半"
+  },
+  {
+   "pl": "półtorej",
+   "ja": "（＋【女】の生）1つ半"
+  },
+  {
+   "pl": "późno",
+   "ja": "遅く、遅れて"
+  },
+  {
+   "pl": "praca",
+   "gender": "f",
+   "ja": "仕事、職場"
+  },
+  {
+   "pl": "pracować",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "働く、仕事する",
+   "forms": "-cuję, -cujesz"
+  },
+  {
+   "pl": "prawda",
+   "gender": "f",
+   "ja": "真実、真理；（文末で）…ですね？"
+  },
+  {
+   "pl": "prezentować",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "見せる、公開・上演する",
+   "forms": "-tuję, -tujesz"
+  },
+  {
+   "pl": "prezydent",
+   "gender": "m",
+   "ja": "大統領"
+  },
+  {
+   "pl": "producent",
+   "gender": "m",
+   "ja": "生産者・メーカー"
+  },
+  {
+   "pl": "produkować",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "生産・製造する",
+   "forms": "-kuję, -kujesz"
+  },
+  {
+   "pl": "profesor",
+   "gender": "m",
+   "ja": "教授"
+  },
+  {
+   "pl": "profesor",
+   "gender": "f",
+   "ja": "《不変化》（女性の）教授"
+  },
+  {
+   "pl": "prosić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "頼む、請う",
+   "forms": "proszę, prosisz"
+  },
+  {
+   "pl": "prośba",
+   "gender": "f",
+   "ja": "お願い、頼み"
+  },
+  {
+   "pl": "prysznic",
+   "infl": "-a / -u",
+   "gender": "m",
+   "ja": "シャワー"
+  },
+  {
+   "pl": "przeczytać",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "読む"
+  },
+  {
+   "pl": "przed",
+   "ja": "（＋造）…の前に・で"
+  },
+  {
+   "pl": "przekazać",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "伝える、伝達する",
+   "forms": "-każę, -każesz"
+  },
+  {
+   "pl": "przekład",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "翻訳（書）、訳文"
+  },
+  {
+   "pl": "przepraszać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "謝る、詫びる"
+  },
+  {
+   "pl": "przesyłać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "送る"
+  },
+  {
+   "pl": "przeszkadzać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（＋与）…の邪魔をする"
+  },
+  {
+   "pl": "przetłumaczyć",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "翻訳・通訳する"
+  },
+  {
+   "pl": "przez",
+   "ja": "（＋対）…を通して、…によって"
+  },
+  {
+   "pl": "przeziębienie",
+   "gender": "n",
+   "ja": "風邪"
+  },
+  {
+   "pl": "przy",
+   "ja": "（＋前）…に際して"
+  },
+  {
+   "pl": "przydać się",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "役に立つ",
+   "forms": "複3 -dadzą się"
+  },
+  {
+   "pl": "przyglądać się",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（＋与）じっと見る、観察する"
+  },
+  {
+   "pl": "przyjemność",
+   "gender": "f",
+   "ja": "愉快、喜び"
+  },
+  {
+   "pl": "przyjechać",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "（乗り物で）到着する",
+   "forms": "-jadę, -jedziesz"
+  },
+  {
+   "pl": "przyjeżdżać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（乗り物で）到着する"
+  },
+  {
+   "pl": "przystojny",
+   "ja": "ハンサムな"
+  },
+  {
+   "pl": "pyszny",
+   "ja": "おいしい、素晴らしい"
+  },
+  {
+   "pl": "pytać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（＋対）…に訊く、質問する"
+  },
+  {
+   "pl": "pytanie",
+   "gender": "n",
+   "ja": "質問、問題"
+  },
+  {
+   "pl": "rachunek",
+   "infl": "-nku",
+   "gender": "m",
+   "ja": "勘定（書）"
+  },
+  {
+   "pl": "racja",
+   "gender": "f",
+   "ja": "正しさ、（もっともな）理由"
+  },
+  {
+   "pl": "raczej",
+   "ja": "むしろ"
+  },
+  {
+   "pl": "rad",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "ラジウム"
+  },
+  {
+   "pl": "radość",
+   "gender": "f",
+   "ja": "喜び"
+  },
+  {
+   "pl": "radio",
+   "gender": "n",
+   "ja": "ラジオ"
+  },
+  {
+   "pl": "rano",
+   "gender": "n",
+   "ja": "朝；朝に、午前中に"
+  },
+  {
+   "pl": "recital",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "リサイタル"
+  },
+  {
+   "pl": "Renata",
+   "gender": "f",
+   "ja": "（女子名）"
+  },
+  {
+   "pl": "Renia",
+   "gender": "f",
+   "ja": "（Renata の愛称）"
+  },
+  {
+   "pl": "restauracja",
+   "gender": "f",
+   "ja": "レストラン"
+  },
+  {
+   "pl": "ręka",
+   "infl": "複 ręce, rąk",
+   "gender": "f",
+   "ja": "手"
+  },
+  {
+   "pl": "Robert",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "robić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "する；作る"
+  },
+  {
+   "pl": "rodzeństwo",
+   "gender": "n",
+   "ja": "兄弟姉妹"
+  },
+  {
+   "pl": "rodzice",
+   "gender": "pl",
+   "ja": "両親"
+  },
+  {
+   "pl": "rodzina",
+   "gender": "f",
+   "ja": "家族"
+  },
+  {
+   "pl": "rok",
+   "infl": "-u, 複 lata, lat",
+   "gender": "m",
+   "ja": "年、歳"
+  },
+  {
+   "pl": "Rosjanka",
+   "gender": "f",
+   "ja": "ロシア人（女性）"
+  },
+  {
+   "pl": "Rosjanin",
+   "gender": "m",
+   "ja": "ロシア人（男性）"
+  },
+  {
+   "pl": "rower",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "自転車"
+  },
+  {
+   "pl": "rozmawiać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "話す、会話する"
+  },
+  {
+   "pl": "rozpoczynać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "開始する"
+  },
+  {
+   "pl": "rozrywka",
+   "gender": "f",
+   "ja": "娯楽、気晴らし"
+  },
+  {
+   "pl": "rozumieć",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "理解する、分かる"
+  },
+  {
+   "pl": "również",
+   "ja": "…もまた、同様に"
+  },
+  {
+   "pl": "różny",
+   "ja": "異なる、様々な"
+  },
+  {
+   "pl": "rynek",
+   "infl": "-nku",
+   "gender": "m",
+   "ja": "市場"
+  },
+  {
+   "pl": "ryż",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "米"
+  },
+  {
+   "pl": "rzeka",
+   "gender": "f",
+   "ja": "川"
+  },
+  {
+   "pl": "sam",
+   "ja": "ひとりで；自ら"
+  },
+  {
+   "pl": "samochód",
+   "infl": "-chodu",
+   "gender": "m",
+   "ja": "自動車"
+  },
+  {
+   "pl": "samochodowy",
+   "ja": "自動車の"
+  },
+  {
+   "pl": "samolot",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "飛行機"
+  },
+  {
+   "pl": "sądzić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "考える、判断する",
+   "forms": "-dzę, -dzisz"
+  },
+  {
+   "pl": "sąsiad",
+   "infl": "前 sąsiedzie, 複 sąsiedzi",
+   "gender": "m",
+   "ja": "隣人（男性）"
+  },
+  {
+   "pl": "sąsiadka",
+   "gender": "f",
+   "ja": "隣人（女性）"
+  },
+  {
+   "pl": "sekretarka",
+   "gender": "f",
+   "ja": "（女性）秘書、事務職員"
+  },
+  {
+   "pl": "seminarium",
+   "gender": "n",
+   "ja": "ゼミナール"
+  },
+  {
+   "pl": "ser",
+   "gender": "m",
+   "ja": "チーズ"
+  },
+  {
+   "pl": "serdecznie",
+   "ja": "心より、真心こめて"
+  },
+  {
+   "pl": "siebie",
+   "ja": "自分自身"
+  },
+  {
+   "pl": "silny",
+   "ja": "強い、激しい"
+  },
+  {
+   "pl": "siostra",
+   "gender": "f",
+   "ja": "姉、妹"
+  },
+  {
+   "pl": "skąd",
+   "ja": "どこから；とんでもない"
+  },
+  {
+   "pl": "skądże",
+   "ja": "とんでもない"
+  },
+  {
+   "pl": "sklep",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "商店"
+  },
+  {
+   "pl": "skończyć",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "終える"
+  },
+  {
+   "pl": "sława",
+   "gender": "f",
+   "ja": "名声、栄誉"
+  },
+  {
+   "pl": "słodki",
+   "ja": "甘い"
+  },
+  {
+   "pl": "słownik",
+   "gender": "m",
+   "ja": "辞書"
+  },
+  {
+   "pl": "słuchać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（＋生）聴く"
+  },
+  {
+   "pl": "słyszeć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "聞こえる、耳にする"
+  },
+  {
+   "pl": "smaczny",
+   "ja": "おいしい、旨い"
+  },
+  {
+   "pl": "smutny",
+   "ja": "悲しい、痛ましい"
+  },
+  {
+   "pl": "sobota",
+   "gender": "f",
+   "ja": "土曜日"
+  },
+  {
+   "pl": "sok",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "ジュース"
+  },
+  {
+   "pl": "sosna",
+   "gender": "f",
+   "ja": "松"
+  },
+  {
+   "pl": "sosnowy",
+   "ja": "松の"
+  },
+  {
+   "pl": "spacer",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "散歩"
+  },
+  {
+   "pl": "spacerować",
+   "conj": 3,
+   "ja": "散歩する",
+   "forms": "-ruję, -rujesz"
+  },
+  {
+   "pl": "spać",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "眠る",
+   "forms": "śpię, śpisz"
+  },
+  {
+   "pl": "spaść",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "落ちる、降る",
+   "forms": "spadnę, spadniesz, 過去3単男性 spadł"
+  },
+  {
+   "pl": "specjalista",
+   "gender": "m",
+   "ja": "スペシャリスト、専門家"
+  },
+  {
+   "pl": "spędzać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "過ごす"
+  },
+  {
+   "pl": "spędzić",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "過ごす",
+   "forms": "-dzę, -dzisz"
+  },
+  {
+   "pl": "spodziewać się",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "予期・期待する"
+  },
+  {
+   "pl": "sport",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "スポーツ"
+  },
+  {
+   "pl": "sposób",
+   "infl": "-sobu",
+   "gender": "m",
+   "ja": "方法、やり方"
+  },
+  {
+   "pl": "spotkać się",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "（z＋造）…と会う"
+  },
+  {
+   "pl": "spotkanie",
+   "gender": "n",
+   "ja": "集まり、会合"
+  },
+  {
+   "pl": "spróbować",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "（＋生）試食する",
+   "forms": "-buję, -bujesz"
+  },
+  {
+   "pl": "sprzedawać",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "売る",
+   "forms": "-daję, -dajesz"
+  },
+  {
+   "pl": "sprzedawca",
+   "gender": "m",
+   "ja": "（男性）店員"
+  },
+  {
+   "pl": "stary",
+   "ja": "年とった、老いた"
+  },
+  {
+   "pl": "stoisko",
+   "gender": "n",
+   "ja": "売り場、売り台"
+  },
+  {
+   "pl": "student",
+   "gender": "m",
+   "ja": "（男子）学生"
+  },
+  {
+   "pl": "studentka",
+   "gender": "f",
+   "ja": "（女子）学生"
+  },
+  {
+   "pl": "studiować",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "（大学で）学ぶ",
+   "forms": "-diuję, -diujesz"
+  },
+  {
+   "pl": "sukces",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "成功、勝利"
+  },
+  {
+   "pl": "sukienka",
+   "gender": "f",
+   "ja": "ワンピース、ドレス"
+  },
+  {
+   "pl": "supermarket",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "スーパーマーケット"
+  },
+  {
+   "pl": "swój",
+   "ja": "自分（自身）の"
+  },
+  {
+   "pl": "sympatyczny",
+   "ja": "感じの好い"
+  },
+  {
+   "pl": "syn",
+   "infl": "前呼 -u",
+   "gender": "m",
+   "ja": "息子"
+  },
+  {
+   "pl": "szanowny",
+   "ja": "敬愛する"
+  },
+  {
+   "pl": "szczęście",
+   "gender": "n",
+   "ja": "幸せ、幸運"
+  },
+  {
+   "pl": "szczęśliwy",
+   "ja": "幸せな、幸運な"
+  },
+  {
+   "pl": "szklanka",
+   "gender": "f",
+   "ja": "コップ、グラス"
+  },
+  {
+   "pl": "szkoda",
+   "ja": "残念だ、気の毒だ"
+  },
+  {
+   "pl": "szkoła",
+   "gender": "f",
+   "ja": "学校"
+  },
+  {
+   "pl": "sztuka",
+   "gender": "f",
+   "ja": "芸術；戯曲"
+  },
+  {
+   "pl": "szybko",
+   "ja": "速く、急いで"
+  },
+  {
+   "pl": "śniadanie",
+   "gender": "n",
+   "ja": "朝食"
+  },
+  {
+   "pl": "śnieg",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "雪"
+  },
+  {
+   "pl": "świat",
+   "infl": "与 -u, 前 świecie",
+   "gender": "m",
+   "ja": "世界、世間"
+  },
+  {
+   "pl": "świetnie",
+   "ja": "見事に、申し分なく"
+  },
+  {
+   "pl": "święto",
+   "gender": "n",
+   "ja": "祝日、祭日"
+  },
+  {
+   "pl": "święty",
+   "ja": "聖なる；聖人"
+  },
+  {
+   "pl": "Tadeusz",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "tak",
+   "ja": "はい；そのように、それほど"
+  },
+  {
+   "pl": "także",
+   "ja": "…もまた、同様に"
+  },
+  {
+   "pl": "tam",
+   "ja": "あそこに・で"
+  },
+  {
+   "pl": "tani",
+   "ja": "安い"
+  },
+  {
+   "pl": "tata",
+   "gender": "m",
+   "ja": "パパ"
+  },
+  {
+   "pl": "teatr",
+   "gender": "m",
+   "ja": "劇場；演劇、芝居"
+  },
+  {
+   "pl": "tekst",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "テキスト、本文"
+  },
+  {
+   "pl": "telefon",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "電話"
+  },
+  {
+   "pl": "telefon komórkowy",
+   "ja": "携帯電話"
+  },
+  {
+   "pl": "telewizor",
+   "gender": "m",
+   "ja": "テレビ（受像機）"
+  },
+  {
+   "pl": "temat",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "テーマ、話題"
+  },
+  {
+   "pl": "temu",
+   "ja": "（今から）…まえに"
+  },
+  {
+   "pl": "ten",
+   "ja": "この、その、あの"
+  },
+  {
+   "pl": "tenis",
+   "gender": "m",
+   "ja": "テニス"
+  },
+  {
+   "pl": "teraz",
+   "ja": "今、現在"
+  },
+  {
+   "pl": "też",
+   "ja": "…もまた、同じく"
+  },
+  {
+   "pl": "to",
+   "ja": "①これ・それは、②…である、③ ten の中性形、④この物、その事、⑤それならば"
+  },
+  {
+   "pl": "Tokio",
+   "gender": "n",
+   "ja": "《不変化》東京"
+  },
+  {
+   "pl": "Tomasz",
+   "gender": "m",
+   "ja": "（男子名）"
+  },
+  {
+   "pl": "Tomek",
+   "infl": "-mka",
+   "gender": "m",
+   "ja": "（Tomasz の愛称）"
+  },
+  {
+   "pl": "towarowy",
+   "ja": "商品の"
+  },
+  {
+   "pl": "tragedia",
+   "gender": "f",
+   "ja": "悲劇、惨劇"
+  },
+  {
+   "pl": "trochę",
+   "ja": "（＋生）少し（の…）"
+  },
+  {
+   "pl": "trudny",
+   "ja": "難しい、厄介な"
+  },
+  {
+   "pl": "trzeba",
+   "ja": "（＋不定形）…するべきだ・必要がある"
+  },
+  {
+   "pl": "tu",
+   "ja": "ここに・で"
+  },
+  {
+   "pl": "turysta",
+   "gender": "m",
+   "ja": "（男性）旅行者"
+  },
+  {
+   "pl": "turystka",
+   "gender": "f",
+   "ja": "（女性）旅行者"
+  },
+  {
+   "pl": "twarz",
+   "gender": "f",
+   "ja": "顔"
+  },
+  {
+   "pl": "twój",
+   "ja": "君の"
+  },
+  {
+   "pl": "ty",
+   "ja": "君、あなた"
+  },
+  {
+   "pl": "tydzień",
+   "infl": "tygodnia",
+   "gender": "m",
+   "ja": "週、1週間"
+  },
+  {
+   "pl": "tylko",
+   "ja": "…だけ、ただ…"
+  },
+  {
+   "pl": "u",
+   "ja": "（＋生）（人について）…のところで・に"
+  },
+  {
+   "pl": "ubrać",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "着せる",
+   "forms": "ubiorę, ubierzesz"
+  },
+  {
+   "pl": "ubranie",
+   "gender": "n",
+   "ja": "衣服、服"
+  },
+  {
+   "pl": "ucieszyć się",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "うれしくなる"
+  },
+  {
+   "pl": "uczyć się",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "（＋生／不定形）学ぶ"
+  },
+  {
+   "pl": "udać się",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "うまくいく"
+  },
+  {
+   "pl": "udział",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "参加、関与"
+  },
+  {
+   "pl": "ugotować",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "料理する"
+  },
+  {
+   "pl": "ukończyć",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "終える、卒業する"
+  },
+  {
+   "pl": "Ukraina",
+   "gender": "f",
+   "ja": "ウクライナ"
+  },
+  {
+   "pl": "ulica",
+   "gender": "f",
+   "ja": "通り、街"
+  },
+  {
+   "pl": "ulubiony",
+   "ja": "好きな、お気に入りの"
+  },
+  {
+   "pl": "uniwersytecki",
+   "ja": "大学の"
+  },
+  {
+   "pl": "uniwersytet",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "総合大学"
+  },
+  {
+   "pl": "upiec",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "（パンなどを）焼く",
+   "forms": "upiekę, upieczesz"
+  },
+  {
+   "pl": "upominek",
+   "infl": "-nku",
+   "gender": "m",
+   "ja": "土産、プレゼント"
+  },
+  {
+   "pl": "urlop",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "休暇"
+  },
+  {
+   "pl": "uroda",
+   "gender": "f",
+   "ja": "容貌、美貌"
+  },
+  {
+   "pl": "urodzenie",
+   "gender": "n",
+   "ja": "誕生、出生"
+  },
+  {
+   "pl": "urodziny",
+   "gender": "pl",
+   "ja": "誕生日（の祝い）"
+  },
+  {
+   "pl": "urodzić się",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "生まれる",
+   "forms": "-dzę się, -dzisz się"
+  },
+  {
+   "pl": "uścisk",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "握手、ハグ"
+  },
+  {
+   "pl": "utwór",
+   "infl": "-woru",
+   "gender": "m",
+   "ja": "作品"
+  },
+  {
+   "pl": "uważać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "考える；注意する"
+  },
+  {
+   "pl": "uwielbiać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "熱愛する、大好きだ"
+  },
+  {
+   "pl": "w",
+   "ja": "（＋前）…（の中）で・に；（＋対）…（曜日）に"
+  },
+  {
+   "pl": "wakacje",
+   "gender": "pl",
+   "ja": "（学生の）休暇"
+  },
+  {
+   "pl": "waniliowy",
+   "ja": "バニラの"
+  },
+  {
+   "pl": "Warszawa",
+   "gender": "f",
+   "ja": "ワルシャワ"
+  },
+  {
+   "pl": "warszawski",
+   "ja": "ワルシャワの"
+  },
+  {
+   "pl": "wasz",
+   "ja": "君たち・あなた方の"
+  },
+  {
+   "pl": "ważny",
+   "ja": "重要な"
+  },
+  {
+   "pl": "wąs",
+   "gender": "m",
+   "ja": "口髭"
+  },
+  {
+   "pl": "wchodzić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "入る、上る",
+   "forms": "-dzę, -dzisz"
+  },
+  {
+   "pl": "wcześnie",
+   "ja": "早く"
+  },
+  {
+   "pl": "wczoraj",
+   "ja": "昨日"
+  },
+  {
+   "pl": "wdzięczny",
+   "ja": "感謝している"
+  },
+  {
+   "pl": "weekend",
+   "ja": "週末",
+   "reading": "ウイケント"
+  },
+  {
+   "pl": "wejść",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "入る、上る",
+   "forms": "-jdę, -jdziesz"
+  },
+  {
+   "pl": "wesoły",
+   "ja": "陽気な、明るい"
+  },
+  {
+   "pl": "wiadomość",
+   "gender": "f",
+   "ja": "知らせ、メッセージ"
+  },
+  {
+   "pl": "widzieć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "見る、見える",
+   "forms": "widzę, widzisz"
+  },
+  {
+   "pl": "wieczór",
+   "infl": "-czora / -czoru",
+   "gender": "m",
+   "ja": "夕方、晩"
+  },
+  {
+   "pl": "wieczorem",
+   "ja": "夕方に、晩に"
+  },
+  {
+   "pl": "wiedzieć",
+   "conj": 1,
+   "ja": "知っている",
+   "forms": "wiem, wiesz, wiedzą"
+  },
+  {
+   "pl": "wiek",
+   "infl": "-u",
+   "ja": "年齢；世紀"
+  },
+  {
+   "pl": "wiele",
+   "ja": "（＋生）多くの…"
+  },
+  {
+   "pl": "wielki",
+   "ja": "大きい、偉大な"
+  },
+  {
+   "pl": "Wieliczka",
+   "ja": "ヴィェリチカ（塩の名産地）"
+  },
+  {
+   "pl": "wieś",
+   "gender": "f",
+   "ja": "村；田舎"
+  },
+  {
+   "pl": "więcej",
+   "ja": "《比較級》＜ dużo"
+  },
+  {
+   "pl": "większy",
+   "ja": "《比較級》＜ duży, wielki"
+  },
+  {
+   "pl": "wino",
+   "gender": "n",
+   "ja": "ワイン"
+  },
+  {
+   "pl": "Wisła",
+   "gender": "f",
+   "ja": "ヴィスワ（川）"
+  },
+  {
+   "pl": "witać",
+   "conj": 1,
+   "ja": "歓迎する"
+  },
+  {
+   "pl": "własny",
+   "ja": "自分（自身）の"
+  },
+  {
+   "pl": "właśnie",
+   "ja": "ちょうど今、まさに"
+  },
+  {
+   "pl": "włoski",
+   "ja": "イタリア（語）の；【男】イタリア語"
+  },
+  {
+   "pl": "woda",
+   "gender": "f",
+   "ja": "水"
+  },
+  {
+   "pl": "wodospad",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "滝"
+  },
+  {
+   "pl": "wojna",
+   "gender": "f",
+   "ja": "戦争"
+  },
+  {
+   "pl": "woleć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "（＋対）…の方を好む"
+  },
+  {
+   "pl": "wolno",
+   "ja": "（＋不定形）…してよい；自由に"
+  },
+  {
+   "pl": "wolny",
+   "ja": "自由な、暇な"
+  },
+  {
+   "pl": "wołać",
+   "conj": 1,
+   "ja": "呼ぶ、叫ぶ"
+  },
+  {
+   "pl": "wódka",
+   "gender": "f",
+   "ja": "ウオッカ"
+  },
+  {
+   "pl": "wpisać",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "書き込む",
+   "forms": "wpiszę, wpiszesz"
+  },
+  {
+   "pl": "w pobliżu",
+   "ja": "（＋生）…の近くに・で"
+  },
+  {
+   "pl": "wracać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "帰る、戻る"
+  },
+  {
+   "pl": "wspaniale",
+   "ja": "素晴らしく"
+  },
+  {
+   "pl": "wspaniały",
+   "ja": "素晴らしい"
+  },
+  {
+   "pl": "wstawać",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "立ち上がる、起床する",
+   "forms": "-taję, -tajesz"
+  },
+  {
+   "pl": "wszędzie",
+   "ja": "どこ（に）でも"
+  },
+  {
+   "pl": "wszyscy",
+   "ja": "全員、皆"
+  },
+  {
+   "pl": "wtedy",
+   "ja": "その時、その当時"
+  },
+  {
+   "pl": "wy",
+   "ja": "君たち、あなた方"
+  },
+  {
+   "pl": "wychodzić",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "出る、出かける",
+   "forms": "-dzę, -dzisz"
+  },
+  {
+   "pl": "wycieczka",
+   "gender": "f",
+   "ja": "遠足、小旅行"
+  },
+  {
+   "pl": "wydać",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "出す、支出する",
+   "forms": "複3 -dadzą"
+  },
+  {
+   "pl": "wydawać",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "出す、支出する",
+   "forms": "-daję, -dajesz"
+  },
+  {
+   "pl": "wydawca",
+   "gender": "m",
+   "ja": "発行者"
+  },
+  {
+   "pl": "wyjść",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "出る、出かける",
+   "forms": "-jdę, -jdziesz"
+  },
+  {
+   "pl": "wyjeżdżać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（乗り物で）出る、出発する"
+  },
+  {
+   "pl": "wykład",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "講義、講演"
+  },
+  {
+   "pl": "wykształcony",
+   "ja": "教育・教養のある"
+  },
+  {
+   "pl": "wyobrażać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "想像する"
+  },
+  {
+   "pl": "wypić",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "飲む",
+   "forms": "-piję, -pijesz"
+  },
+  {
+   "pl": "wypracowanie",
+   "gender": "n",
+   "ja": "作文"
+  },
+  {
+   "pl": "wyprodukować",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "生産・製造する",
+   "forms": "-kuję, -kujesz"
+  },
+  {
+   "pl": "wysoki",
+   "ja": "高い"
+  },
+  {
+   "pl": "wziąć",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "取る",
+   "forms": "wezmę, weźmiesz"
+  },
+  {
+   "pl": "z",
+   "ja": "（＋生）…から、…（分野）の；（＋造）…とともに"
+  },
+  {
+   "pl": "za",
+   "ja": "（＋対）…（を経た）後に、…に対して（陳謝）"
+  },
+  {
+   "pl": "za",
+   "ja": "あまりに"
+  },
+  {
+   "pl": "zabrać",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "連れて・持って行く",
+   "forms": "-biorę, -bierzesz"
+  },
+  {
+   "pl": "zabytek",
+   "infl": "-tku",
+   "gender": "m",
+   "ja": "記念物、遺跡、遺産"
+  },
+  {
+   "pl": "zaczynać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "始める"
+  },
+  {
+   "pl": "zadzwonić",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "（do＋生）…に電話する"
+  },
+  {
+   "pl": "zagraniczny",
+   "ja": "国外の、外国（人）の"
+  },
+  {
+   "pl": "zainteresowanie",
+   "gender": "n",
+   "ja": "関心、興味、好奇心"
+  },
+  {
+   "pl": "zajęcia",
+   "gender": "pl",
+   "ja": "授業"
+  },
+  {
+   "pl": "zajmować się",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "（＋造）…に従事する",
+   "forms": "-muję się, -mujesz się"
+  },
+  {
+   "pl": "zakup",
+   "infl": "-u",
+   "gender": "m",
+   "ja": "購入、買い物"
+  },
+  {
+   "pl": "Zalewski / Zalewska",
+   "ja": "（姓）"
+  },
+  {
+   "pl": "zamknąć",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "閉じる",
+   "forms": "-knę, -kniesz"
+  },
+  {
+   "pl": "zapłacić",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "支払う",
+   "forms": "-cę, -cisz"
+  },
+  {
+   "pl": "zapomnieć",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "忘れる",
+   "forms": "-mnę, -mnisz"
+  },
+  {
+   "pl": "zaprowadzić",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "連れて・送って行く",
+   "forms": "-dzę, -dzisz"
+  },
+  {
+   "pl": "zastać",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "（＋対）（電話・訪問先に）…がいる",
+   "forms": "-tanę, -taniesz"
+  },
+  {
+   "pl": "zaśnieżony",
+   "ja": "雪に埋もれた"
+  },
+  {
+   "pl": "zawdzięczać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（＋対）…を（＋与）…に負う"
+  },
+  {
+   "pl": "zawiadamiać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "（＋対）…に知らせる"
+  },
+  {
+   "pl": "zawsze",
+   "ja": "いつも、常に"
+  },
+  {
+   "pl": "zazdrościć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "（＋与）…の（＋生）…をうらやむ",
+   "forms": "-droszczę, -drościsz"
+  },
+  {
+   "pl": "zbiórka",
+   "gender": "f",
+   "ja": "集合"
+  },
+  {
+   "pl": "zdjęcie",
+   "gender": "n",
+   "ja": "写真"
+  },
+  {
+   "pl": "zdrowie",
+   "gender": "n",
+   "ja": "健康"
+  },
+  {
+   "pl": "zdrowo",
+   "ja": "健康的に"
+  },
+  {
+   "pl": "zdrowy",
+   "ja": "健康な"
+  },
+  {
+   "pl": "ze",
+   "ja": "＝z"
+  },
+  {
+   "pl": "zeszły",
+   "ja": "過去の、前の"
+  },
+  {
+   "pl": "zginąć",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "非業の死を遂げる",
+   "forms": "zginę, zginiesz"
+  },
+  {
+   "pl": "zielony",
+   "ja": "緑（色）の"
+  },
+  {
+   "pl": "zima",
+   "gender": "f",
+   "ja": "冬"
+  },
+  {
+   "pl": "zimno",
+   "ja": "寒く、冷たく"
+  },
+  {
+   "pl": "zjeść",
+   "aspect": "pf",
+   "conj": 1,
+   "ja": "食べる",
+   "forms": "zjem, zjesz, zjedzą"
+  },
+  {
+   "pl": "złoty",
+   "gender": "m",
+   "ja": "《形容詞変化》ズウォティ（通貨単位）"
+  },
+  {
+   "pl": "zły",
+   "ja": "悪い"
+  },
+  {
+   "pl": "zmęczony",
+   "ja": "疲れた、くたびれた"
+  },
+  {
+   "pl": "zmęczyć",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "疲れさせる"
+  },
+  {
+   "pl": "znać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "知っている"
+  },
+  {
+   "pl": "znany",
+   "ja": "有名な"
+  },
+  {
+   "pl": "zobaczyć",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "見る、見える"
+  },
+  {
+   "pl": "Zofia",
+   "gender": "f",
+   "ja": "（女子名）"
+  },
+  {
+   "pl": "Zosia",
+   "gender": "f",
+   "ja": "（Zofia の愛称）"
+  },
+  {
+   "pl": "zostać",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "（＋造）…になる",
+   "forms": "-tanę, -taniesz"
+  },
+  {
+   "pl": "zreperować",
+   "aspect": "pf",
+   "conj": 3,
+   "ja": "修理・修繕する",
+   "forms": "-ruję, -rujesz"
+  },
+  {
+   "pl": "zrobić",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "する；作る"
+  },
+  {
+   "pl": "zrobić się",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "《非人称》（ある状態に）なる"
+  },
+  {
+   "pl": "zupa",
+   "gender": "f",
+   "ja": "スープ"
+  },
+  {
+   "pl": "zwiedzić",
+   "aspect": "pf",
+   "conj": 2,
+   "ja": "見学する、訪れる",
+   "forms": "-dzę, -dzisz"
+  },
+  {
+   "pl": "zwiedzać",
+   "aspect": "impf",
+   "conj": 1,
+   "ja": "見学する、訪れる"
+  },
+  {
+   "pl": "zwykle",
+   "ja": "通常、ふだん"
+  },
+  {
+   "pl": "źle",
+   "ja": "悪く、下手に"
+  },
+  {
+   "pl": "źródło",
+   "gender": "n",
+   "ja": "泉"
+  },
+  {
+   "pl": "żałować",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "悲しむ、悔やむ、惜しむ",
+   "forms": "-łuję, -łujesz"
+  },
+  {
+   "pl": "że",
+   "ja": "…という（こと）"
+  },
+  {
+   "pl": "żeby",
+   "ja": "…であるように、…するために"
+  },
+  {
+   "pl": "Żelazowa Wola",
+   "ja": "ジェラゾヴァ・ヴォラ"
+  },
+  {
+   "pl": "żona",
+   "gender": "f",
+   "ja": "妻"
+  },
+  {
+   "pl": "życie",
+   "gender": "n",
+   "ja": "生命、生活、生涯"
+  },
+  {
+   "pl": "żyć",
+   "aspect": "impf",
+   "conj": 3,
+   "ja": "生きる",
+   "forms": "żyję, żyjesz"
+  },
+  {
+   "pl": "życzliwy",
+   "ja": "親切な、好意的な"
+  },
+  {
+   "pl": "życzyć",
+   "aspect": "impf",
+   "conj": 2,
+   "ja": "（＋与）…の（＋生）…を願う・祈る"
+  },
+  {
+   "pl": "żyrafa",
+   "gender": "f",
+   "ja": "キリン"
+  }
+ ]
+}
