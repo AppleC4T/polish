@@ -281,7 +281,8 @@
       });
       list.append(b);
     });
-    box.append(...header(q, panel.id), list, next);
+    const foot = el('div', 'quiz-foot'); foot.append(next);
+    box.append(...header(q, panel.id), list, foot);
     panel.replaceChildren(box);
   };
   const renderFill = panel => {
@@ -305,7 +306,7 @@
       });
       keys.append(k);
     });
-    const result = el('p', 'quiz-result'); result.hidden = true;
+    const result = el('div', 'quiz-result'); result.hidden = true;
     const next = nextButton(() => { renderFill(panel); panel.querySelector('.quiz-input').focus(); });
     form.addEventListener('submit', e => {
       e.preventDefault();
@@ -320,7 +321,8 @@
       next.hidden = false; next.focus();
     });
     form.addEventListener('click', e => e.stopPropagation());
-    box.append(...header(q, panel.id), form, keys, result, next);
+    const foot = el('div', 'quiz-foot'); foot.append(result, next);
+    box.append(...header(q, panel.id), form, keys, foot);
     panel.replaceChildren(box);
   };
   [['ex-select', renderSelect], ['ex-fill', renderFill]].forEach(([id, render]) => {
