@@ -229,3 +229,5 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
   border: 1px solid currentColor; border-radius: 4px; vertical-align: 1px; color: var(--muted);
 }
 .vtag.g-m { color: var(--m); } .vtag.g-f { color: var(--f); } .vtag.g-n { color: var(--n); }
+.sec-toggle .jp { word-break: keep-all; font-size: clamp(1.1rem, 5.2vw, 1.35rem); }
+.grid:has(> .sec-toggle) { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
