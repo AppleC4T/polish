@@ -150,3 +150,6 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .quiz-q .quiz-hint-btn { margin: 0 0 0 auto; min-height: 36px; padding: 4px 12px; align-self: center; }
 .quiz-hint { margin: 0 0 12px; overflow-x: auto; }
 .quiz-word.g-m { color: var(--m); } .quiz-word.g-f { color: var(--f); } .quiz-word.g-n { color: var(--n); }
+.quiz-q { align-items: center; }
+.quiz-wordbox { display: flex; flex-direction: column; line-height: 1.25; }
+.quiz-ja { font-size: .85rem; color: var(--muted); margin-top: 2px; }
