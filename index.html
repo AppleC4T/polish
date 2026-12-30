@@ -15,14 +15,28 @@
   <div class="cat" aria-hidden="true">🐈</div>
   <h1>ねこのポーランド語</h1>
 </header>
-<section>
-  <h2>モジュール</h2>
-  <div class="grid">
-    <a class="btn" href="nouns/"><span class="jp">名詞</span><span class="sub" lang="pl">Rzeczownik</span></a>
-    <a class="btn" href="nominal/"><span class="jp">名詞文</span><span class="sub" lang="pl">Zdanie imienne</span></a>
-    <a class="btn" href="vocab/"><span class="jp">語彙</span><span class="sub" lang="pl">Słownictwo</span></a>
-  </div>
-</section>
+<nav class="map" aria-label="ロードマップ">
+  <div class="map-zone" aria-hidden="true"></div>
+  <!-- x is in % of the map width, y in px; keep in step with --x / --y on the nodes -->
+  <svg class="map-lines" viewBox="0 0 100 800" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M24 278 C50 278 54 230 54 92"/>
+    <path d="M77 440 C77 390 83 340 83 272"/>
+    <path d="M77 440 C48 440 54 422 24 422"/>
+    <path d="M77 440 C74 566 52 566 24 566"/>
+    <path d="M77 440 C82 490 84 530 84 586"/>
+    <path d="M77 440 C74 560 65 600 64 706"/>
+  </svg>
+  <a class="node main" style="--x:83;--y:62" href="vocab/"><span class="disc">語彙</span><span class="sub" lang="pl">Słownictwo</span></a>
+  <a class="node main" style="--x:24;--y:278" href="nouns/"><span class="disc">名詞</span><span class="sub" lang="pl">Rzeczownik</span></a>
+  <a class="node" style="--x:54;--y:92" href="nouns/#cases"><span class="disc">格</span><span class="sub" lang="pl">Przypadki</span></a>
+  <a class="node main" style="--x:77;--y:440" href="verbs/"><span class="disc">動詞</span><span class="sub" lang="pl">Czasownik</span></a>
+  <a class="node" style="--x:83;--y:272" href="verbs/#ta"><span class="disc">時制<br>と相</span><span class="sub" lang="pl">Czas i aspekt</span></a>
+  <a class="node" style="--x:84;--y:586" href="verbs/#gimu"><span class="disc">義務<br>動詞</span><span class="sub" lang="pl">musieć, powinien</span></a>
+  <a class="node" style="--x:64;--y:706" href="verbs/#kano"><span class="disc">可能<br>動詞</span><span class="sub" lang="pl">móc, umieć, potrafić</span></a>
+  <a class="node main zone-node" style="--x:24;--y:176" href="nominal/"><span class="disc">名詞文</span><span class="sub" lang="pl">Zdanie imienne</span></a>
+  <a class="node" style="--x:24;--y:422" href="nominal/#to"><span class="disc">to<br>構文</span><span class="sub" lang="pl">Konstrukcja z „to”</span></a>
+  <a class="node" style="--x:24;--y:566" href="nominal/#byc"><span class="disc">存在<br>動詞</span><span class="sub" lang="pl">Czasownik „być”</span></a>
+</nav>
 </main>
 </body>
 </html>
