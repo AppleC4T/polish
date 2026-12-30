@@ -258,7 +258,7 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .decl.conj td { white-space: nowrap; }
 .ns .explain strong { color: var(--accent); }
 .pattern { align-items: center; }
-.pattern .ilg .w > [lang="pl"] { font-size: 1.15rem; font-weight: 700; }
+.pattern .ilg .w > span:first-child { font-size: 1.15rem; font-weight: 700; }
 
 /* 名詞文 練習 */
 .ns-ex-grid { margin-top: 0; }
@@ -281,6 +281,9 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .ns-choice[aria-pressed="true"]:not(:disabled) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--card)); font-weight: 700; }
 
 /* 動詞 page */
+.vb .conj-wrap { margin: 14px 0; }
+.vb .conj-wrap .conj { margin: 0; }
+@media (max-width: 480px) { .vb .conj-wrap .conj :is(th, td) { padding-left: 4px; padding-right: 4px; font-size: .86rem; } }
 .vb .cf { margin: 10px 0 0; padding: 10px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
 .vb .cf p { margin: 0; }
 .vb .cf p + p { margin-top: 2px; }
