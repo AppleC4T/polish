@@ -68,6 +68,7 @@
     const tags = [];
     if (w.gender) tags.push(`<span class="vtag g-${w.gender}">${G[w.gender]}</span>`);
     if (w.aspect) tags.push(`<span class="vtag">${A[w.aspect]}</span>`);
+    if (w.dim) tags.push('<span class="vtag">指小辞</span>');
     const conj = w.conj ? `<sup>${w.conj}</sup>` : '';
     const infl = w.infl ? `<span class="vinfl">, ${esc(w.infl)}</span>` : '';
     const reading = w.reading ? `<span class="vinfl">［${esc(w.reading)}］</span>` : '';

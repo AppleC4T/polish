@@ -21,6 +21,7 @@
   <button type="button" class="btn sec-toggle" aria-expanded="false" aria-controls="ta"><span class="jp">時制と相</span><span class="sub" lang="pl">Czas i aspekt</span></button>
   <button type="button" class="btn sec-toggle" aria-expanded="false" aria-controls="gimu"><span class="jp">義務動詞</span><span class="sub" lang="pl">musieć, powinien</span></button>
   <button type="button" class="btn sec-toggle" aria-expanded="false" aria-controls="kano"><span class="jp">可能動詞</span><span class="sub" lang="pl">móc, umieć, potrafić</span></button>
+  <button type="button" class="btn sec-toggle" aria-expanded="false" aria-controls="miec"><span class="jp">have動詞</span><span class="sub" lang="pl">mieć</span></button>
 </div>
 
 <section id="ta" class="cases" aria-labelledby="ta-h" hidden>
@@ -77,6 +78,54 @@
   <h3 lang="pl">umieć</h3>
   <h3 lang="pl">potrafić</h3>
 </section>
+
+<section id="miec" class="cases" aria-labelledby="miec-h" hidden>
+  <h2 id="miec-h">have動詞</h2>
+  <p class="explain">動詞<strong lang="pl">mieć</strong>は「有する」「持っている」を意味する。</p>
+  <div class="ta-wrap conj-wrap"><table class="decl conj">
+    <caption><span lang="pl">mieć</span>の現在形活用</caption>
+    <tr><th></th><th colspan="2">単数</th><th colspan="2">複数</th></tr>
+    <tr><th>1人称</th><td class="pr" lang="pl">ja</td><td lang="pl">mam</td><td class="pr" lang="pl">my</td><td lang="pl">mamy</td></tr>
+    <tr><th>2人称</th><td class="pr" lang="pl">ty</td><td lang="pl">masz</td><td class="pr" lang="pl">wy</td><td lang="pl">macie</td></tr>
+    <tr><th>3人称</th><td class="pr" lang="pl">on<br>ona<br>ono</td><td lang="pl">ma</td><td class="pr" lang="pl">oni<br>one</td><td lang="pl">mają</td></tr>
+  </table></div>
+  <p class="explain">所有するものは目的語となり、<button type="button" class="case-link" id="miec-acc-btn" aria-expanded="false" aria-controls="miec-acc">対格</button>をとる。</p>
+  <div class="extra case-panel" id="miec-acc" role="region" aria-labelledby="miec-acc-btn" hidden>
+<table class="decl">
+<tr><th></th><th>主格</th><th>対格</th></tr>
+<tr><th class="g-m">男性（活動体）</th><td rowspan="2">-子音</td><td>+a</td></tr>
+<tr><th class="g-m">男性（不活動体）</th><td>-</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-ę</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-</td></tr>
+</table>
+  </div>
+  <ul class="exs"><li class="ex"><div class="ilg"><span class="w"><span lang="pl"><b>Mam</b></span><span class="g">有する<i>1単・不完</i></span></span><span class="w"><span lang="pl">książkę.</span><span class="g">本<i>対</i></span></span></div><p class="tr">（私は）本を持っている。</p></li>
+<li class="ex"><div class="ilg"><span class="w"><span lang="pl">On</span><span class="g">彼<i>主</i></span></span><span class="w"><span lang="pl"><b>ma</b></span><span class="g">有する<i>3単・不完</i></span></span><span class="w"><span lang="pl">auto.</span><span class="g">車<i>対</i></span></span></div><p class="tr">彼は車を持っている。</p></li></ul>
+  <hr class="sep">
+  <p class="explain">広い意味で所有を表すため、<span lang="pl">mieć</span>は日本語の「ある」「いる」「である」に対応することも多い。</p>
+  <ul class="exs"><li class="ex"><div class="ilg"><span class="w"><span lang="pl"><b>Mam</b></span><span class="g">有する<i>1単・不完</i></span></span><span class="w"><span lang="pl">brata.</span><span class="g">兄／弟<i>対</i></span></span></div><p class="tr">私は兄／弟がいる。</p></li>
+<li class="ex"><div class="ilg"><span class="w"><span lang="pl">Czy</span><span class="g">～か</span></span><span class="w"><span lang="pl"><b>masz</b></span><span class="g">有する<i>2単・不完</i></span></span><span class="w"><span lang="pl">kota?</span><span class="g">猫<i>対</i></span></span></div><p class="tr">猫を飼っていますか？</p></li>
+<li class="ex"><div class="ilg"><span class="w"><span lang="pl"><b>Mamy</b></span><span class="g">有する<i>1複・不完</i></span></span><span class="w"><span lang="pl">dużo</span><span class="g">たくさん</span></span><span class="w"><span lang="pl">czasu.</span><span class="g">時間<i>生</i></span></span></div><p class="tr">時間はたっぷりある。</p></li>
+<li class="ex"><div class="ilg"><span class="w"><span lang="pl"><b>Mam</b></span><span class="g">有する<i>1単・不完</i></span></span><span class="w"><span lang="pl">20</span><span class="g">20<i>対</i></span></span><span class="w"><span lang="pl">lat.</span><span class="g">歳<i>複生</i></span></span></div><p class="tr">私は20歳だ。</p></li></ul>
+  <hr class="sep">
+  <p class="explain">肯定文の場合は持っているものは対格をとるが、<strong lang="pl">nie</strong>を使って否定した場合に<button type="button" class="case-link" id="miec-gen-btn" aria-expanded="false" aria-controls="miec-gen">生格（属格）</button>をとる。</p>
+  <div class="extra case-panel" id="miec-gen" role="region" aria-labelledby="miec-gen-btn" hidden>
+<table class="decl">
+<tr><th></th><th>主格</th><th>生格</th></tr>
+<tr><th class="g-m">男性（活動体）</th><td rowspan="2">-子音</td><td>+a</td></tr>
+<tr><th class="g-m">男性（不活動体）</th><td>+a/-u</td></tr>
+<tr><th class="g-f">女性</th><td>-a</td><td>-y/-i</td></tr>
+<tr><th class="g-n">中性</th><td>-o</td><td>-a</td></tr>
+</table>
+  </div>
+  <ul class="exs"><li class="ex"><div class="ilg"><span class="w"><span lang="pl"><b>Nie</b></span><span class="g">～ない</span></span><span class="w"><span lang="pl"><b>mam</b></span><span class="g">有する<i>1単・不完</i></span></span><span class="w"><span lang="pl">rodzeństwa.</span><span class="g">兄弟姉妹<i>生</i></span></span></div><p class="tr">私には兄弟はいない。</p></li>
+<li class="ex"><div class="ilg"><span class="w"><span lang="pl"><b>Nie</b></span><span class="g">～ない</span></span><span class="w"><span lang="pl"><b>mam</b></span><span class="g">有する<i>1単・不完</i></span></span><span class="w"><span lang="pl">psa.</span><span class="g">犬<i>生</i></span></span></div><p class="tr">犬は飼っていない。</p></li>
+<li class="ex"><div class="ilg"><span class="w"><span lang="pl"><b>Nie</b></span><span class="g">～ない</span></span><span class="w"><span lang="pl"><b>ma</b></span><span class="g">有する<i>3単・不完</i></span></span><span class="w"><span lang="pl">tu</span><span class="g">ここに</span></span><span class="w"><span lang="pl">Huberta.</span><span class="g">フベルト<i>生</i></span></span></div><p class="tr">ここにはフベルトがいない。</p></li>
+<li class="ex"><div class="ilg"><span class="w"><span lang="pl"><b>Nie</b></span><span class="g">～ない</span></span><span class="w"><span lang="pl"><b>ma</b></span><span class="g">有する<i>3単・不完</i></span></span><span class="w"><span lang="pl">problemu.</span><span class="g">問題<i>生</i></span></span></div><p class="tr">問題はない。</p></li></ul>
+  <hr class="sep">
+  <button type="button" class="sub-btn" id="miec-ex-btn" aria-expanded="false" aria-controls="miec-ex">練習</button>
+  <div id="miec-ex" class="sub-panel exercise" role="region" aria-labelledby="miec-ex-btn" hidden></div>
+</section>
 </main>
 <script>
 {
@@ -93,9 +142,15 @@
     open(was ? null : id);
     setHash(was ? location.pathname : '#' + id);
   }));
+  document.querySelectorAll('.case-link, .sub-btn').forEach(b => b.addEventListener('click', () => {
+    const open = b.getAttribute('aria-expanded') !== 'true';
+    b.setAttribute('aria-expanded', open);
+    document.getElementById(b.getAttribute('aria-controls')).hidden = !open;
+  }));
   const h = location.hash.slice(1);
   if (toggles.some(t => t.getAttribute('aria-controls') === h)) open(h);
 }
 </script>
+<script src="have-practice.js"></script>
 </body>
 </html>

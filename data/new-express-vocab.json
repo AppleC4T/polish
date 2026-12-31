@@ -706,6 +706,7 @@
   },
   {
    "pl": "domek",
+   "dim": true,
    "infl": "-mku",
    "gender": "m",
    "ja": "（小さな）家",

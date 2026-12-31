@@ -243,7 +243,7 @@
     const head = el('div', 'quiz-q');
     const w = el('span', 'quiz-word g-' + q.n.g, q.n.pl); w.lang = 'pl';
     const wbox = el('span', 'quiz-wordbox'); wbox.append(w);
-    if (q.n.ja) wbox.append(el('span', 'quiz-ja', q.n.ja));
+    if (q.n.ja) wbox.append(el('span', 'quiz-ja', q.n.ja + (q.n.dim ? '・指小辞' : '')));
     head.append(wbox, el('span', 'quiz-case', q.label));
     const hintBtn = el('button', 'sub-btn quiz-hint-btn', '活用表'); hintBtn.type = 'button';
     hintBtn.setAttribute('aria-expanded', 'false'); hintBtn.setAttribute('aria-controls', id + '-hint');
@@ -336,7 +336,7 @@
     const head = el('div', 'quiz-q');
     const w = el('span', 'quiz-word g-' + n.g, n.pl); w.lang = 'pl';
     const wbox = el('span', 'quiz-wordbox'); wbox.append(w);
-    if (n.ja) wbox.append(el('span', 'quiz-ja', n.ja));
+    if (n.ja) wbox.append(el('span', 'quiz-ja', n.ja + (n.dim ? '・指小辞' : '')));
     head.append(wbox);
     const form = el('form', 'quiz-table-form');
     const table = el('table', 'quiz-table');
