@@ -150,6 +150,7 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .quiz-q .quiz-hint-btn { margin: 0 0 0 auto; min-height: 36px; padding: 4px 12px; align-self: center; }
 .quiz-hint { margin: 0 0 12px; overflow-x: auto; }
 .quiz-word.g-m { color: var(--m); } .quiz-word.g-f { color: var(--f); } .quiz-word.g-n { color: var(--n); }
+.have-blank.g-m { color: var(--m); } .have-blank.g-f { color: var(--f); } .have-blank.g-n { color: var(--n); }
 .quiz-q { align-items: center; }
 .quiz-wordbox { display: flex; flex-direction: column; line-height: 1.25; }
 .quiz-ja { font-size: .85rem; color: var(--muted); margin-top: 2px; }
@@ -288,6 +289,15 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .vb .cf p { margin: 0; }
 .vb .cf p + p { margin-top: 2px; }
 .vb .asp { margin-left: 6px; font-size: .8rem; padding: 0 5px; border-radius: 4px; background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.case-link { display: inline; padding: 0 2px; font: inherit; font-weight: 700; color: var(--accent); cursor: pointer; background: none; border: 0; text-decoration: underline dotted; text-underline-offset: 4px; }
+.case-link[aria-expanded="true"] { text-decoration-style: solid; }
+.case-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.case-panel { margin-top: 10px; }
+.have-s { font-size: 1.35rem; font-weight: 700; margin: 0; line-height: 1.5; }
+.have-blank { display: inline-block; min-width: 5em; text-align: center; border-bottom: 2px solid var(--accent); }
+.have-blank:empty::before { content: "\00a0"; }
+.have-ja { margin: 0 0 14px; color: var(--muted); }
+.have-hint .decl + .decl { margin-top: 12px; }
 .ta-wrap { margin-top: 14px; overflow-x: auto; }
 .ta caption { text-align: left; font-weight: 700; color: var(--muted); padding-bottom: 6px; }
 .decl.ta td { vertical-align: top; white-space: normal; min-width: 150px; }
@@ -300,7 +310,7 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .ta .tl text { font-size: 10px; fill: var(--muted); font-family: inherit; }
 
 /* ホームのロードマップ */
-.map { --on: #fff; --noun: #f08080; --nominal: #dc3c3d; --verb: #f5b400; --vocab: #3b82f6; --c1: var(--accent); --edge: color-mix(in srgb, var(--accent) 70%, #000); position: relative; height: 800px; max-width: 520px; margin: 20px auto 0; }
+.map { --on: #fff; --noun: #f08080; --nominal: #dc3c3d; --verb: #f5b400; --vocab: #3b82f6; --c1: var(--accent); --edge: color-mix(in srgb, var(--accent) 70%, #000); position: relative; height: 860px; max-width: 520px; margin: 20px auto 0; }
 @media (prefers-color-scheme: dark) { .map { --on: #1d1a18; } }
 .map-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
 .map-lines path { fill: none; stroke: var(--accent); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 0 12; vector-effect: non-scaling-stroke; }
