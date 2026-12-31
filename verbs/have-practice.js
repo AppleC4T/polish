@@ -60,8 +60,12 @@
     const kase = el('span', 'quiz-case', q.caseJa); kase.style.visibility = 'hidden';
     const hintBtn = el('button', 'sub-btn quiz-hint-btn', '活用表'); hintBtn.type = 'button';
     hintBtn.setAttribute('aria-expanded', 'false'); hintBtn.setAttribute('aria-controls', 'miec-ex-hint');
-    const hint = el('div', 'quiz-hint have-hint'); hint.id = 'miec-ex-hint'; hint.hidden = true;
-    ['miec-acc', 'miec-gen'].forEach(id => hint.append(document.querySelector('#' + id + ' .decl').cloneNode(true)));
+    const hint = el('div', 'quiz-hint'); hint.id = 'miec-ex-hint'; hint.hidden = true;
+    // one table: 主格 | 対格 | 生格 (the 生格 column is added to a copy of the 対格 table)
+    const table = document.querySelector('#miec-acc .decl').cloneNode(true);
+    const genRows = document.querySelector('#miec-gen .decl').rows;
+    [...table.rows].forEach((r, i) => r.append(genRows[i].lastElementChild.cloneNode(true)));
+    hint.append(table);
     hintBtn.addEventListener('click', () => { hint.hidden = !hint.hidden; hintBtn.setAttribute('aria-expanded', !hint.hidden); });
     head.append(wbox, kase, hintBtn);
 

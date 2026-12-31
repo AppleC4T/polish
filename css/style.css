@@ -297,7 +297,6 @@ button.btn { font: inherit; cursor: pointer; width: 100%; }
 .have-blank { display: inline-block; min-width: 5em; text-align: center; border-bottom: 2px solid var(--accent); }
 .have-blank:empty::before { content: "\00a0"; }
 .have-ja { margin: 0 0 14px; color: var(--muted); }
-.have-hint .decl + .decl { margin-top: 12px; }
 .ta-wrap { margin-top: 14px; overflow-x: auto; }
 .ta caption { text-align: left; font-weight: 700; color: var(--muted); padding-bottom: 6px; }
 .decl.ta td { vertical-align: top; white-space: normal; min-width: 150px; }
